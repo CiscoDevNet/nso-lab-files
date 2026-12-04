@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<!-- This file has been generated. Do NOT edit it.
+     For changes edit the original instead.
+-->
+<ncs-package xmlns="http://tail-f.com/ns/ncs-packages">
+  <name>cisco-iosxr_gnmi-gen-1.1</name>
+  <package-version>1.1.16</package-version>
+  <description>NED package for Cisco IOS XR gNMI</description>
+  <ncs-min-version>6.1.100</ncs-min-version>
+  <ncs-min-version>6.2.100</ncs-min-version>
+  <ncs-min-version>6.3.100</ncs-min-version>
+  <ncs-min-version>6.4.100</ncs-min-version>
+  <component>
+    <name>cisco-iosxr_gnmi</name>
+    <ned>
+      <generic>
+        <ned-id xmlns:id="http://tail-f.com/ns/ned-id/cisco-iosxr_gnmi-gen-1.1">id:cisco-iosxr_gnmi-gen-1.1</ned-id>
+        <java-class-name>com.tailf.packages.ned.iosxr.IOSXRGnmiNedGeneric</java-class-name>
+      </generic>
+      <device>
+        <vendor>Cisco</vendor>
+        <product-family>XRv 9000</product-family>
+        <operating-system>IOSXR v7.11.2</operating-system>
+      </device>
+      <option>
+        <name>entitlement-tag</name>
+        <value>regid.2022-05.com.cisco.CISCO_NED,1.0_94d4670b-34b3-4d7a-9a80-f3966b357643</value>
+      </option>
+    </ned>
+  </component>
+</ncs-package>

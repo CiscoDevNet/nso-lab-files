@@ -1,0 +1,519 @@
+{
+  "source_commit": "0bb864b5a4c0e17d7c735500cf176e0f2dc73136",
+  "root_modules": [
+    "openconfig-network-instance",
+    "openconfig-interfaces",
+    "openconfig-if-ip",
+    "openconfig-routing-policy",
+    "openconfig-platform",
+    "Cisco-IOS-XR-install-oper",
+    "Cisco-IOS-XR-config-cfgmgr-exec-oper",
+    "Cisco-IOS-XR-config-cfgmgr-exec-augmented-oper"
+  ],
+  "modules": {
+    "Cisco-IOS-XR-config-cfgmgr-exec-augmented-oper": {
+      "revision": "2020-06-02",
+      "kind": "module"
+    },
+    "Cisco-IOS-XR-config-cfgmgr-exec-oper": {
+      "revision": "2020-06-26",
+      "kind": "module"
+    },
+    "Cisco-IOS-XR-config-cfgmgr-exec-oper-sub1": {
+      "revision": "2020-06-26",
+      "kind": "submodule"
+    },
+    "Cisco-IOS-XR-install-oper": {
+      "revision": "2023-11-16",
+      "kind": "module"
+    },
+    "Cisco-IOS-XR-install-oper-sub1": {
+      "revision": "2023-11-16",
+      "kind": "submodule"
+    },
+    "Cisco-IOS-XR-types": {
+      "revision": "2025-10-23",
+      "kind": "module"
+    },
+    "cisco-semver": {
+      "revision": "2019-03-13",
+      "kind": "module"
+    },
+    "iana-if-type": {
+      "revision": "2014-05-08",
+      "kind": "module"
+    },
+    "ietf-inet-types": {
+      "revision": "2013-07-15",
+      "kind": "module"
+    },
+    "ietf-interfaces": {
+      "revision": "2014-05-08",
+      "kind": "module"
+    },
+    "ietf-yang-types": {
+      "revision": "2013-07-15",
+      "kind": "module"
+    },
+    "openconfig-acl": {
+      "revision": "2023-02-06",
+      "kind": "module"
+    },
+    "openconfig-aft": {
+      "revision": "2025-03-12",
+      "kind": "module"
+    },
+    "openconfig-aft-common": {
+      "revision": "2025-03-12",
+      "kind": "submodule"
+    },
+    "openconfig-aft-ethernet": {
+      "revision": "2025-03-12",
+      "kind": "submodule"
+    },
+    "openconfig-aft-ipv4": {
+      "revision": "2025-03-12",
+      "kind": "submodule"
+    },
+    "openconfig-aft-ipv6": {
+      "revision": "2025-03-12",
+      "kind": "submodule"
+    },
+    "openconfig-aft-mpls": {
+      "revision": "2025-03-12",
+      "kind": "submodule"
+    },
+    "openconfig-aft-pf": {
+      "revision": "2025-03-12",
+      "kind": "submodule"
+    },
+    "openconfig-aft-state-synced": {
+      "revision": "2025-03-12",
+      "kind": "submodule"
+    },
+    "openconfig-aft-types": {
+      "revision": "2025-01-28",
+      "kind": "module"
+    },
+    "openconfig-alarm-types": {
+      "revision": "2018-01-16",
+      "kind": "module"
+    },
+    "openconfig-bfd": {
+      "revision": "2024-03-05",
+      "kind": "module"
+    },
+    "openconfig-bgp": {
+      "revision": "2024-09-06",
+      "kind": "module"
+    },
+    "openconfig-bgp-common": {
+      "revision": "2024-09-06",
+      "kind": "submodule"
+    },
+    "openconfig-bgp-common-multiprotocol": {
+      "revision": "2024-09-06",
+      "kind": "submodule"
+    },
+    "openconfig-bgp-common-structure": {
+      "revision": "2024-09-06",
+      "kind": "submodule"
+    },
+    "openconfig-bgp-errors": {
+      "revision": "2021-08-06",
+      "kind": "submodule"
+    },
+    "openconfig-bgp-global": {
+      "revision": "2024-09-06",
+      "kind": "submodule"
+    },
+    "openconfig-bgp-neighbor": {
+      "revision": "2024-09-06",
+      "kind": "submodule"
+    },
+    "openconfig-bgp-peer-group": {
+      "revision": "2024-09-06",
+      "kind": "submodule"
+    },
+    "openconfig-bgp-types": {
+      "revision": "2024-09-06",
+      "kind": "module"
+    },
+    "openconfig-defined-sets": {
+      "revision": "2022-12-14",
+      "kind": "module"
+    },
+    "openconfig-evpn": {
+      "revision": "2021-06-28",
+      "kind": "module"
+    },
+    "openconfig-evpn-types": {
+      "revision": "2021-06-21",
+      "kind": "module"
+    },
+    "openconfig-extensions": {
+      "revision": "2024-09-19",
+      "kind": "module"
+    },
+    "openconfig-if-aggregate": {
+      "revision": "2020-05-01",
+      "kind": "module"
+    },
+    "openconfig-if-ethernet": {
+      "revision": "2021-07-20",
+      "kind": "module"
+    },
+    "openconfig-if-ip": {
+      "revision": "2023-08-14",
+      "kind": "module"
+    },
+    "openconfig-if-types": {
+      "revision": "2018-01-05",
+      "kind": "module"
+    },
+    "openconfig-igmp": {
+      "revision": "2021-05-17",
+      "kind": "module"
+    },
+    "openconfig-igmp-types": {
+      "revision": "2018-11-21",
+      "kind": "module"
+    },
+    "openconfig-inet-types": {
+      "revision": "2024-01-05",
+      "kind": "module"
+    },
+    "openconfig-interfaces": {
+      "revision": "2022-10-25",
+      "kind": "module"
+    },
+    "openconfig-isis": {
+      "revision": "2024-02-28",
+      "kind": "module"
+    },
+    "openconfig-isis-lsdb-types": {
+      "revision": "2018-11-21",
+      "kind": "module"
+    },
+    "openconfig-isis-lsp": {
+      "revision": "2024-02-28",
+      "kind": "submodule"
+    },
+    "openconfig-isis-routing": {
+      "revision": "2024-02-28",
+      "kind": "submodule"
+    },
+    "openconfig-isis-types": {
+      "revision": "2022-02-11",
+      "kind": "module"
+    },
+    "openconfig-keychain": {
+      "revision": "2022-11-05",
+      "kind": "module"
+    },
+    "openconfig-keychain-types": {
+      "revision": "2022-03-01",
+      "kind": "module"
+    },
+    "openconfig-local-routing": {
+      "revision": "2022-11-01",
+      "kind": "module"
+    },
+    "openconfig-mpls": {
+      "revision": "2022-02-11",
+      "kind": "module"
+    },
+    "openconfig-mpls-igp": {
+      "revision": "2022-02-11",
+      "kind": "submodule"
+    },
+    "openconfig-mpls-ldp": {
+      "revision": "2020-01-09",
+      "kind": "module"
+    },
+    "openconfig-mpls-rsvp": {
+      "revision": "2022-03-27",
+      "kind": "module"
+    },
+    "openconfig-mpls-sr": {
+      "revision": "2018-11-21",
+      "kind": "module"
+    },
+    "openconfig-mpls-static": {
+      "revision": "2022-02-11",
+      "kind": "submodule"
+    },
+    "openconfig-mpls-te": {
+      "revision": "2022-02-11",
+      "kind": "submodule"
+    },
+    "openconfig-mpls-types": {
+      "revision": "2021-12-01",
+      "kind": "module"
+    },
+    "openconfig-network-instance": {
+      "revision": "2022-07-04",
+      "kind": "module"
+    },
+    "openconfig-network-instance-l2": {
+      "revision": "2022-07-04",
+      "kind": "submodule"
+    },
+    "openconfig-network-instance-l3": {
+      "revision": "2018-11-21",
+      "kind": "module"
+    },
+    "openconfig-network-instance-types": {
+      "revision": "2021-07-14",
+      "kind": "module"
+    },
+    "openconfig-ospf-types": {
+      "revision": "2018-11-21",
+      "kind": "module"
+    },
+    "openconfig-ospfv2": {
+      "revision": "2022-02-10",
+      "kind": "module"
+    },
+    "openconfig-ospfv2-area": {
+      "revision": "2022-02-10",
+      "kind": "submodule"
+    },
+    "openconfig-ospfv2-area-interface": {
+      "revision": "2022-02-10",
+      "kind": "submodule"
+    },
+    "openconfig-ospfv2-common": {
+      "revision": "2022-02-10",
+      "kind": "submodule"
+    },
+    "openconfig-ospfv2-global": {
+      "revision": "2022-02-10",
+      "kind": "submodule"
+    },
+    "openconfig-ospfv2-lsdb": {
+      "revision": "2022-02-10",
+      "kind": "submodule"
+    },
+    "openconfig-packet-match": {
+      "revision": "2022-06-01",
+      "kind": "module"
+    },
+    "openconfig-packet-match-types": {
+      "revision": "2021-07-14",
+      "kind": "module"
+    },
+    "openconfig-pcep": {
+      "revision": "2022-02-11",
+      "kind": "module"
+    },
+    "openconfig-pf-forwarding-policies": {
+      "revision": "2023-04-25",
+      "kind": "submodule"
+    },
+    "openconfig-pf-interfaces": {
+      "revision": "2023-04-25",
+      "kind": "submodule"
+    },
+    "openconfig-pf-path-groups": {
+      "revision": "2023-04-25",
+      "kind": "submodule"
+    },
+    "openconfig-pim": {
+      "revision": "2021-06-16",
+      "kind": "module"
+    },
+    "openconfig-pim-types": {
+      "revision": "2018-11-21",
+      "kind": "module"
+    },
+    "openconfig-platform": {
+      "revision": "2023-11-28",
+      "kind": "module"
+    },
+    "openconfig-platform-common": {
+      "revision": "2023-11-28",
+      "kind": "submodule"
+    },
+    "openconfig-platform-types": {
+      "revision": "2024-04-30",
+      "kind": "module"
+    },
+    "openconfig-policy-forwarding": {
+      "revision": "2023-04-25",
+      "kind": "module"
+    },
+    "openconfig-policy-types": {
+      "revision": "2022-02-11",
+      "kind": "module"
+    },
+    "openconfig-rib-bgp": {
+      "revision": "2022-06-06",
+      "kind": "module"
+    },
+    "openconfig-rib-bgp-attributes": {
+      "revision": "2022-06-06",
+      "kind": "submodule"
+    },
+    "openconfig-rib-bgp-shared-attributes": {
+      "revision": "2022-06-06",
+      "kind": "submodule"
+    },
+    "openconfig-rib-bgp-table-attributes": {
+      "revision": "2022-06-06",
+      "kind": "submodule"
+    },
+    "openconfig-rib-bgp-tables": {
+      "revision": "2022-06-06",
+      "kind": "submodule"
+    },
+    "openconfig-rib-bgp-types": {
+      "revision": "2019-03-14",
+      "kind": "module"
+    },
+    "openconfig-routing-policy": {
+      "revision": "2023-10-11",
+      "kind": "module"
+    },
+    "openconfig-segment-routing": {
+      "revision": "2021-07-28",
+      "kind": "module"
+    },
+    "openconfig-segment-routing-types": {
+      "revision": "2020-02-04",
+      "kind": "module"
+    },
+    "openconfig-srte-policy": {
+      "revision": "2021-07-28",
+      "kind": "module"
+    },
+    "openconfig-transport-types": {
+      "revision": "2024-01-16",
+      "kind": "module"
+    },
+    "openconfig-types": {
+      "revision": "2024-01-31",
+      "kind": "module"
+    },
+    "openconfig-vlan": {
+      "revision": "2023-02-07",
+      "kind": "module"
+    },
+    "openconfig-vlan-types": {
+      "revision": "2022-05-24",
+      "kind": "module"
+    },
+    "openconfig-yang-types": {
+      "revision": "2024-05-30",
+      "kind": "module"
+    }
+  },
+  "supported_paths": [
+    "/Cisco-IOS-XR-config-cfgmgr-exec-oper:config-manager",
+    "/Cisco-IOS-XR-config-cfgmgr-exec-oper:config-manager/global",
+    "/Cisco-IOS-XR-config-cfgmgr-exec-oper:config-manager/global/config-commit",
+    "/Cisco-IOS-XR-config-cfgmgr-exec-oper:config-manager/global/config-commit/Cisco-IOS-XR-config-cfgmgr-exec-augmented-oper:last-commit-id",
+    "/Cisco-IOS-XR-install-oper:install",
+    "/Cisco-IOS-XR-install-oper:install/version",
+    "/Cisco-IOS-XR-install-oper:install/version/hardware-info",
+    "/Cisco-IOS-XR-install-oper:install/version/label",
+    "/openconfig-interfaces:interfaces",
+    "/openconfig-interfaces:interfaces/interface",
+    "/openconfig-interfaces:interfaces/interface/config",
+    "/openconfig-interfaces:interfaces/interface/config/enabled",
+    "/openconfig-interfaces:interfaces/interface/config/name",
+    "/openconfig-interfaces:interfaces/interface/config/type",
+    "/openconfig-interfaces:interfaces/interface/name",
+    "/openconfig-interfaces:interfaces/interface/subinterfaces",
+    "/openconfig-interfaces:interfaces/interface/subinterfaces/subinterface",
+    "/openconfig-interfaces:interfaces/interface/subinterfaces/subinterface/config",
+    "/openconfig-interfaces:interfaces/interface/subinterfaces/subinterface/config/index",
+    "/openconfig-interfaces:interfaces/interface/subinterfaces/subinterface/index",
+    "/openconfig-interfaces:interfaces/interface/subinterfaces/subinterface/openconfig-if-ip:ipv4",
+    "/openconfig-interfaces:interfaces/interface/subinterfaces/subinterface/openconfig-if-ip:ipv4/addresses",
+    "/openconfig-interfaces:interfaces/interface/subinterfaces/subinterface/openconfig-if-ip:ipv4/addresses/address",
+    "/openconfig-interfaces:interfaces/interface/subinterfaces/subinterface/openconfig-if-ip:ipv4/addresses/address/config",
+    "/openconfig-interfaces:interfaces/interface/subinterfaces/subinterface/openconfig-if-ip:ipv4/addresses/address/config/ip",
+    "/openconfig-interfaces:interfaces/interface/subinterfaces/subinterface/openconfig-if-ip:ipv4/addresses/address/config/prefix-length",
+    "/openconfig-interfaces:interfaces/interface/subinterfaces/subinterface/openconfig-if-ip:ipv4/addresses/address/ip",
+    "/openconfig-network-instance:network-instances",
+    "/openconfig-network-instance:network-instances/network-instance",
+    "/openconfig-network-instance:network-instances/network-instance/config",
+    "/openconfig-network-instance:network-instances/network-instance/config/enabled",
+    "/openconfig-network-instance:network-instances/network-instance/config/enabled-address-families",
+    "/openconfig-network-instance:network-instances/network-instance/config/name",
+    "/openconfig-network-instance:network-instances/network-instance/config/route-distinguisher",
+    "/openconfig-network-instance:network-instances/network-instance/config/type",
+    "/openconfig-network-instance:network-instances/network-instance/interfaces",
+    "/openconfig-network-instance:network-instances/network-instance/interfaces/interface",
+    "/openconfig-network-instance:network-instances/network-instance/interfaces/interface/config",
+    "/openconfig-network-instance:network-instances/network-instance/interfaces/interface/config/id",
+    "/openconfig-network-instance:network-instances/network-instance/interfaces/interface/config/interface",
+    "/openconfig-network-instance:network-instances/network-instance/interfaces/interface/config/subinterface",
+    "/openconfig-network-instance:network-instances/network-instance/interfaces/interface/id",
+    "/openconfig-network-instance:network-instances/network-instance/name",
+    "/openconfig-network-instance:network-instances/network-instance/protocols",
+    "/openconfig-network-instance:network-instances/network-instance/protocols/protocol",
+    "/openconfig-network-instance:network-instances/network-instance/protocols/protocol/bgp",
+    "/openconfig-network-instance:network-instances/network-instance/protocols/protocol/bgp/global",
+    "/openconfig-network-instance:network-instances/network-instance/protocols/protocol/bgp/global/config",
+    "/openconfig-network-instance:network-instances/network-instance/protocols/protocol/bgp/global/config/as",
+    "/openconfig-network-instance:network-instances/network-instance/protocols/protocol/bgp/global/config/router-id",
+    "/openconfig-network-instance:network-instances/network-instance/protocols/protocol/bgp/neighbors",
+    "/openconfig-network-instance:network-instances/network-instance/protocols/protocol/bgp/neighbors/neighbor",
+    "/openconfig-network-instance:network-instances/network-instance/protocols/protocol/bgp/neighbors/neighbor/afi-safis",
+    "/openconfig-network-instance:network-instances/network-instance/protocols/protocol/bgp/neighbors/neighbor/afi-safis/afi-safi",
+    "/openconfig-network-instance:network-instances/network-instance/protocols/protocol/bgp/neighbors/neighbor/afi-safis/afi-safi/afi-safi-name",
+    "/openconfig-network-instance:network-instances/network-instance/protocols/protocol/bgp/neighbors/neighbor/afi-safis/afi-safi/config",
+    "/openconfig-network-instance:network-instances/network-instance/protocols/protocol/bgp/neighbors/neighbor/afi-safis/afi-safi/config/afi-safi-name",
+    "/openconfig-network-instance:network-instances/network-instance/protocols/protocol/bgp/neighbors/neighbor/afi-safis/afi-safi/config/enabled",
+    "/openconfig-network-instance:network-instances/network-instance/protocols/protocol/bgp/neighbors/neighbor/apply-policy",
+    "/openconfig-network-instance:network-instances/network-instance/protocols/protocol/bgp/neighbors/neighbor/apply-policy/config",
+    "/openconfig-network-instance:network-instances/network-instance/protocols/protocol/bgp/neighbors/neighbor/apply-policy/config/export-policy",
+    "/openconfig-network-instance:network-instances/network-instance/protocols/protocol/bgp/neighbors/neighbor/apply-policy/config/import-policy",
+    "/openconfig-network-instance:network-instances/network-instance/protocols/protocol/bgp/neighbors/neighbor/config",
+    "/openconfig-network-instance:network-instances/network-instance/protocols/protocol/bgp/neighbors/neighbor/config/enabled",
+    "/openconfig-network-instance:network-instances/network-instance/protocols/protocol/bgp/neighbors/neighbor/config/neighbor-address",
+    "/openconfig-network-instance:network-instances/network-instance/protocols/protocol/bgp/neighbors/neighbor/config/peer-as",
+    "/openconfig-network-instance:network-instances/network-instance/protocols/protocol/bgp/neighbors/neighbor/neighbor-address",
+    "/openconfig-network-instance:network-instances/network-instance/protocols/protocol/bgp/neighbors/neighbor/state",
+    "/openconfig-network-instance:network-instances/network-instance/protocols/protocol/bgp/neighbors/neighbor/state/session-state",
+    "/openconfig-network-instance:network-instances/network-instance/protocols/protocol/config",
+    "/openconfig-network-instance:network-instances/network-instance/protocols/protocol/config/enabled",
+    "/openconfig-network-instance:network-instances/network-instance/protocols/protocol/config/identifier",
+    "/openconfig-network-instance:network-instances/network-instance/protocols/protocol/config/name",
+    "/openconfig-network-instance:network-instances/network-instance/protocols/protocol/identifier",
+    "/openconfig-network-instance:network-instances/network-instance/protocols/protocol/name",
+    "/openconfig-platform:components",
+    "/openconfig-platform:components/component",
+    "/openconfig-platform:components/component/name",
+    "/openconfig-platform:components/component/state",
+    "/openconfig-platform:components/component/state/temperature",
+    "/openconfig-platform:components/component/state/temperature/instant",
+    "/openconfig-routing-policy:routing-policy",
+    "/openconfig-routing-policy:routing-policy/policy-definitions",
+    "/openconfig-routing-policy:routing-policy/policy-definitions/policy-definition",
+    "/openconfig-routing-policy:routing-policy/policy-definitions/policy-definition/config",
+    "/openconfig-routing-policy:routing-policy/policy-definitions/policy-definition/config/name",
+    "/openconfig-routing-policy:routing-policy/policy-definitions/policy-definition/name",
+    "/openconfig-routing-policy:routing-policy/policy-definitions/policy-definition/statements",
+    "/openconfig-routing-policy:routing-policy/policy-definitions/policy-definition/statements/statement",
+    "/openconfig-routing-policy:routing-policy/policy-definitions/policy-definition/statements/statement/actions",
+    "/openconfig-routing-policy:routing-policy/policy-definitions/policy-definition/statements/statement/actions/config",
+    "/openconfig-routing-policy:routing-policy/policy-definitions/policy-definition/statements/statement/actions/config/policy-result",
+    "/openconfig-routing-policy:routing-policy/policy-definitions/policy-definition/statements/statement/config",
+    "/openconfig-routing-policy:routing-policy/policy-definitions/policy-definition/statements/statement/config/name",
+    "/openconfig-routing-policy:routing-policy/policy-definitions/policy-definition/statements/statement/name"
+  ],
+  "config_top_nodes": [
+    "ietf-interfaces:interfaces",
+    "openconfig-acl:acl",
+    "openconfig-bfd:bfd",
+    "openconfig-defined-sets:defined-sets",
+    "openconfig-interfaces:interfaces",
+    "openconfig-keychain:keychains",
+    "openconfig-network-instance:network-instances",
+    "openconfig-platform:components",
+    "openconfig-routing-policy:routing-policy"
+  ]
+}

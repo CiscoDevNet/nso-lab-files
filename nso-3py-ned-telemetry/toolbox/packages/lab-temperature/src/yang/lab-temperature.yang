@@ -1,0 +1,48 @@
+module lab-temperature {
+  yang-version 1.1;
+  namespace "urn:nso-telemetry-lab:temperature";
+  prefix lt;
+  import tailf-common { prefix tailf; }
+  import ietf-yang-types { prefix yang; }
+  typedef interval {
+    type decimal64 { fraction-digits 2; range "0.10..3600.00"; }
+    units seconds;
+  }
+  typedef monitor-state {
+    type enumeration { enum STOPPED; enum STARTING; enum RUNNING; enum STOPPING; enum ERROR; }
+  }
+  container lab-temperature {
+    container status {
+      config false;
+      tailf:cdb-oper { tailf:persistent true; }
+      leaf state { type monitor-state; default STOPPED; }
+      leaf generation { type yang:uuid; }
+      leaf interval-seconds { type interval; }
+      leaf broker-port { type uint16; }
+      leaf topic { type string; }
+      leaf last-error { type string; }
+    }
+    action start {
+      tailf:actionpoint lab-temperature-start;
+      input {
+        leaf interval-seconds { type interval; default 3; }
+        leaf broker-port { type uint16 { range "1..65535"; } default 9092; }
+        leaf topic { type string { pattern '[A-Za-z0-9][A-Za-z0-9._-]{0,99}'; } default nso-lab-temperature; }
+      }
+      output {
+        leaf state { type monitor-state; }
+        leaf generation { type yang:uuid; }
+        leaf period-centiseconds { type uint32; }
+        leaf reused { type boolean; }
+      }
+    }
+    action stop {
+      tailf:actionpoint lab-temperature-stop;
+      output { leaf state { type monitor-state; } leaf removed { type uint32; } }
+    }
+    action inspect {
+      tailf:actionpoint lab-temperature-inspect;
+      output { leaf json { type string; } }
+    }
+  }
+}

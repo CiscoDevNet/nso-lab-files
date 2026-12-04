@@ -1,0 +1,10 @@
+<ncs-package xmlns="http://tail-f.com/ns/ncs-packages">
+  <name>lab-vpn</name>
+  <package-version>1.0</package-version>
+  <description>Two-device telemetry-activated VRF-lite lab service</description>
+  <ncs-min-version>6.7</ncs-min-version>
+  <component>
+    <name>main</name>
+    <application><python-class-name>lab_vpn.main.Main</python-class-name></application>
+  </component>
+</ncs-package>

@@ -1,0 +1,4517 @@
+{
+  "format_version": 1,
+  "jar_count": 165,
+  "jars": [
+    {
+      "jar": "toolbox/prebuilt/cisco-iosxr_gnmi/private-jar/iosxr.jar",
+      "sha256": "857bd15bbda8982499f316c14cce529f9a45bd82f1f5eae95320a2667a2ed41e",
+      "kind": "Cisco package artifact",
+      "licence_statement": "Generated Cisco NED artifact; package and model terms apply",
+      "distribution_evidence": [],
+      "embedded_evidence": [],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/prebuilt/cisco-iosxr_gnmi/shared-jar/iosxr-ns.jar",
+      "sha256": "717c358f6d75ee332911f725b7421d2bfc647690586cea5f40e27c9522796b89",
+      "kind": "Cisco package artifact",
+      "licence_statement": "Generated Cisco NED artifact; package and model terms apply",
+      "distribution_evidence": [],
+      "embedded_evidence": [],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/prebuilt/ned-telemetry-plugin-api/shared-jar/ned-telemetry-plugin-api-1.0.jar",
+      "sha256": "03dbaa14933d11b0bd325f4223208926f171a3f3994c34846da507d920bfc26d",
+      "kind": "Cisco package artifact",
+      "licence_statement": "Cisco Telemetry Plugin API implementation; no open-source licence assigned by this collection",
+      "distribution_evidence": [],
+      "embedded_evidence": [],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/ant/lib/ant-antlr.jar",
+      "sha256": "c1c6b0b055421b22e943684d53952672b84afbc6fa451d7c3f49f94566ed358e",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in Ant LICENSE",
+      "distribution_evidence": [
+        "ant/LICENSE",
+        "ant/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE.txt",
+          "file": "embedded/6d62d1dd52f932865d6f1e28920d53d0a6f9730ef6b8e02c48d99f470e160a0d.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE.txt",
+          "file": "embedded/fc3fad39345282a2188acc3fca950fbd003a372c734da40586ec942c134c5b2b.txt"
+        }
+      ],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/ant/lib/ant-apache-bcel.jar",
+      "sha256": "2d31816854119dc8927bcbcb18f0d1f19b3fda6338aa4a763596e3fc2ef51a18",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in Ant LICENSE",
+      "distribution_evidence": [
+        "ant/LICENSE",
+        "ant/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE.txt",
+          "file": "embedded/6d62d1dd52f932865d6f1e28920d53d0a6f9730ef6b8e02c48d99f470e160a0d.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE.txt",
+          "file": "embedded/fc3fad39345282a2188acc3fca950fbd003a372c734da40586ec942c134c5b2b.txt"
+        }
+      ],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/ant/lib/ant-apache-bsf.jar",
+      "sha256": "b12a3fb3e94f69a611633fa5e642c0b6c424ff3b838d58d3cadb0538e1eb2658",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in Ant LICENSE",
+      "distribution_evidence": [
+        "ant/LICENSE",
+        "ant/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE.txt",
+          "file": "embedded/6d62d1dd52f932865d6f1e28920d53d0a6f9730ef6b8e02c48d99f470e160a0d.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE.txt",
+          "file": "embedded/fc3fad39345282a2188acc3fca950fbd003a372c734da40586ec942c134c5b2b.txt"
+        }
+      ],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/ant/lib/ant-apache-log4j.jar",
+      "sha256": "46814e09dfcfa67a91dd3704ed24ea3693ccb509370d1ec50497affecb4d25c4",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in Ant LICENSE",
+      "distribution_evidence": [
+        "ant/LICENSE",
+        "ant/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE.txt",
+          "file": "embedded/6d62d1dd52f932865d6f1e28920d53d0a6f9730ef6b8e02c48d99f470e160a0d.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE.txt",
+          "file": "embedded/fc3fad39345282a2188acc3fca950fbd003a372c734da40586ec942c134c5b2b.txt"
+        }
+      ],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/ant/lib/ant-apache-oro.jar",
+      "sha256": "f370e1e0867eb21eca664d3add459391786fb21ada3784687db12e8f7ba77dae",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in Ant LICENSE",
+      "distribution_evidence": [
+        "ant/LICENSE",
+        "ant/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE.txt",
+          "file": "embedded/6d62d1dd52f932865d6f1e28920d53d0a6f9730ef6b8e02c48d99f470e160a0d.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE.txt",
+          "file": "embedded/fc3fad39345282a2188acc3fca950fbd003a372c734da40586ec942c134c5b2b.txt"
+        }
+      ],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/ant/lib/ant-apache-regexp.jar",
+      "sha256": "1ca912ace30db4b7d9f30d94a18a3dde3ee07610b613495d356db3656ffe0cc4",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in Ant LICENSE",
+      "distribution_evidence": [
+        "ant/LICENSE",
+        "ant/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE.txt",
+          "file": "embedded/6d62d1dd52f932865d6f1e28920d53d0a6f9730ef6b8e02c48d99f470e160a0d.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE.txt",
+          "file": "embedded/fc3fad39345282a2188acc3fca950fbd003a372c734da40586ec942c134c5b2b.txt"
+        }
+      ],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/ant/lib/ant-apache-resolver.jar",
+      "sha256": "9c07b185d8c0369ae7d386181d8fcf00b50cb255d2c32c311d82291eeeb703ed",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in Ant LICENSE",
+      "distribution_evidence": [
+        "ant/LICENSE",
+        "ant/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE.txt",
+          "file": "embedded/6d62d1dd52f932865d6f1e28920d53d0a6f9730ef6b8e02c48d99f470e160a0d.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE.txt",
+          "file": "embedded/fc3fad39345282a2188acc3fca950fbd003a372c734da40586ec942c134c5b2b.txt"
+        }
+      ],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/ant/lib/ant-apache-xalan2.jar",
+      "sha256": "9c17bb1e5f642ad628261f74cfd7b56a4c777103caea169986cf2ff67225c6a4",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in Ant LICENSE",
+      "distribution_evidence": [
+        "ant/LICENSE",
+        "ant/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE.txt",
+          "file": "embedded/6d62d1dd52f932865d6f1e28920d53d0a6f9730ef6b8e02c48d99f470e160a0d.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE.txt",
+          "file": "embedded/fc3fad39345282a2188acc3fca950fbd003a372c734da40586ec942c134c5b2b.txt"
+        }
+      ],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/ant/lib/ant-commons-logging.jar",
+      "sha256": "f168fe2ec41e9361c07922cc8f07f6e285839966604aa197ece30e229b70cb5a",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in Ant LICENSE",
+      "distribution_evidence": [
+        "ant/LICENSE",
+        "ant/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE.txt",
+          "file": "embedded/6d62d1dd52f932865d6f1e28920d53d0a6f9730ef6b8e02c48d99f470e160a0d.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE.txt",
+          "file": "embedded/fc3fad39345282a2188acc3fca950fbd003a372c734da40586ec942c134c5b2b.txt"
+        }
+      ],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/ant/lib/ant-commons-net.jar",
+      "sha256": "5060e3ee475eec20713539ea892e9bf1f3afb0e21424da464e292c679869d3c1",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in Ant LICENSE",
+      "distribution_evidence": [
+        "ant/LICENSE",
+        "ant/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE.txt",
+          "file": "embedded/6d62d1dd52f932865d6f1e28920d53d0a6f9730ef6b8e02c48d99f470e160a0d.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE.txt",
+          "file": "embedded/fc3fad39345282a2188acc3fca950fbd003a372c734da40586ec942c134c5b2b.txt"
+        }
+      ],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/ant/lib/ant-imageio.jar",
+      "sha256": "0c7c47151065c0ea5da24605dec611f786d9fff877ef12f93985e6e2939f9a5c",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in Ant LICENSE",
+      "distribution_evidence": [
+        "ant/LICENSE",
+        "ant/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE.txt",
+          "file": "embedded/6d62d1dd52f932865d6f1e28920d53d0a6f9730ef6b8e02c48d99f470e160a0d.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE.txt",
+          "file": "embedded/fc3fad39345282a2188acc3fca950fbd003a372c734da40586ec942c134c5b2b.txt"
+        }
+      ],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/ant/lib/ant-jai.jar",
+      "sha256": "20f62b13f5d9563ba99a1487d39c2ed40afda189d822f3408f265e0c3b8a1dc5",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in Ant LICENSE",
+      "distribution_evidence": [
+        "ant/LICENSE",
+        "ant/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE.txt",
+          "file": "embedded/6d62d1dd52f932865d6f1e28920d53d0a6f9730ef6b8e02c48d99f470e160a0d.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE.txt",
+          "file": "embedded/fc3fad39345282a2188acc3fca950fbd003a372c734da40586ec942c134c5b2b.txt"
+        }
+      ],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/ant/lib/ant-jakartamail.jar",
+      "sha256": "497fa5e9dc734ed18e400806769e6060d6e7b1f39250968a4c720a26fe00f916",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in Ant LICENSE",
+      "distribution_evidence": [
+        "ant/LICENSE",
+        "ant/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE.txt",
+          "file": "embedded/6d62d1dd52f932865d6f1e28920d53d0a6f9730ef6b8e02c48d99f470e160a0d.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE.txt",
+          "file": "embedded/fc3fad39345282a2188acc3fca950fbd003a372c734da40586ec942c134c5b2b.txt"
+        }
+      ],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/ant/lib/ant-javamail.jar",
+      "sha256": "6d442fb7974dec927e947ab27d5e4827226700f91c8bc0859160246f5a914c88",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in Ant LICENSE",
+      "distribution_evidence": [
+        "ant/LICENSE",
+        "ant/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE.txt",
+          "file": "embedded/6d62d1dd52f932865d6f1e28920d53d0a6f9730ef6b8e02c48d99f470e160a0d.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE.txt",
+          "file": "embedded/fc3fad39345282a2188acc3fca950fbd003a372c734da40586ec942c134c5b2b.txt"
+        }
+      ],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/ant/lib/ant-jdepend.jar",
+      "sha256": "832caa141e52afa2f94ff6e819dbcf07df15fd603cd5999407fd7ea79aea43b3",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in Ant LICENSE",
+      "distribution_evidence": [
+        "ant/LICENSE",
+        "ant/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE.txt",
+          "file": "embedded/6d62d1dd52f932865d6f1e28920d53d0a6f9730ef6b8e02c48d99f470e160a0d.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE.txt",
+          "file": "embedded/fc3fad39345282a2188acc3fca950fbd003a372c734da40586ec942c134c5b2b.txt"
+        }
+      ],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/ant/lib/ant-jmf.jar",
+      "sha256": "50f865490493e75a65fce7875eec94b438e37dd3259589a0d5647979827f8ba1",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in Ant LICENSE",
+      "distribution_evidence": [
+        "ant/LICENSE",
+        "ant/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE.txt",
+          "file": "embedded/6d62d1dd52f932865d6f1e28920d53d0a6f9730ef6b8e02c48d99f470e160a0d.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE.txt",
+          "file": "embedded/fc3fad39345282a2188acc3fca950fbd003a372c734da40586ec942c134c5b2b.txt"
+        }
+      ],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/ant/lib/ant-jsch.jar",
+      "sha256": "e95f1be4aeff36e705500e3769b7cb7773fe819fe3e1a7d4b0b9a98dcafbef47",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in Ant LICENSE",
+      "distribution_evidence": [
+        "ant/LICENSE",
+        "ant/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE.txt",
+          "file": "embedded/6d62d1dd52f932865d6f1e28920d53d0a6f9730ef6b8e02c48d99f470e160a0d.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE.txt",
+          "file": "embedded/fc3fad39345282a2188acc3fca950fbd003a372c734da40586ec942c134c5b2b.txt"
+        }
+      ],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/ant/lib/ant-junit.jar",
+      "sha256": "abeabfa46305ee66e5aab522510f11d5ea605577048afa8d9799f1d44b79fe1c",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in Ant LICENSE",
+      "distribution_evidence": [
+        "ant/LICENSE",
+        "ant/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE.txt",
+          "file": "embedded/6d62d1dd52f932865d6f1e28920d53d0a6f9730ef6b8e02c48d99f470e160a0d.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE.txt",
+          "file": "embedded/fc3fad39345282a2188acc3fca950fbd003a372c734da40586ec942c134c5b2b.txt"
+        }
+      ],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/ant/lib/ant-junit4.jar",
+      "sha256": "caf05fe705e542aa5d927657a91b7def3931b7f1a0fb8e27e95a3a4a52089983",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in Ant LICENSE",
+      "distribution_evidence": [
+        "ant/LICENSE",
+        "ant/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE.txt",
+          "file": "embedded/6d62d1dd52f932865d6f1e28920d53d0a6f9730ef6b8e02c48d99f470e160a0d.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE.txt",
+          "file": "embedded/fc3fad39345282a2188acc3fca950fbd003a372c734da40586ec942c134c5b2b.txt"
+        }
+      ],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/ant/lib/ant-junitlauncher.jar",
+      "sha256": "4e5bbbbc3dc4a22c06db595aefc6895713e0ef15484c0ea45687baf6500cc651",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in Ant LICENSE",
+      "distribution_evidence": [
+        "ant/LICENSE",
+        "ant/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE.txt",
+          "file": "embedded/6d62d1dd52f932865d6f1e28920d53d0a6f9730ef6b8e02c48d99f470e160a0d.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE.txt",
+          "file": "embedded/fc3fad39345282a2188acc3fca950fbd003a372c734da40586ec942c134c5b2b.txt"
+        }
+      ],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/ant/lib/ant-launcher.jar",
+      "sha256": "b96e61ec45a9cbb2cf8d009c47ca544b451f419df105195a919205af7af47aa2",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in Ant LICENSE",
+      "distribution_evidence": [
+        "ant/LICENSE",
+        "ant/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE.txt",
+          "file": "embedded/6d62d1dd52f932865d6f1e28920d53d0a6f9730ef6b8e02c48d99f470e160a0d.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE.txt",
+          "file": "embedded/fc3fad39345282a2188acc3fca950fbd003a372c734da40586ec942c134c5b2b.txt"
+        }
+      ],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/ant/lib/ant-netrexx.jar",
+      "sha256": "6ded5dfb58eae19c9abc78276b20416147d41d2c4d65dd3e3d9e82663cd0bfd7",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in Ant LICENSE",
+      "distribution_evidence": [
+        "ant/LICENSE",
+        "ant/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE.txt",
+          "file": "embedded/6d62d1dd52f932865d6f1e28920d53d0a6f9730ef6b8e02c48d99f470e160a0d.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE.txt",
+          "file": "embedded/fc3fad39345282a2188acc3fca950fbd003a372c734da40586ec942c134c5b2b.txt"
+        }
+      ],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/ant/lib/ant-swing.jar",
+      "sha256": "61b5adbe55e12c50b445b4da4d4bcd81fdd06ab0580a4871e5b6cff478354e56",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in Ant LICENSE",
+      "distribution_evidence": [
+        "ant/LICENSE",
+        "ant/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE.txt",
+          "file": "embedded/6d62d1dd52f932865d6f1e28920d53d0a6f9730ef6b8e02c48d99f470e160a0d.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE.txt",
+          "file": "embedded/fc3fad39345282a2188acc3fca950fbd003a372c734da40586ec942c134c5b2b.txt"
+        }
+      ],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/ant/lib/ant-testutil.jar",
+      "sha256": "7611cc18b0e17d86d0c95c0492fe74fc2b40ba9d42605dc069441221ea8b99c2",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in Ant LICENSE",
+      "distribution_evidence": [
+        "ant/LICENSE",
+        "ant/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE.txt",
+          "file": "embedded/6d62d1dd52f932865d6f1e28920d53d0a6f9730ef6b8e02c48d99f470e160a0d.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE.txt",
+          "file": "embedded/fc3fad39345282a2188acc3fca950fbd003a372c734da40586ec942c134c5b2b.txt"
+        }
+      ],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/ant/lib/ant-xz.jar",
+      "sha256": "59b758591ad75747b8be65ffe0f591c2999e0e7b054c8b4f6825cf57c662b25c",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in Ant LICENSE",
+      "distribution_evidence": [
+        "ant/LICENSE",
+        "ant/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE.txt",
+          "file": "embedded/6d62d1dd52f932865d6f1e28920d53d0a6f9730ef6b8e02c48d99f470e160a0d.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE.txt",
+          "file": "embedded/fc3fad39345282a2188acc3fca950fbd003a372c734da40586ec942c134c5b2b.txt"
+        }
+      ],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/ant/lib/ant.jar",
+      "sha256": "a12d775f581ad87592b1b1c7ff6fa5bcf6bb784974b94c848b0695ae15765f46",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in Ant LICENSE",
+      "distribution_evidence": [
+        "ant/LICENSE",
+        "ant/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE.txt",
+          "file": "embedded/6d62d1dd52f932865d6f1e28920d53d0a6f9730ef6b8e02c48d99f470e160a0d.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE.txt",
+          "file": "embedded/fc3fad39345282a2188acc3fca950fbd003a372c734da40586ec942c134c5b2b.txt"
+        }
+      ],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/HdrHistogram-2.2.2.jar",
+      "sha256": "22d1d4316c4ec13a68b559e98c8256d69071593731da96136640f864fa14fad8",
+      "kind": "dependency",
+      "licence_statement": "BSD-2-Clause OR CC0-1.0",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE",
+        "kafka/licenses/hdrHistogram-BSD-2-clause"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE.txt",
+          "file": "embedded/ba550515c77c9e6f8b6a400381eacd3c47569297f8f27884801a95dff5309483.txt"
+        }
+      ],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/maven/org.hdrhistogram/HdrHistogram/pom.xml",
+          "declaration": {
+            "comments": "* This code was Written by Gil Tene of Azul Systems, and released to the\n                * public domain, as explained at http://creativecommons.org/publicdomain/zero/1.0/",
+            "name": "Public Domain, per Creative Commons CC0",
+            "url": "http://creativecommons.org/publicdomain/zero/1.0/"
+          }
+        },
+        {
+          "entry": "META-INF/maven/org.hdrhistogram/HdrHistogram/pom.xml",
+          "declaration": {
+            "name": "BSD-2-Clause",
+            "url": "https://opensource.org/licenses/BSD-2-Clause"
+          }
+        },
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: http://creativecommons.org/publicdomain/zero/1.0/, https://opensource.org/licenses/BSD-2-Clause"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/activation-1.1.1.jar",
+      "sha256": "ae475120e9fcd99b4b00b38329bd61cdc5eb754eee03fe66c01f50e137724f99",
+      "kind": "dependency",
+      "licence_statement": "CDDL/GPL terms; see embedded licence",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE",
+        "kafka/licenses/CDDL+GPL-1.1"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE.txt",
+          "file": "embedded/10f3b2b1bbdbba01667bfb3bee47ec989e7c577c244ba74846d55f31d8e2093c.txt"
+        }
+      ],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/aopalliance-repackaged-3.0.6.jar",
+      "sha256": "a82b6d1a348324ef88dc807c7cd7aaf633985cbff7b30036fb61a1b86981d840",
+      "kind": "dependency",
+      "licence_statement": "EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0; bundled-code exceptions in embedded notices",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE",
+        "kafka/licenses/eclipse-public-license-2.0"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE.md",
+          "file": "embedded/8f7ae33adf6bfb459833618ae0aef4b860cc4d03888952f1d72b435334ae1f8d.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE.md",
+          "file": "embedded/9eedd03ff6ccc7c63086dd621ede7fc970bffb0be845c28987642d9fb0e10d18.txt"
+        }
+      ],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: http://www.eclipse.org/legal/epl-2.0, https://www.gnu.org/software/classpath/license.html"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/argparse4j-0.7.0.jar",
+      "sha256": "65ceb669d88f63306c680f8088bbf765bbca72d288a61a03703000076c3d3f56",
+      "kind": "dependency",
+      "licence_statement": "MIT",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE",
+        "kafka/licenses/argparse-MIT"
+      ],
+      "embedded_evidence": [],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/maven/net.sourceforge.argparse4j/argparse4j/pom.xml",
+          "declaration": {
+            "name": "MIT",
+            "url": "https://raw.github.com/tatsuhiro-t/argparse4j/master/LICENSE.txt"
+          }
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/caffeine-3.2.0.jar",
+      "sha256": "ec411dfdf0c03f25218648ce89861630b71680e5858a9a7278ebac8e55cab3d7",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE",
+          "file": "embedded/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/classgraph-4.8.179.jar",
+      "sha256": "16558357f234052370109127a45d69a9bd6d8646925594792634486dc48b159d",
+      "kind": "dependency",
+      "licence_statement": "MIT",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE",
+        "kafka/licenses/classgraph-MIT"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "LICENSE-ClassGraph.txt",
+          "file": "embedded/4107216e853eee237beca89fe7d460271baf03eb70713f796bea46226b568944.txt"
+        }
+      ],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/maven/io.github.classgraph/classgraph/pom.xml",
+          "declaration": {
+            "name": "The MIT License (MIT)",
+            "url": "http://opensource.org/licenses/MIT",
+            "distribution": "repo"
+          }
+        },
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: http://opensource.org/licenses/MIT"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/commons-beanutils-1.11.0.jar",
+      "sha256": "9e44ba68ec9a3f21286fa2a8bbb003b735c0f69101bb43144b79f4f8aaa74709",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE.txt",
+          "file": "embedded/b1d2870f1a00e4d7f56576e5f0870cba109e041f8af66866cf5b499478e654e7.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE.txt",
+          "file": "embedded/811ee75471ca5c1a0281bd45bec469638c261e997ec82d28d34ab1ef59749df4.txt"
+        }
+      ],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/commons-collections-3.2.2.jar",
+      "sha256": "eeeae917917144a68a741d4c0dff66aa5c5c5fd85593ff217bced3fc8ca783b8",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE.txt",
+          "file": "embedded/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE.txt",
+          "file": "embedded/908eccd700fb68db2628eba3318ebe0cdce1fe8bbf79089b21530f2aef9f6adf.txt"
+        }
+      ],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/commons-digester-2.1.jar",
+      "sha256": "e0b2b980a84fc6533c5ce291f1917b32c507f62bcad64198fff44368c2196a3d",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE.txt",
+          "file": "embedded/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE.txt",
+          "file": "embedded/66cc700c3b71e517739d5de08fc34bbcc52382add43f0f2b40abbc8bfda447e9.txt"
+        }
+      ],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/commons-logging-1.3.5.jar",
+      "sha256": "6d7a744e4027649fbb50895df9497d109f98c766a637062fe8d2eabbb3140ba4",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE.txt",
+          "file": "embedded/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE.txt",
+          "file": "embedded/382465304e6c735306d536ffdf31e42e798526f73c2c980a2f61291b2f975cc8.txt"
+        }
+      ],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/commons-net-3.13.0.jar",
+      "sha256": "9e88444afadc9467f0bf3d328f93b9538da35a9be05cdee430766e64fddbd6c5",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE.txt",
+          "file": "embedded/b1d2870f1a00e4d7f56576e5f0870cba109e041f8af66866cf5b499478e654e7.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE.txt",
+          "file": "embedded/edc84ec4795f0a14adc26133c0481bb50bc1ca9517252bf19afa8265da2432ba.txt"
+        }
+      ],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/commons-validator-1.10.1.jar",
+      "sha256": "ed74711a78d793ca37f6075e4a1e93d107233dfd20d0bb17e32bad88d38e56aa",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE.txt",
+          "file": "embedded/b1d2870f1a00e4d7f56576e5f0870cba109e041f8af66866cf5b499478e654e7.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE.txt",
+          "file": "embedded/db76ceb221e9b4cd5d69fb8b4fb29c90b5983e0c84f74ccd15699fd96e54174d.txt"
+        }
+      ],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/connect-api-4.4.0.jar",
+      "sha256": "d37a0ff5a98a382bb89497e31561998130e8e8dbec1943fcf50e888f5aa5feb4",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in Kafka LICENSE/NOTICE",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "LICENSE",
+          "file": "embedded/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        },
+        {
+          "entry": "NOTICE",
+          "file": "embedded/e10a1d2b5812b6eeac08ec087512bbf649739ca23cb7ee610702acb976f42936.txt"
+        }
+      ],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/connect-basic-auth-extension-4.4.0.jar",
+      "sha256": "0e076cb030626c5209e58221e538070263fea058f9a37e47d3bdb3621240cab3",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in Kafka LICENSE/NOTICE",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "LICENSE",
+          "file": "embedded/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        },
+        {
+          "entry": "NOTICE",
+          "file": "embedded/e10a1d2b5812b6eeac08ec087512bbf649739ca23cb7ee610702acb976f42936.txt"
+        }
+      ],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/connect-file-4.4.0.jar",
+      "sha256": "1bf7b456ecc6f7e0218fa628082b71ab1a32fe1b335e31c6addce58fd82a3641",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in Kafka LICENSE/NOTICE",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "LICENSE",
+          "file": "embedded/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        },
+        {
+          "entry": "NOTICE",
+          "file": "embedded/e10a1d2b5812b6eeac08ec087512bbf649739ca23cb7ee610702acb976f42936.txt"
+        }
+      ],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/connect-json-4.4.0.jar",
+      "sha256": "36d0aa2ba4f59995e0b52ae788be88fef4be2a4e54f7a9f87a47bde466b2156c",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in Kafka LICENSE/NOTICE",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "LICENSE",
+          "file": "embedded/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        },
+        {
+          "entry": "NOTICE",
+          "file": "embedded/e10a1d2b5812b6eeac08ec087512bbf649739ca23cb7ee610702acb976f42936.txt"
+        }
+      ],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/connect-mirror-4.4.0.jar",
+      "sha256": "49b4421df6de6ac5b11ad7d993daa41e3dbf5068b95a14e3b982ea9442d81218",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in Kafka LICENSE/NOTICE",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "LICENSE",
+          "file": "embedded/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        },
+        {
+          "entry": "NOTICE",
+          "file": "embedded/e10a1d2b5812b6eeac08ec087512bbf649739ca23cb7ee610702acb976f42936.txt"
+        }
+      ],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/connect-mirror-client-4.4.0.jar",
+      "sha256": "86e2d6a261f7055f829e42e397f102efa29522d7f1c18fc48bfeb035bc82afb5",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in Kafka LICENSE/NOTICE",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "LICENSE",
+          "file": "embedded/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        },
+        {
+          "entry": "NOTICE",
+          "file": "embedded/e10a1d2b5812b6eeac08ec087512bbf649739ca23cb7ee610702acb976f42936.txt"
+        }
+      ],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/connect-runtime-4.4.0.jar",
+      "sha256": "1d086126228a8f21a1e45196b47815e0e50b379fbeea7d264715da1d259379b8",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in Kafka LICENSE/NOTICE",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "LICENSE",
+          "file": "embedded/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        },
+        {
+          "entry": "NOTICE",
+          "file": "embedded/e10a1d2b5812b6eeac08ec087512bbf649739ca23cb7ee610702acb976f42936.txt"
+        }
+      ],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/connect-transforms-4.4.0.jar",
+      "sha256": "4d777f41a429277e2d17c37cc6d999bf6c2eff398a2428f094739a9ce3c5ca1d",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in Kafka LICENSE/NOTICE",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "LICENSE",
+          "file": "embedded/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        },
+        {
+          "entry": "NOTICE",
+          "file": "embedded/e10a1d2b5812b6eeac08ec087512bbf649739ca23cb7ee610702acb976f42936.txt"
+        }
+      ],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/hash4j-0.22.0.jar",
+      "sha256": "23028a3fd006e530bf495f551083208187cafd8f80624d048eba56442f16a50e",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/hk2-api-3.0.6.jar",
+      "sha256": "c049a21a9fd9316c7e291a2bc28835f70d25affb623dc1599a83b6b84ec83a4f",
+      "kind": "dependency",
+      "licence_statement": "EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0; bundled-code exceptions in embedded notices",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE",
+        "kafka/licenses/eclipse-public-license-2.0"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE.md",
+          "file": "embedded/8f7ae33adf6bfb459833618ae0aef4b860cc4d03888952f1d72b435334ae1f8d.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE.md",
+          "file": "embedded/9eedd03ff6ccc7c63086dd621ede7fc970bffb0be845c28987642d9fb0e10d18.txt"
+        }
+      ],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: http://www.eclipse.org/legal/epl-2.0, https://www.gnu.org/software/classpath/license.html"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/hk2-locator-3.0.6.jar",
+      "sha256": "e2664d21b017c3aa1518b913264602bea604edc54d356103c10afba99abd04fc",
+      "kind": "dependency",
+      "licence_statement": "EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0; bundled-code exceptions in embedded notices",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE",
+        "kafka/licenses/eclipse-public-license-2.0"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE.md",
+          "file": "embedded/8f7ae33adf6bfb459833618ae0aef4b860cc4d03888952f1d72b435334ae1f8d.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE.md",
+          "file": "embedded/9eedd03ff6ccc7c63086dd621ede7fc970bffb0be845c28987642d9fb0e10d18.txt"
+        }
+      ],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: http://www.eclipse.org/legal/epl-2.0, https://www.gnu.org/software/classpath/license.html"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/hk2-utils-3.0.6.jar",
+      "sha256": "fc84d85a0744b576d9ec7db5845eeb998ed532a9450dd19c8c922c3ee6926206",
+      "kind": "dependency",
+      "licence_statement": "EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0; bundled-code exceptions in embedded notices",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE",
+        "kafka/licenses/eclipse-public-license-2.0"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE.md",
+          "file": "embedded/8f7ae33adf6bfb459833618ae0aef4b860cc4d03888952f1d72b435334ae1f8d.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE.md",
+          "file": "embedded/9eedd03ff6ccc7c63086dd621ede7fc970bffb0be845c28987642d9fb0e10d18.txt"
+        }
+      ],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: http://www.eclipse.org/legal/epl-2.0, https://www.gnu.org/software/classpath/license.html"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/jackson-annotations-2.21.jar",
+      "sha256": "53ca085f4a150f703f49e1aabd935bd03b43e1ea3d55d135438292af22cef56b",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE",
+          "file": "embedded/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE",
+          "file": "embedded/612b14bc77c944ce229cbba0d14919162cfea8ed802cbf06a8e865e032d03201.txt"
+        }
+      ],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/maven/com.fasterxml.jackson.core/jackson-annotations/pom.xml",
+          "declaration": {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+            "distribution": "repo"
+          }
+        },
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/jackson-core-2.21.7.jar",
+      "sha256": "8c5623b98f32d5f7e1287ff61ed50e08ab7b11381e991fff89327faabba42261",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/FastDoubleParser-LICENSE",
+          "file": "embedded/59067508e44346bf93dc9c5e4d673a67ecd77988c2020bb5e0f8667eb199f396.txt"
+        },
+        {
+          "entry": "META-INF/FastDoubleParser-ThirdParty-LICENSE",
+          "file": "embedded/dbc36f9422a40d58d1a214080583667cfd37d61c2fae1657d981edda2a60727f.txt"
+        },
+        {
+          "entry": "META-INF/LICENSE",
+          "file": "embedded/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE",
+          "file": "embedded/e6aef1c0f4cf5b0f802c16b31fce309b3c3737450b93c40d6291bf6540aae3d1.txt"
+        },
+        {
+          "entry": "META-INF/Schubfach-LICENSE",
+          "file": "embedded/12d39a6615219d73202300715e365bec2b958f858d1e837c8f2dace57f905969.txt"
+        }
+      ],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/maven/com.fasterxml.jackson.core/jackson-core/pom.xml",
+          "declaration": {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+            "distribution": "repo"
+          }
+        },
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/jackson-databind-2.21.7.jar",
+      "sha256": "1290c2795e93e8a6861a6c4d9ff0d844d32f5ea178362cb2721edf5561e828b1",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE",
+          "file": "embedded/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE",
+          "file": "embedded/612b14bc77c944ce229cbba0d14919162cfea8ed802cbf06a8e865e032d03201.txt"
+        }
+      ],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/maven/com.fasterxml.jackson.core/jackson-databind/pom.xml",
+          "declaration": {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+            "distribution": "repo"
+          }
+        },
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/jackson-dataformat-csv-2.21.7.jar",
+      "sha256": "588050148497158cabdc05c0ae3a7e123194a486b8c62745778fc6239f9b085e",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE",
+          "file": "embedded/a2f23537829a1fb07b38461edc08e5417c09c5b5d6a30c9c7bae6324d8aead51.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE",
+          "file": "embedded/5828ffe74ea0ee4bf896654026f05fed1ead1d22acd577cc1eec9be0bc0de1ed.txt"
+        }
+      ],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/maven/com.fasterxml.jackson.dataformat/jackson-dataformat-csv/pom.xml",
+          "declaration": {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+            "distribution": "repo"
+          }
+        },
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/jackson-dataformat-yaml-2.21.7.jar",
+      "sha256": "df2b3e6a194181dc067b7211d750926b4ae9e4f3c892a0005b8219a9b59be681",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE",
+          "file": "embedded/9e255394eb9f8cfdcdf599dd150d9ca3e922ab4d31cb5e83519479a91e1d3072.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE",
+          "file": "embedded/5828ffe74ea0ee4bf896654026f05fed1ead1d22acd577cc1eec9be0bc0de1ed.txt"
+        }
+      ],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/jackson-datatype-jdk8-2.21.7.jar",
+      "sha256": "b8f62f98363ed9aa259b3a479a64fcbe7e081158a8bec6733972e900d12f4e47",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE",
+          "file": "embedded/bc3d1a9b9fe02f5b9186447ca2896a63015e5e626eccfdda6a04bd7d71be3ce0.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE",
+          "file": "embedded/7347397a0665f6898b32894a1869a514251abef7da7620902b0e57c5026cf1ed.txt"
+        }
+      ],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/jackson-jakarta-rs-base-2.21.7.jar",
+      "sha256": "202b61a95e735d01ae03e411b8f6ae1245bbf19c87d4746c0204579f5c2e456b",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE",
+          "file": "embedded/b64781f5931c13ea843656147759ac25a8f430eca5cb59d3eed6316aef8d2d43.txt"
+        }
+      ],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/maven/com.fasterxml.jackson.jakarta.rs/jackson-jakarta-rs-base/pom.xml",
+          "declaration": {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+            "distribution": "repo"
+          }
+        },
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/jackson-jakarta-rs-json-provider-2.21.7.jar",
+      "sha256": "32473ee172e0c181ba63688ee4a94349de77de05bd4279d0846a9515a56bb0fe",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE",
+          "file": "embedded/b64781f5931c13ea843656147759ac25a8f430eca5cb59d3eed6316aef8d2d43.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE",
+          "file": "embedded/41c338db0adac3ea540c53845bd4cec40d437e843b22c84ae08375a4d6442543.txt"
+        }
+      ],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/maven/com.fasterxml.jackson.jakarta.rs/jackson-jakarta-rs-json-provider/pom.xml",
+          "declaration": {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+            "distribution": "repo"
+          }
+        },
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/jackson-module-blackbird-2.21.7.jar",
+      "sha256": "b41fb816cbaa5f2393136cf1c525e0d9a9f9bcea14207a09e8e703df53351596",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE",
+          "file": "embedded/489c71222effc6aff1ed5dfaab095ffd2a7aac4c5c1c44af0ee3e872f5b7d3bc.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE",
+          "file": "embedded/96e8710cf25ad68771bea2888a5ad7ba8a9176f3d40e82859f1dd6d8b4961148.txt"
+        }
+      ],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/maven/com.fasterxml.jackson.module/jackson-module-blackbird/pom.xml",
+          "declaration": {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+            "distribution": "repo"
+          }
+        },
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/jackson-module-jakarta-xmlbind-annotations-2.21.7.jar",
+      "sha256": "76054ca6e252e7142fec9c0e9a146bd8c43cde13dddf2d1cdaecd9db981c2ddc",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/maven/com.fasterxml.jackson.module/jackson-module-jakarta-xmlbind-annotations/pom.xml",
+          "declaration": {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+            "distribution": "repo"
+          }
+        },
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/jakarta.activation-2.0.1.jar",
+      "sha256": "b9e24b7dd6e07495562ea96531be3130c96dba4d78e1dfd88adbbdebf4332871",
+      "kind": "dependency",
+      "licence_statement": "BSD-3-Clause (EDL-1.0)",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE",
+        "kafka/licenses/eclipse-distribution-license-1.0"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE.md",
+          "file": "embedded/87eba02f8a415f1a25de6ca3ac6b5c77eb33f33f00ae5a5f9d6ee963147f7956.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE.md",
+          "file": "embedded/aec9d66e474fa5a26f57a2a99d4ca5b38969518caa8f5ea59767d13e4ff6080e.txt"
+        }
+      ],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: http://www.eclipse.org/org/documents/edl-v10.php"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/jakarta.activation-api-2.1.0.jar",
+      "sha256": "56e8d994095fe49c28138c60291482f66f18d12ac2b720e938697dce6a3135c7",
+      "kind": "dependency",
+      "licence_statement": "BSD-3-Clause (EDL-1.0)",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE",
+        "kafka/licenses/eclipse-distribution-license-1.0"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE.md",
+          "file": "embedded/87eba02f8a415f1a25de6ca3ac6b5c77eb33f33f00ae5a5f9d6ee963147f7956.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE.md",
+          "file": "embedded/aec9d66e474fa5a26f57a2a99d4ca5b38969518caa8f5ea59767d13e4ff6080e.txt"
+        }
+      ],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/maven/jakarta.activation/jakarta.activation-api/pom.xml",
+          "declaration": {
+            "name": "EDL 1.0",
+            "url": "http://www.eclipse.org/org/documents/edl-v10.php",
+            "distribution": "repo"
+          }
+        },
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: http://www.eclipse.org/org/documents/edl-v10.php"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/jakarta.annotation-api-2.1.1.jar",
+      "sha256": "5f65fdaf424eee2b55e1d882ba9bb376be93fb09b37b808be6e22e8851c909fe",
+      "kind": "dependency",
+      "licence_statement": "EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE",
+        "kafka/licenses/eclipse-public-license-2.0"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE.md",
+          "file": "embedded/6e1f002892b81cbe0647019b150c8a056efc1add565671a4f8af629b6cd2cc7b.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE.md",
+          "file": "embedded/3852834ebb4c2e04ecc18c9d099a05eab72cbd6edf35fb191390be6306019b4c.txt"
+        }
+      ],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/maven/jakarta.annotation/jakarta.annotation-api/pom.xml",
+          "declaration": {
+            "name": "EPL 2.0",
+            "url": "http://www.eclipse.org/legal/epl-2.0",
+            "distribution": "repo"
+          }
+        },
+        {
+          "entry": "META-INF/maven/jakarta.annotation/jakarta.annotation-api/pom.xml",
+          "declaration": {
+            "name": "GPL2 w/ CPE",
+            "url": "https://www.gnu.org/software/classpath/license.html",
+            "distribution": "repo"
+          }
+        },
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: http://www.eclipse.org/legal/epl-2.0, https://www.gnu.org/software/classpath/license.html"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/jakarta.inject-api-2.0.1.jar",
+      "sha256": "f7dc98062fccf14126abb751b64fab12c312566e8cbdc8483598bffcea93af7c",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE.txt",
+          "file": "embedded/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE.md",
+          "file": "embedded/992ed62dd3ee17d73ce6a4a5e02dd0fed9eb326bf386aa5304e6a512214df540.txt"
+        }
+      ],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/maven/jakarta.inject/jakarta.inject-api/pom.xml",
+          "declaration": {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+            "distribution": "repo"
+          }
+        },
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/jakarta.servlet-api-6.0.0.jar",
+      "sha256": "c034eb1afb158987dbb53a5fea0cadf611c8dae8daadd59c44d9d5ab70129cef",
+      "kind": "dependency",
+      "licence_statement": "EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE",
+        "kafka/licenses/eclipse-public-license-2.0"
+      ],
+      "embedded_evidence": [],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/maven/jakarta.servlet/jakarta.servlet-api/pom.xml",
+          "declaration": {
+            "name": "EPL 2.0",
+            "url": "http://www.eclipse.org/legal/epl-2.0",
+            "distribution": "repo"
+          }
+        },
+        {
+          "entry": "META-INF/maven/jakarta.servlet/jakarta.servlet-api/pom.xml",
+          "declaration": {
+            "name": "GPL2 w/ CPE",
+            "url": "https://www.gnu.org/software/classpath/license.html",
+            "distribution": "repo"
+          }
+        },
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: http://www.eclipse.org/legal/epl-2.0, https://www.gnu.org/software/classpath/license.html"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/jakarta.validation-api-3.0.2.jar",
+      "sha256": "291c25e6910cc6a7ebd96d4c6baebf6d7c37676c5482c2d96146e901b62c1fc9",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/maven/jakarta.validation/jakarta.validation-api/pom.xml",
+          "declaration": {
+            "name": "Apache License 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        },
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/jakarta.ws.rs-api-3.1.0.jar",
+      "sha256": "6b3b3628b8b4aedda0d24c3354335e985497d8ef3c510b8f3028e920d5b8663d",
+      "kind": "dependency",
+      "licence_statement": "EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE",
+        "kafka/licenses/eclipse-public-license-2.0"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE.md",
+          "file": "embedded/6e1f002892b81cbe0647019b150c8a056efc1add565671a4f8af629b6cd2cc7b.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE.md",
+          "file": "embedded/92d8933dc362b0f0246fd291f721ef487144e8a7f93c9b095feca872a2e3b4c1.txt"
+        }
+      ],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/maven/jakarta.ws.rs/jakarta.ws.rs-api/pom.xml",
+          "declaration": {
+            "name": "EPL-2.0",
+            "url": "http://www.eclipse.org/legal/epl-2.0",
+            "distribution": "repo"
+          }
+        },
+        {
+          "entry": "META-INF/maven/jakarta.ws.rs/jakarta.ws.rs-api/pom.xml",
+          "declaration": {
+            "name": "GPL-2.0-with-classpath-exception",
+            "url": "https://www.gnu.org/software/classpath/license.html",
+            "distribution": "repo"
+          }
+        },
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: http://www.eclipse.org/legal/epl-2.0, https://www.gnu.org/software/classpath/license.html"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/jakarta.xml.bind-api-3.0.1.jar",
+      "sha256": "b8fb4bee3ff5b5c1ef77144d8411316018d7bbd41fcf1ede0646f7978546b867",
+      "kind": "dependency",
+      "licence_statement": "BSD-3-Clause (EDL-1.0)",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE",
+        "kafka/licenses/eclipse-distribution-license-1.0"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE.md",
+          "file": "embedded/dcbbdbb512a272b5f1e01e82225a23eba92406ec28f7b36e490057478d8d1570.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE.md",
+          "file": "embedded/190bb88e764baa914edd55f80952d0fe63795a4986176afb6b41705e5612c458.txt"
+        }
+      ],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: http://www.eclipse.org/org/documents/edl-v10.php"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/javassist-3.30.2-GA.jar",
+      "sha256": "eba37290994b5e4868f3af98ff113f6244a6b099385d9ad46881307d3cb01aaf",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/maven/org.javassist/javassist/pom.xml",
+          "declaration": {
+            "name": "MPL 1.1",
+            "url": "https://www.mozilla.org/en-US/MPL/1.1/"
+          }
+        },
+        {
+          "entry": "META-INF/maven/org.javassist/javassist/pom.xml",
+          "declaration": {
+            "name": "LGPL 2.1",
+            "url": "https://www.gnu.org/licenses/lgpl-2.1.html"
+          }
+        },
+        {
+          "entry": "META-INF/maven/org.javassist/javassist/pom.xml",
+          "declaration": {
+            "name": "Apache License 2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0"
+          }
+        },
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: https://www.mozilla.org/en-US/MPL/1.1/, https://www.gnu.org/licenses/lgpl-2.1.html, https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/javax.activation-api-1.2.0.jar",
+      "sha256": "43fdef0b5b6ceb31b0424b208b930c74ab58fac2ceeb7b3f6fd3aeb8b5ca4393",
+      "kind": "dependency",
+      "licence_statement": "CDDL/GPL terms; see embedded licence",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE",
+        "kafka/licenses/CDDL+GPL-1.1"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE.txt",
+          "file": "embedded/a14851d626df4d0298a117ac41788bca73a9c24c2ecc2a12fa2a1101ee9fddc8.txt"
+        }
+      ],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: https://github.com/javaee/activation/blob/master/LICENSE.txt"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/jaxb-api-2.3.1.jar",
+      "sha256": "88b955a0df57880a26a74708bc34f74dcaf8ebf4e78843a28b50eae945732b06",
+      "kind": "dependency",
+      "licence_statement": "CDDL/GPL terms; see embedded licence",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE",
+        "kafka/licenses/CDDL+GPL-1.1"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE.txt",
+          "file": "embedded/5c9d2d07ef2e47ae9c2af9f192c30549b148b9b57a06043ac2fd236250ef8521.txt"
+        }
+      ],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: https://oss.oracle.com/licenses/CDDL+GPL-1.1, https://oss.oracle.com/licenses/CDDL+GPL-1.1"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/jersey-client-3.1.10.jar",
+      "sha256": "96cf86c23b515da20a30a39633a920f12a420d1e5f02c55ef5577ca2694d11c6",
+      "kind": "dependency",
+      "licence_statement": "EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0; bundled-code exceptions in embedded notices",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE",
+        "kafka/licenses/eclipse-public-license-2.0"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE.md",
+          "file": "embedded/3b6f2a5d22e00be63fbd8c241291cbd00daf803028451c50cf1bd039a9e54272.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE.md",
+          "file": "embedded/79239595de2ea5584804aabcfc85615d6c3ccc7a6c8e5495c4ed0e8db20e3893.txt"
+        }
+      ],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: http://www.eclipse.org/legal/epl-2.0, https://www.gnu.org/software/classpath/license.html, http://www.eclipse.org/org/documents/edl-v10.php, https://opensource.org/licenses/BSD-2-Clause, http://www.apache.org/licenses/LICENSE-2.0.html, https://creativecommons.org/publicdomain/zero/1.0/, https://asm.ow2.io/license.html, jquery.org/license, http://www.opensource.org/licenses/mit-license.php, https://www.w3.org/Consortium/Legal/copyright-documents-19990405"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/jersey-common-3.1.10.jar",
+      "sha256": "b8df5de87d48d6abf555f340755a056c8cb29a660af958e959db8a4cb3552b54",
+      "kind": "dependency",
+      "licence_statement": "EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0; bundled-code exceptions in embedded notices",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE",
+        "kafka/licenses/eclipse-public-license-2.0"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE.md",
+          "file": "embedded/3b6f2a5d22e00be63fbd8c241291cbd00daf803028451c50cf1bd039a9e54272.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE.markdown",
+          "file": "embedded/4526bc80d89d6fc7141376a7771f68fc2b274a38f7ce7778c06f98a4ac59c612.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE.md",
+          "file": "embedded/79239595de2ea5584804aabcfc85615d6c3ccc7a6c8e5495c4ed0e8db20e3893.txt"
+        }
+      ],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/maven/org.glassfish.jersey.core/jersey-common/pom.xml",
+          "declaration": {
+            "name": "EPL 2.0",
+            "url": "http://www.eclipse.org/legal/epl-2.0",
+            "distribution": "repo",
+            "comments": "Except for Guava, JSR-166 files, Dropwizard Monitoring inspired classes, ASM and Jackson JAX-RS Providers.\n                See also https://github.com/eclipse-ee4j/jersey/blob/master/NOTICE.md"
+          }
+        },
+        {
+          "entry": "META-INF/maven/org.glassfish.jersey.core/jersey-common/pom.xml",
+          "declaration": {
+            "name": "The GNU General Public License (GPL), Version 2, With Classpath Exception",
+            "url": "https://www.gnu.org/software/classpath/license.html",
+            "distribution": "repo",
+            "comments": "Except for Guava, and JSR-166 files.\n                See also https://github.com/eclipse-ee4j/jersey/blob/master/NOTICE.md"
+          }
+        },
+        {
+          "entry": "META-INF/maven/org.glassfish.jersey.core/jersey-common/pom.xml",
+          "declaration": {
+            "name": "Apache License, 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.html",
+            "distribution": "repo",
+            "comments": "Google Guava @ org.glassfish.jersey.internal.guava"
+          }
+        },
+        {
+          "entry": "META-INF/maven/org.glassfish.jersey.core/jersey-common/pom.xml",
+          "declaration": {
+            "name": "Public Domain",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "distribution": "repo",
+            "comments": "JSR-166 Extension to JEP 266 @ org.glassfish.jersey.internal.jsr166"
+          }
+        },
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: http://www.eclipse.org/legal/epl-2.0, https://www.gnu.org/software/classpath/license.html, http://www.apache.org/licenses/LICENSE-2.0.html, https://creativecommons.org/publicdomain/zero/1.0/"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/jersey-container-servlet-3.1.10.jar",
+      "sha256": "4aadc66d2d36afb273b3898581d6aa51e0f992308d56fd51b8e3201efa461f67",
+      "kind": "dependency",
+      "licence_statement": "EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0; bundled-code exceptions in embedded notices",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE",
+        "kafka/licenses/eclipse-public-license-2.0"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE.md",
+          "file": "embedded/3b6f2a5d22e00be63fbd8c241291cbd00daf803028451c50cf1bd039a9e54272.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE.md",
+          "file": "embedded/79239595de2ea5584804aabcfc85615d6c3ccc7a6c8e5495c4ed0e8db20e3893.txt"
+        }
+      ],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: http://www.eclipse.org/legal/epl-2.0, https://www.gnu.org/software/classpath/license.html, http://www.eclipse.org/org/documents/edl-v10.php, https://opensource.org/licenses/BSD-2-Clause, http://www.apache.org/licenses/LICENSE-2.0.html, https://creativecommons.org/publicdomain/zero/1.0/, https://asm.ow2.io/license.html, jquery.org/license, http://www.opensource.org/licenses/mit-license.php, https://www.w3.org/Consortium/Legal/copyright-documents-19990405"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/jersey-container-servlet-core-3.1.10.jar",
+      "sha256": "fd15e7e37215d772ccdae8d4076c41a11ad3fec9ca88a1f8a8f6dacf4663bb69",
+      "kind": "dependency",
+      "licence_statement": "EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0; bundled-code exceptions in embedded notices",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE",
+        "kafka/licenses/eclipse-public-license-2.0"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE.md",
+          "file": "embedded/3b6f2a5d22e00be63fbd8c241291cbd00daf803028451c50cf1bd039a9e54272.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE.md",
+          "file": "embedded/79239595de2ea5584804aabcfc85615d6c3ccc7a6c8e5495c4ed0e8db20e3893.txt"
+        }
+      ],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: http://www.eclipse.org/legal/epl-2.0, https://www.gnu.org/software/classpath/license.html, http://www.eclipse.org/org/documents/edl-v10.php, https://opensource.org/licenses/BSD-2-Clause, http://www.apache.org/licenses/LICENSE-2.0.html, https://creativecommons.org/publicdomain/zero/1.0/, https://asm.ow2.io/license.html, jquery.org/license, http://www.opensource.org/licenses/mit-license.php, https://www.w3.org/Consortium/Legal/copyright-documents-19990405"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/jersey-hk2-3.1.10.jar",
+      "sha256": "00ed71c496a856ac1f73272482a7abe27b5a96b823c29cc08f4b708c8d3e647e",
+      "kind": "dependency",
+      "licence_statement": "EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0; bundled-code exceptions in embedded notices",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE",
+        "kafka/licenses/eclipse-public-license-2.0"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE.md",
+          "file": "embedded/3b6f2a5d22e00be63fbd8c241291cbd00daf803028451c50cf1bd039a9e54272.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE.md",
+          "file": "embedded/79239595de2ea5584804aabcfc85615d6c3ccc7a6c8e5495c4ed0e8db20e3893.txt"
+        }
+      ],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: http://www.eclipse.org/legal/epl-2.0, https://www.gnu.org/software/classpath/license.html, http://www.eclipse.org/org/documents/edl-v10.php, https://opensource.org/licenses/BSD-2-Clause, http://www.apache.org/licenses/LICENSE-2.0.html, https://creativecommons.org/publicdomain/zero/1.0/, https://asm.ow2.io/license.html, jquery.org/license, http://www.opensource.org/licenses/mit-license.php, https://www.w3.org/Consortium/Legal/copyright-documents-19990405"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/jersey-server-3.1.10.jar",
+      "sha256": "1b33a9be417b72f7ceef3afe9780781b66122b0f1db78f2f82502988072cfab0",
+      "kind": "dependency",
+      "licence_statement": "EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0; bundled-code exceptions in embedded notices",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE",
+        "kafka/licenses/eclipse-public-license-2.0"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE.md",
+          "file": "embedded/3b6f2a5d22e00be63fbd8c241291cbd00daf803028451c50cf1bd039a9e54272.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE.markdown",
+          "file": "embedded/ebcc09dd99b48842dfc04466b4f308d7a0f3d1be8f024c530feb64cf05675263.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE.md",
+          "file": "embedded/79239595de2ea5584804aabcfc85615d6c3ccc7a6c8e5495c4ed0e8db20e3893.txt"
+        }
+      ],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/maven/org.glassfish.jersey.core/jersey-server/pom.xml",
+          "declaration": {
+            "name": "EPL 2.0",
+            "url": "http://www.eclipse.org/legal/epl-2.0",
+            "distribution": "repo",
+            "comments": "Except for Guava, JSR-166 files, Dropwizard Monitoring inspired classes, ASM and Jackson JAX-RS Providers.\n                See also https://github.com/eclipse-ee4j/jersey/blob/master/NOTICE.md"
+          }
+        },
+        {
+          "entry": "META-INF/maven/org.glassfish.jersey.core/jersey-server/pom.xml",
+          "declaration": {
+            "name": "The GNU General Public License (GPL), Version 2, With Classpath Exception",
+            "url": "https://www.gnu.org/software/classpath/license.html",
+            "distribution": "repo",
+            "comments": "Except for Dropwizard Monitoring inspired classes and ASM.\n                See also https://github.com/eclipse-ee4j/jersey/blob/master/NOTICE.md"
+          }
+        },
+        {
+          "entry": "META-INF/maven/org.glassfish.jersey.core/jersey-server/pom.xml",
+          "declaration": {
+            "name": "Apache License, 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.html",
+            "distribution": "repo",
+            "comments": "Dropwizard Monitoring inspired classes @ org.glassfish.jersey.server.internal.monitoring.core"
+          }
+        },
+        {
+          "entry": "META-INF/maven/org.glassfish.jersey.core/jersey-server/pom.xml",
+          "declaration": {
+            "name": "Modified BSD",
+            "url": "https://asm.ow2.io/license.html",
+            "distribution": "repo",
+            "comments": "ASM @ jersey.repackaged.org.objectweb.asm"
+          }
+        },
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: http://www.eclipse.org/legal/epl-2.0, https://www.gnu.org/software/classpath/license.html, http://www.apache.org/licenses/LICENSE-2.0.html, https://asm.ow2.io/license.html"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/jetty-alpn-client-12.0.39.jar",
+      "sha256": "131fd1b0d62872f44f92332c061397cebf0480898b7b302740d08c1a853e3d08",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: https://www.eclipse.org/legal/epl-2.0/, https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/jetty-client-12.0.39.jar",
+      "sha256": "bc2bf4cc3942a34f0ac0ba30ca343bc54d4698d6a5f4b0eba8b84425208923ca",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: https://www.eclipse.org/legal/epl-2.0/, https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/jetty-ee10-servlet-12.0.39.jar",
+      "sha256": "310d0f0f803575fac4d1550ac0dc7c4f7e60f86f1867c747391dc936031e7797",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: https://www.eclipse.org/legal/epl-2.0/, https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/jetty-ee10-servlets-12.0.39.jar",
+      "sha256": "9231f22549934b0d10588154f86459b2eec8ccb50c3ec493c1dde4d2d12d9543",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: https://www.eclipse.org/legal/epl-2.0/, https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/jetty-http-12.0.39.jar",
+      "sha256": "1bbccba6e05bb1e738018d224e00455a81260a89faa97b6b56f1998149b2ce01",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: https://www.eclipse.org/legal/epl-2.0/, https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/jetty-io-12.0.39.jar",
+      "sha256": "b021ebb8eb8d9074b98184ff83f8e57dc224b86c4414e72cf77f9d314149a77d",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: https://www.eclipse.org/legal/epl-2.0/, https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/jetty-security-12.0.39.jar",
+      "sha256": "88d9c86676f49d64fa19a7c43be368b1b8726b910f70185ce8df723ea2224b35",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: https://www.eclipse.org/legal/epl-2.0/, https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/jetty-server-12.0.39.jar",
+      "sha256": "3a2f2c445016ce2371d1a0577a9e69c225f9b82d431bac6bb4e530bf30b010bf",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: https://www.eclipse.org/legal/epl-2.0/, https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/jetty-session-12.0.39.jar",
+      "sha256": "62de5256e331f68c7191533dbd928197b99221293054cb339be7c790636f3007",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: https://www.eclipse.org/legal/epl-2.0/, https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/jetty-util-12.0.39.jar",
+      "sha256": "5034589c368cce15eb80171f41c399391b60d3649bde2bafe48f4b6a1c7e84df",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: https://www.eclipse.org/legal/epl-2.0/, https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/jline-native-3.30.16.jar",
+      "sha256": "e6bacede8a1b15641f1eea3a4c1096beaf3dc660000a37455cde627ec839023b",
+      "kind": "dependency",
+      "licence_statement": "BSD-3-Clause",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE",
+        "kafka/licenses/jline-BSD-3-clause"
+      ],
+      "embedded_evidence": [],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: https://opensource.org/licenses/BSD-3-Clause"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/jline-reader-3.30.16.jar",
+      "sha256": "3bdbc857bc81dd4aa5f31ed30666c970cddd5f8c935537cf3c82b1d161a7c63d",
+      "kind": "dependency",
+      "licence_statement": "BSD-3-Clause",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE",
+        "kafka/licenses/jline-BSD-3-clause"
+      ],
+      "embedded_evidence": [],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: https://opensource.org/licenses/BSD-3-Clause"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/jline-terminal-3.30.16.jar",
+      "sha256": "9266b1656f802aeb867cf899c3ba8dc7c52f8208006cb7d31ee1097c7339dc8d",
+      "kind": "dependency",
+      "licence_statement": "BSD-3-Clause",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE",
+        "kafka/licenses/jline-BSD-3-clause"
+      ],
+      "embedded_evidence": [],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: https://opensource.org/licenses/BSD-3-Clause"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/jopt-simple-5.0.4.jar",
+      "sha256": "df26cc58f235f477db07f753ba5a3ab243ebe5789d9f89ecf68dd62ea9a66c28",
+      "kind": "dependency",
+      "licence_statement": "MIT",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE",
+        "kafka/licenses/jopt-simple-MIT"
+      ],
+      "embedded_evidence": [],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/maven/net.sf.jopt-simple/jopt-simple/pom.xml",
+          "declaration": {
+            "name": "The MIT License",
+            "url": "http://www.opensource.org/licenses/mit-license.php",
+            "distribution": "repo"
+          }
+        },
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: http://www.opensource.org/licenses/mit-license.php"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/jose4j-0.9.6.jar",
+      "sha256": "7314af50cde9c99e8eaf43eee617a23edcc6bb43036221064355094999d837ef",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/maven/org.bitbucket.b_c/jose4j/pom.xml",
+          "declaration": {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        },
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/jspecify-1.0.0.jar",
+      "sha256": "1fad6e6be7557781e4d33729d49ae1cdc8fdda6fe477bb0cc68ce351eafdfbab",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/kafka-clients-4.4.0.jar",
+      "sha256": "9e4514622675f9b24c83373d0d5b35dd7a4dba34bad69762fe90a9e54cfb71de",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in Kafka LICENSE/NOTICE",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "LICENSE",
+          "file": "embedded/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        },
+        {
+          "entry": "META-INF/LICENSE.txt",
+          "file": "embedded/b1d2870f1a00e4d7f56576e5f0870cba109e041f8af66866cf5b499478e654e7.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE.txt",
+          "file": "embedded/edc84ec4795f0a14adc26133c0481bb50bc1ca9517252bf19afa8265da2432ba.txt"
+        },
+        {
+          "entry": "NOTICE",
+          "file": "embedded/e10a1d2b5812b6eeac08ec087512bbf649739ca23cb7ee610702acb976f42936.txt"
+        }
+      ],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/kafka-coordinator-common-4.4.0.jar",
+      "sha256": "6c645027e886b572fc2e78d24315d2c3555b2344aea8c5fde6f49df589f4bc8a",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in Kafka LICENSE/NOTICE",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "LICENSE",
+          "file": "embedded/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        },
+        {
+          "entry": "NOTICE",
+          "file": "embedded/e10a1d2b5812b6eeac08ec087512bbf649739ca23cb7ee610702acb976f42936.txt"
+        }
+      ],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/kafka-group-coordinator-4.4.0.jar",
+      "sha256": "28957c8b6b47e06e3612438027fa2117818e48ac7befeb4808d9b4b415b82f9d",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in Kafka LICENSE/NOTICE",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "LICENSE",
+          "file": "embedded/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        },
+        {
+          "entry": "NOTICE",
+          "file": "embedded/e10a1d2b5812b6eeac08ec087512bbf649739ca23cb7ee610702acb976f42936.txt"
+        }
+      ],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/kafka-group-coordinator-api-4.4.0.jar",
+      "sha256": "506c1bd3cf56b3dc3b39319eecfd0c8168062cb17bb0b7f45ce9f97ca36698e2",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in Kafka LICENSE/NOTICE",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "LICENSE",
+          "file": "embedded/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        },
+        {
+          "entry": "NOTICE",
+          "file": "embedded/e10a1d2b5812b6eeac08ec087512bbf649739ca23cb7ee610702acb976f42936.txt"
+        }
+      ],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/kafka-metadata-4.4.0.jar",
+      "sha256": "26ba6ebbf022a19e9420e18fa1d382fff1c007828b6bf32032c854dd00e81079",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in Kafka LICENSE/NOTICE",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "LICENSE",
+          "file": "embedded/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        },
+        {
+          "entry": "NOTICE",
+          "file": "embedded/e10a1d2b5812b6eeac08ec087512bbf649739ca23cb7ee610702acb976f42936.txt"
+        }
+      ],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/kafka-raft-4.4.0.jar",
+      "sha256": "b2de0c677eb89633fdbdfd5e00a46dcac684b02a9aa4409b7dbf6dc82b5e60e9",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in Kafka LICENSE/NOTICE",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "LICENSE",
+          "file": "embedded/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        },
+        {
+          "entry": "NOTICE",
+          "file": "embedded/e10a1d2b5812b6eeac08ec087512bbf649739ca23cb7ee610702acb976f42936.txt"
+        }
+      ],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/kafka-server-4.4.0.jar",
+      "sha256": "8ff196f798b55e4aef25981e10651c241669e8d89b4c1577070cc3e66947de84",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in Kafka LICENSE/NOTICE",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "LICENSE",
+          "file": "embedded/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        },
+        {
+          "entry": "NOTICE",
+          "file": "embedded/e10a1d2b5812b6eeac08ec087512bbf649739ca23cb7ee610702acb976f42936.txt"
+        }
+      ],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/kafka-server-common-4.4.0.jar",
+      "sha256": "987786824a52518d63f532e7460cce551149a9e97654efa7aaf7a0a34e4004cc",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in Kafka LICENSE/NOTICE",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "LICENSE",
+          "file": "embedded/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        },
+        {
+          "entry": "NOTICE",
+          "file": "embedded/e10a1d2b5812b6eeac08ec087512bbf649739ca23cb7ee610702acb976f42936.txt"
+        }
+      ],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/kafka-share-coordinator-4.4.0.jar",
+      "sha256": "d83e8ea6104666b217c9d4958b625ace81b00bbae136341b751ce8226a1dc731",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in Kafka LICENSE/NOTICE",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "LICENSE",
+          "file": "embedded/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        },
+        {
+          "entry": "NOTICE",
+          "file": "embedded/e10a1d2b5812b6eeac08ec087512bbf649739ca23cb7ee610702acb976f42936.txt"
+        }
+      ],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/kafka-shell-4.4.0.jar",
+      "sha256": "d89885515f9a22ca3477c0251914749dfd12627289c9c284b03dee23273f6524",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in Kafka LICENSE/NOTICE",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "LICENSE",
+          "file": "embedded/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        },
+        {
+          "entry": "NOTICE",
+          "file": "embedded/e10a1d2b5812b6eeac08ec087512bbf649739ca23cb7ee610702acb976f42936.txt"
+        }
+      ],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/kafka-storage-4.4.0.jar",
+      "sha256": "7186226265e8aee59a0871c1303ccb5872bffe6030dfd78154785be806157c37",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in Kafka LICENSE/NOTICE",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "LICENSE",
+          "file": "embedded/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        },
+        {
+          "entry": "NOTICE",
+          "file": "embedded/e10a1d2b5812b6eeac08ec087512bbf649739ca23cb7ee610702acb976f42936.txt"
+        }
+      ],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/kafka-storage-api-4.4.0.jar",
+      "sha256": "4ef3480e039832b898e4b6a15090dc3fd25fc12c1571dbdf426db3ceda134e3c",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in Kafka LICENSE/NOTICE",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "LICENSE",
+          "file": "embedded/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        },
+        {
+          "entry": "NOTICE",
+          "file": "embedded/e10a1d2b5812b6eeac08ec087512bbf649739ca23cb7ee610702acb976f42936.txt"
+        }
+      ],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/kafka-streams-4.4.0.jar",
+      "sha256": "5f700818dcb727b91c3e81e51b076533165154bf4444667f5de730f252e9b513",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in Kafka LICENSE/NOTICE",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "LICENSE",
+          "file": "embedded/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        },
+        {
+          "entry": "NOTICE",
+          "file": "embedded/e10a1d2b5812b6eeac08ec087512bbf649739ca23cb7ee610702acb976f42936.txt"
+        }
+      ],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/kafka-streams-examples-4.4.0.jar",
+      "sha256": "5b357c3c032417a43a0bc6aa4973c7740a0980711c27cf330f297753ecf5205d",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in Kafka LICENSE/NOTICE",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "LICENSE",
+          "file": "embedded/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        },
+        {
+          "entry": "NOTICE",
+          "file": "embedded/e10a1d2b5812b6eeac08ec087512bbf649739ca23cb7ee610702acb976f42936.txt"
+        }
+      ],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/kafka-streams-scala_2.13-4.4.0.jar",
+      "sha256": "29b214ba45ed434601aeec4ead2134a916a87e85b26925f6167d6a4f3ceb3e6b",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in Kafka LICENSE/NOTICE",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "LICENSE",
+          "file": "embedded/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        },
+        {
+          "entry": "NOTICE",
+          "file": "embedded/e10a1d2b5812b6eeac08ec087512bbf649739ca23cb7ee610702acb976f42936.txt"
+        }
+      ],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/kafka-streams-test-utils-4.4.0.jar",
+      "sha256": "39bc16beafc2847e5e55a327bbb4017a2f0050bb3bae92ccf6ae0c7b93950e5c",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in Kafka LICENSE/NOTICE",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "LICENSE",
+          "file": "embedded/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        },
+        {
+          "entry": "NOTICE",
+          "file": "embedded/e10a1d2b5812b6eeac08ec087512bbf649739ca23cb7ee610702acb976f42936.txt"
+        }
+      ],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/kafka-tools-4.4.0.jar",
+      "sha256": "5505c1612f07f74b8ade30c3662020c1a5c1cd0efd5f154ec8e676984e5df375",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in Kafka LICENSE/NOTICE",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "LICENSE",
+          "file": "embedded/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        },
+        {
+          "entry": "NOTICE",
+          "file": "embedded/e10a1d2b5812b6eeac08ec087512bbf649739ca23cb7ee610702acb976f42936.txt"
+        }
+      ],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/kafka-tools-api-4.4.0.jar",
+      "sha256": "fd3a1205f33a086b49882b6724b2c0c622847724cee2ef1f1b77d876a6a02830",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in Kafka LICENSE/NOTICE",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "LICENSE",
+          "file": "embedded/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        },
+        {
+          "entry": "NOTICE",
+          "file": "embedded/e10a1d2b5812b6eeac08ec087512bbf649739ca23cb7ee610702acb976f42936.txt"
+        }
+      ],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/kafka-transaction-coordinator-4.4.0.jar",
+      "sha256": "c639d68e98e1522da4a816adf5c1cf5810bae242aa76f551dacd744c1ed9a03f",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in Kafka LICENSE/NOTICE",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "LICENSE",
+          "file": "embedded/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        },
+        {
+          "entry": "NOTICE",
+          "file": "embedded/e10a1d2b5812b6eeac08ec087512bbf649739ca23cb7ee610702acb976f42936.txt"
+        }
+      ],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/kafka_2.13-4.4.0.jar",
+      "sha256": "2880caa1bd99e060f7a8e33df1d49f6b1a989385a6758c6a127ef8bcb38bb0b1",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in Kafka LICENSE/NOTICE",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "LICENSE",
+          "file": "embedded/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        },
+        {
+          "entry": "NOTICE",
+          "file": "embedded/e10a1d2b5812b6eeac08ec087512bbf649739ca23cb7ee610702acb976f42936.txt"
+        }
+      ],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/log4j-1.2-api-2.25.5.jar",
+      "sha256": "4dd812dc5a6343f542a9e0046b1ec78ecf10bdd5a8c15745101cdd8b9aa24974",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/DEPENDENCIES",
+          "file": "embedded/12f05c92d0aa08bb1bb3521c819fa2f127300208d09757a0195e9ca75ad22961.txt"
+        },
+        {
+          "entry": "META-INF/LICENSE",
+          "file": "embedded/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE",
+          "file": "embedded/e7544e9c7716f1c806dd3a950656c10c85b0ef1d2ea7320d2f96b01dd5733ddc.txt"
+        }
+      ],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/maven/org.apache.logging.log4j/log4j-1.2-api/pom.xml",
+          "declaration": {
+            "name": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+            "distribution": "repo"
+          }
+        },
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: \"Apache-2.0\";link=\"https://www.apache.org/licenses/LICENSE-2.0.txt\""
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/log4j-api-2.25.5.jar",
+      "sha256": "64777f73ea0b3104c04eb82befbdccc30a425a19e83ad06cb2f93aa303511863",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/DEPENDENCIES",
+          "file": "embedded/839e793a0e3bc8353e38108b5556072283fa479da1b3a2b93f29bac500c33336.txt"
+        },
+        {
+          "entry": "META-INF/LICENSE",
+          "file": "embedded/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE",
+          "file": "embedded/0b23e26a6260c82e2608899128a81a0c82e81f15d708779d0639227f6a2f801f.txt"
+        }
+      ],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/maven/org.apache.logging.log4j/log4j-api/pom.xml",
+          "declaration": {
+            "name": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+            "distribution": "repo"
+          }
+        },
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: \"Apache-2.0\";link=\"https://www.apache.org/licenses/LICENSE-2.0.txt\""
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/log4j-core-2.25.5.jar",
+      "sha256": "050c4f85deb48b055e9c041ac39043fbb79ce477841a11a1eb2969c86c6a0072",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/DEPENDENCIES",
+          "file": "embedded/a3a06993665def716de82f3ca6c5fd05a14fc35208dd267a500b0715b445d129.txt"
+        },
+        {
+          "entry": "META-INF/LICENSE",
+          "file": "embedded/e118ad8e5f2d3c71f0e7d6202d5829e7580ccd9e3609a546c692788e657afbe2.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE",
+          "file": "embedded/47481ebb980fb2d78204a80da2ccdb897c41aa34f43e0e5bcc06c1a32ea9ff48.txt"
+        }
+      ],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/maven/org.apache.logging.log4j/log4j-core/pom.xml",
+          "declaration": {
+            "name": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+            "distribution": "repo"
+          }
+        },
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: \"Apache-2.0\";link=\"https://www.apache.org/licenses/LICENSE-2.0.txt\""
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/log4j-slf4j-impl-2.25.5.jar",
+      "sha256": "3d25b926bc6025c47ec010459749c12aa66b9d5537ba1922d67d89a098a66607",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/DEPENDENCIES",
+          "file": "embedded/0d42e991961d25259749d1c8094fe10396f0adc685adfb7af12c828efc8d2ed7.txt"
+        },
+        {
+          "entry": "META-INF/LICENSE",
+          "file": "embedded/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE",
+          "file": "embedded/e954a8cab0319b5534228bb1a3f6194838bb4c768e5e6119fbeaabaf76bc556b.txt"
+        }
+      ],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/maven/org.apache.logging.log4j/log4j-slf4j-impl/pom.xml",
+          "declaration": {
+            "name": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+            "distribution": "repo"
+          }
+        },
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: \"Apache-2.0\";link=\"https://www.apache.org/licenses/LICENSE-2.0.txt\""
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/lz4-java-1.11.2.jar",
+      "sha256": "8a7458657938e9b692224db83aac458c13abd7a59ab75c3d3b08bd2233a646a2",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/maven/at.yawk.lz4/lz4-java/pom.xml",
+          "declaration": {
+            "name": "Apache License, Version 2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "distribution": "repo"
+          }
+        },
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: Apache License, Version 2.0;link=\"https://www.apache.org/licenses/LICENSE-2.0\""
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/maven-artifact-3.9.16.jar",
+      "sha256": "54cc1c1ef932e3d4a903352111b42b4d3c3ed8e7a1d0de73b625309d9c3ad3e8",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/DEPENDENCIES",
+          "file": "embedded/b69aa0f6a650ac8d5826e0a9d8681a49659acfc6b19b6fe975df1c9759de6126.txt"
+        },
+        {
+          "entry": "META-INF/LICENSE",
+          "file": "embedded/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE",
+          "file": "embedded/31be9ee92ec5e7816b8c5f0b8324890be657810b4497b29ae35b1e1c7852d097.txt"
+        }
+      ],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/metrics-core-2.2.0.jar",
+      "sha256": "6b7a14a6f34c10f8683f7b5e2f39df0f07b58c7dff0e468ebbc713905c46979c",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/opentelemetry-proto-1.3.2-alpha.jar",
+      "sha256": "5e5d61a86cbdbc1db8c806894b6e4e253ea151671903ed51c021c705f7c37440",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/osgi-resource-locator-1.0.3.jar",
+      "sha256": "aab5d7849f7cfcda2cc7c541ba1bd365151d42276f151c825387245dfde3dd74",
+      "kind": "dependency",
+      "licence_statement": "EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE",
+        "kafka/licenses/eclipse-public-license-2.0"
+      ],
+      "embedded_evidence": [],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/maven/org.glassfish.hk2/osgi-resource-locator/pom.xml",
+          "declaration": {
+            "name": "EPL 2.0",
+            "url": "http://www.eclipse.org/legal/epl-2.0",
+            "distribution": "repo"
+          }
+        },
+        {
+          "entry": "META-INF/maven/org.glassfish.hk2/osgi-resource-locator/pom.xml",
+          "declaration": {
+            "name": "GPL2 w/ CPE",
+            "url": "https://www.gnu.org/software/classpath/license.html",
+            "distribution": "repo"
+          }
+        },
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: http://www.eclipse.org/legal/epl-2.0, https://www.gnu.org/software/classpath/license.html"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/pcollections-4.0.2.jar",
+      "sha256": "2bbeef5797a241300c4f7513cd546239629ed7deda4fc0c31df90bb95f5f13ef",
+      "kind": "dependency",
+      "licence_statement": "MIT",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE",
+        "kafka/licenses/pcollections-MIT"
+      ],
+      "embedded_evidence": [],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/plexus-utils-3.6.1.jar",
+      "sha256": "05a63effd67e2d6b9d610cc82e2bd7473289d34802e57a529b28110f28af5679",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE",
+          "file": "embedded/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE",
+          "file": "embedded/d478d95476787007320df9dafb15c932849281e2ace56e2aacdac475d29470d7.txt"
+        },
+        {
+          "entry": "licenses/extreme.indiana.edu.license.TXT",
+          "file": "embedded/0d01b41cfc401bcf852125959d07b1a6bd578f1a7850907c329e4a70b2874db2.txt"
+        },
+        {
+          "entry": "licenses/javolution.license.TXT",
+          "file": "embedded/a7436c952fa2dc0701860cf4187d1e8e8e6de6720dec0ae9e0b641bc50eebced.txt"
+        },
+        {
+          "entry": "licenses/thoughtworks.TXT",
+          "file": "embedded/b2f730309348c7a19009dcadd92a5d55d75fd54e6df4a818eba7a388656faed9.txt"
+        }
+      ],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/maven/org.codehaus.plexus/plexus-utils/pom.xml",
+          "declaration": {
+            "name": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+            "distribution": "repo"
+          }
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/protobuf-java-3.25.5.jar",
+      "sha256": "8540247fad9e06baefa8fb45eb313802d019f485f14300e0f9d6b556ed88e753",
+      "kind": "dependency",
+      "licence_statement": "BSD-3-Clause",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE",
+        "kafka/licenses/protobuf-java-BSD-3-clause"
+      ],
+      "embedded_evidence": [],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: https://opensource.org/licenses/BSD-3-Clause"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/re2j-1.8.jar",
+      "sha256": "7b52c72156dd7f98b3237a5b35c1d34fba381b21048c89208913ad80a45dfbd7",
+      "kind": "dependency",
+      "licence_statement": "BSD-style Go licence; see component text",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE",
+        "kafka/licenses/re2j-GO"
+      ],
+      "embedded_evidence": [],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/rocksdbjni-10.1.3.jar",
+      "sha256": "e7f925287d9fe2574fb7c7a86f7facaa9b8ab602a2eed0e598bf633528121498",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/scala-library-2.13.18.jar",
+      "sha256": "4e85d96ff7bc7dc627985523c3541b9917aaa08e956391380c42db21a2c4e5a0",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "LICENSE",
+          "file": "embedded/c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4.txt"
+        },
+        {
+          "entry": "NOTICE",
+          "file": "embedded/50ce10d50898ba07e632c8913b34098521416d6eed480d44edca93bd92344a45.txt"
+        }
+      ],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/scala-logging_2.13-3.9.6.jar",
+      "sha256": "0ad0c3f4d89d538b3b6c300158555e266aa69cf1b5f6522aba8b5bad238eb994",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "LICENSE-2.0.txt",
+          "file": "embedded/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: http://www.apache.org/licenses/LICENSE-2.0.html;description=Apache 2.0 License"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/scala-reflect-2.13.18.jar",
+      "sha256": "6935ff1982b2ac93d695f15aa66921be2f602921277afe002f018fd8c7d6e29b",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "LICENSE",
+          "file": "embedded/c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4.txt"
+        },
+        {
+          "entry": "NOTICE",
+          "file": "embedded/50ce10d50898ba07e632c8913b34098521416d6eed480d44edca93bd92344a45.txt"
+        }
+      ],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/slf4j-api-1.7.36.jar",
+      "sha256": "d3ef575e3e4979678dc01bf1dcce51021493b4d11fb7f1be8ad982877c16a1c0",
+      "kind": "dependency",
+      "licence_statement": "MIT",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE",
+        "kafka/licenses/slf4j-MIT"
+      ],
+      "embedded_evidence": [],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/snakeyaml-2.5.jar",
+      "sha256": "e6682acf1ace77508ef13649cbf4f8d09d2cf5457bdb61d25ffb6ac0233d78dd",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/maven/org.yaml/snakeyaml/pom.xml",
+          "declaration": {
+            "name": "Apache License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+            "distribution": "repo"
+          }
+        },
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/snappy-java-1.1.10.7.jar",
+      "sha256": "4c766cb3f855415ee734b2392949a0b6f12a60879334a74518deaf6270d32e36",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/swagger-annotations-2.2.52.jar",
+      "sha256": "f086c5ca01eb0a2f8b6709d892203629a0fcff6d21701fc2f900f288d12e9c43",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE",
+          "file": "embedded/aa4dc81ef2c6b4c2fd8cb7a7a4245c34396acd5a5dfa1ba6c8c0cf9ee88423fb.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE",
+          "file": "embedded/f1fc76fa8bfb48a9a794376e1be0609d8d723b530e98b1970c7369b19587caef.txt"
+        }
+      ],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: \"Apache License 2.0\";link=\"http://www.apache.org/licenses/LICENSE-2.0.html\""
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/trogdor-4.4.0.jar",
+      "sha256": "7531ebfa5a973732e9d8299fbdde0e263e4c9067cddcd1f6a44f856231e28369",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in Kafka LICENSE/NOTICE",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "LICENSE",
+          "file": "embedded/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        },
+        {
+          "entry": "NOTICE",
+          "file": "embedded/e10a1d2b5812b6eeac08ec087512bbf649739ca23cb7ee610702acb976f42936.txt"
+        }
+      ],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/kafka/libs/zstd-jni-1.5.7-17.jar",
+      "sha256": "c9043e2da8a16c13b6cd7661a5cb56685a573c3546ef4bd0ead67b0b67c2e107",
+      "kind": "dependency",
+      "licence_statement": "BSD-2-Clause",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE",
+        "kafka/licenses/zstd-jni-BSD-2-clause"
+      ],
+      "embedded_evidence": [],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: https://opensource.org/licenses/BSD-2-Clause;description=BSD 2-Clause License"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/packages/cisco-iosxr_gnmi/private-jar/commons-compress-1.26.0.jar",
+      "sha256": "051aceb8bbcc62d0f5b2b8ac72c53767f9c59bfbd050151e65bef6f51c8ed9c9",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices and NED statement",
+      "distribution_evidence": [
+        "nedcom/README",
+        "nedcom/APACHE_V2_LICENSE",
+        "nedcom/GOOGLE_BSD_LICENSE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE.txt",
+          "file": "embedded/c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE.txt",
+          "file": "embedded/28a309fd415da6e802ecf85061a451f7ac4353f3610f2982f7af29e9d1529289.txt"
+        }
+      ],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/packages/cisco-iosxr_gnmi/private-jar/error_prone_annotations-2.50.0.jar",
+      "sha256": "4667724877f1d37a689202da191e23efa7657c62eef93ccdac406eccfe5cdd0a",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices and NED statement",
+      "distribution_evidence": [
+        "nedcom/README",
+        "nedcom/APACHE_V2_LICENSE",
+        "nedcom/GOOGLE_BSD_LICENSE"
+      ],
+      "embedded_evidence": [],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/maven/com.google.errorprone/error_prone_annotations/pom.xml",
+          "declaration": {
+            "name": "Apache 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        },
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: \"Apache 2.0\";link=\"http://www.apache.org/licenses/LICENSE-2.0.txt\""
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/packages/cisco-iosxr_gnmi/private-jar/failureaccess-1.0.3.jar",
+      "sha256": "cbfc3906b19b8f55dd7cfd6dfe0aa4532e834250d7f080bd8d211a3e246b59cb",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices and NED statement",
+      "distribution_evidence": [
+        "nedcom/README",
+        "nedcom/APACHE_V2_LICENSE",
+        "nedcom/GOOGLE_BSD_LICENSE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE",
+          "file": "embedded/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/packages/cisco-iosxr_gnmi/private-jar/grpc-api-1.82.2.jar",
+      "sha256": "038b8bb47dfd61ac580e4c270ffb03f153ee8d62491a7276ef51658ed6482d56",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices and NED statement",
+      "distribution_evidence": [
+        "nedcom/README",
+        "nedcom/APACHE_V2_LICENSE",
+        "nedcom/GOOGLE_BSD_LICENSE"
+      ],
+      "embedded_evidence": [],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/packages/cisco-iosxr_gnmi/private-jar/grpc-auth-1.82.2.jar",
+      "sha256": "0b5bda88eef6a0163ac36b1172309771cfd2518ab09ff6ee09a757db101f90b8",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices and NED statement",
+      "distribution_evidence": [
+        "nedcom/README",
+        "nedcom/APACHE_V2_LICENSE",
+        "nedcom/GOOGLE_BSD_LICENSE"
+      ],
+      "embedded_evidence": [],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/packages/cisco-iosxr_gnmi/private-jar/grpc-context-1.82.2.jar",
+      "sha256": "88b6370ecedb73ef5f9dd0d30f7e1464a81c079ea0c957ed742109225b55ea04",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices and NED statement",
+      "distribution_evidence": [
+        "nedcom/README",
+        "nedcom/APACHE_V2_LICENSE",
+        "nedcom/GOOGLE_BSD_LICENSE"
+      ],
+      "embedded_evidence": [],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/packages/cisco-iosxr_gnmi/private-jar/grpc-core-1.82.2.jar",
+      "sha256": "8b97d20e5da2aee834e4c9d76d46cdad41c660b47226a15d218c0ee754516c9c",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices and NED statement",
+      "distribution_evidence": [
+        "nedcom/README",
+        "nedcom/APACHE_V2_LICENSE",
+        "nedcom/GOOGLE_BSD_LICENSE"
+      ],
+      "embedded_evidence": [],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/packages/cisco-iosxr_gnmi/private-jar/grpc-netty-shaded-1.82.2.jar",
+      "sha256": "45c06e20095f968560ec9c6ce747580de1d0919b540fa2ea134a4837799f73b2",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices and NED statement",
+      "distribution_evidence": [
+        "nedcom/README",
+        "nedcom/APACHE_V2_LICENSE",
+        "nedcom/GOOGLE_BSD_LICENSE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE.txt",
+          "file": "embedded/c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE.txt",
+          "file": "embedded/45d84f3f695ff7b50308c68727227e57b5e5be6739f9fcfe8b8a21068803da65.txt"
+        },
+        {
+          "entry": "META-INF/license/LICENSE.boringssl.txt",
+          "file": "embedded/827c8d8fc207c2392794eef9e00fe246f9f61fdcc132556c275be3dd8c3cd97f.txt"
+        },
+        {
+          "entry": "META-INF/license/LICENSE.mvn-wrapper.txt",
+          "file": "embedded/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        },
+        {
+          "entry": "META-INF/license/LICENSE.tomcat-native.txt",
+          "file": "embedded/43070e2d4e532684de521b885f385d0841030efa2b1a20bafb76133a5e1379c1.txt"
+        }
+      ],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/packages/cisco-iosxr_gnmi/private-jar/grpc-protobuf-1.82.2.jar",
+      "sha256": "8082c4795596d31eb9f790ccf5922685709ac1aa165554d51614d357d76c2560",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices and NED statement",
+      "distribution_evidence": [
+        "nedcom/README",
+        "nedcom/APACHE_V2_LICENSE",
+        "nedcom/GOOGLE_BSD_LICENSE"
+      ],
+      "embedded_evidence": [],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/packages/cisco-iosxr_gnmi/private-jar/grpc-protobuf-lite-1.82.2.jar",
+      "sha256": "9a3aa427bdabe3c78ad544af730f21e140c4fb7b396bb639f7ad4307177e27a0",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices and NED statement",
+      "distribution_evidence": [
+        "nedcom/README",
+        "nedcom/APACHE_V2_LICENSE",
+        "nedcom/GOOGLE_BSD_LICENSE"
+      ],
+      "embedded_evidence": [],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/packages/cisco-iosxr_gnmi/private-jar/grpc-stub-1.82.2.jar",
+      "sha256": "3a2de748cf8b10b7e507603b9a6513b7b85e03b0d4914f74e123b630ac3fd2b2",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices and NED statement",
+      "distribution_evidence": [
+        "nedcom/README",
+        "nedcom/APACHE_V2_LICENSE",
+        "nedcom/GOOGLE_BSD_LICENSE"
+      ],
+      "embedded_evidence": [],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/packages/cisco-iosxr_gnmi/private-jar/gson-2.14.0.jar",
+      "sha256": "2cbd119bf1961c28788310963dc80ba65f58cdeec1dd139c8bdb1240faa2c36f",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices and NED statement",
+      "distribution_evidence": [
+        "nedcom/README",
+        "nedcom/APACHE_V2_LICENSE",
+        "nedcom/GOOGLE_BSD_LICENSE"
+      ],
+      "embedded_evidence": [],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/maven/com.google.code.gson/gson/pom.xml",
+          "declaration": {
+            "name": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        },
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: \"Apache-2.0\";link=\"https://www.apache.org/licenses/LICENSE-2.0.txt\""
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/packages/cisco-iosxr_gnmi/private-jar/guava-33.7.2-jre.jar",
+      "sha256": "b530942257fb935f8b2cfaa5f8eb5bd59c555fd8e8d01b8ce98912e077ea606c",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices and NED statement",
+      "distribution_evidence": [
+        "nedcom/README",
+        "nedcom/APACHE_V2_LICENSE",
+        "nedcom/GOOGLE_BSD_LICENSE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE",
+          "file": "embedded/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/packages/cisco-iosxr_gnmi/private-jar/jarchivelib-1.2.0.jar",
+      "sha256": "524142e431fc739120d961457c29ac1f9d384ab03265aaef2d6aa39677c9ad93",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices and NED statement",
+      "distribution_evidence": [
+        "nedcom/README",
+        "nedcom/APACHE_V2_LICENSE",
+        "nedcom/GOOGLE_BSD_LICENSE"
+      ],
+      "embedded_evidence": [],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/packages/cisco-iosxr_gnmi/private-jar/jgit-5.13.3.jar",
+      "sha256": "dacb74c28b089bc378f8c2a1dcda5110c20f52124f5a020aef2684d70ef7f1bb",
+      "kind": "dependency",
+      "licence_statement": "BSD-3-Clause (EDL-1.0)",
+      "distribution_evidence": [
+        "nedcom/README",
+        "nedcom/EDL_LICENSE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "about.html",
+          "file": "embedded/657a3c8185dd5ab1e9997f675ad3bcc79ca87249da08b12d4138212d2ae74262.txt"
+        }
+      ],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/packages/cisco-iosxr_gnmi/private-jar/jsr305-3.0.2.jar",
+      "sha256": "766ad2a0783f2687962c8ad74ceecc38a28b9f72a2d085ee438b7813e928d0c7",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices and NED statement",
+      "distribution_evidence": [
+        "nedcom/README",
+        "nedcom/APACHE_V2_LICENSE",
+        "nedcom/GOOGLE_BSD_LICENSE"
+      ],
+      "embedded_evidence": [],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/maven/com.google.code.findbugs/jsr305/pom.xml",
+          "declaration": {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+            "distribution": "repo"
+          }
+        },
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/packages/cisco-iosxr_gnmi/private-jar/nanojson-1.9.jar",
+      "sha256": "1828955daa537121ebcbd7da5465c4cbd768d166feec85e06cab47ca0775102f",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0",
+      "distribution_evidence": [
+        "nedcom/README",
+        "nedcom/APACHE_V2_LICENSE"
+      ],
+      "embedded_evidence": [],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/packages/cisco-iosxr_gnmi/private-jar/nedcom-gnmi-api.jar",
+      "sha256": "cbd7647e77d1926762fcc948d01cb74b3d02585ba56f67bb5ddd9bcb459e0421",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0 (generated protocol APIs; see NED dependency statement)",
+      "distribution_evidence": [
+        "nedcom/README",
+        "nedcom/APACHE_V2_LICENSE"
+      ],
+      "embedded_evidence": [],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/packages/cisco-iosxr_gnmi/private-jar/nedcom-gnoi-api.jar",
+      "sha256": "a4506461b035398027f7f8dcd56cfe9cf96a67082978de509ca136f58a210ef4",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0 (generated protocol APIs; see NED dependency statement)",
+      "distribution_evidence": [
+        "nedcom/README",
+        "nedcom/APACHE_V2_LICENSE"
+      ],
+      "embedded_evidence": [],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/packages/cisco-iosxr_gnmi/private-jar/nedcom.jar",
+      "sha256": "6b2205aca1a0d815b4d4e0de97057961eaf0abf0757fa7536760db85d4130e9c",
+      "kind": "Cisco package artifact",
+      "licence_statement": "Cisco NED implementation; no open-source licence assigned by this collection",
+      "distribution_evidence": [],
+      "embedded_evidence": [],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/packages/cisco-iosxr_gnmi/private-jar/perfmark-api-0.27.0.jar",
+      "sha256": "c7b478503ec524e55df19b424d46d27c8a68aeb801664fadd4f069b71f52d0f6",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices and NED statement",
+      "distribution_evidence": [
+        "nedcom/README",
+        "nedcom/APACHE_V2_LICENSE",
+        "nedcom/GOOGLE_BSD_LICENSE"
+      ],
+      "embedded_evidence": [],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/packages/cisco-iosxr_gnmi/private-jar/protobuf-java-4.35.1.jar",
+      "sha256": "a4345ba2aa009912ff6f90467fea2d104605256b72c50840d75f13256638a472",
+      "kind": "dependency",
+      "licence_statement": "BSD-3-Clause",
+      "distribution_evidence": [
+        "nedcom/README",
+        "nedcom/GOOGLE_BSD_LICENSE"
+      ],
+      "embedded_evidence": [],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: https://opensource.org/licenses/BSD-3-Clause"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/packages/cisco-iosxr_gnmi/private-jar/protobuf-java-util-4.35.1.jar",
+      "sha256": "ed75aaf651a243a943ae73413acf96cb4b02fdae14a11ae05c8e66a4489e23f3",
+      "kind": "dependency",
+      "licence_statement": "BSD-3-Clause",
+      "distribution_evidence": [
+        "nedcom/README",
+        "nedcom/GOOGLE_BSD_LICENSE"
+      ],
+      "embedded_evidence": [],
+      "metadata_declarations": [
+        {
+          "entry": "META-INF/MANIFEST.MF",
+          "declaration": "Bundle-License: https://opensource.org/licenses/BSD-3-Clause"
+        }
+      ]
+    },
+    {
+      "jar": "toolbox/vendor/packages/ned-telemetry-plugin-api/examples/kafka-bus-relayer/plugin/kafka-bus-relayer-plugin/private-jar/kafka-clients-4.4.0.jar",
+      "sha256": "1ab07317eb6633241392449d329dbdc5d9251e6ffc4926860f42dd966e88bdf9",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0; additional bundled terms in embedded notices",
+      "distribution_evidence": [
+        "kafka/LICENSE",
+        "kafka/NOTICE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "LICENSE",
+          "file": "embedded/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        },
+        {
+          "entry": "META-INF/LICENSE.txt",
+          "file": "embedded/b1d2870f1a00e4d7f56576e5f0870cba109e041f8af66866cf5b499478e654e7.txt"
+        },
+        {
+          "entry": "META-INF/NOTICE.txt",
+          "file": "embedded/edc84ec4795f0a14adc26133c0481bb50bc1ca9517252bf19afa8265da2432ba.txt"
+        },
+        {
+          "entry": "NOTICE",
+          "file": "embedded/e10a1d2b5812b6eeac08ec087512bbf649739ca23cb7ee610702acb976f42936.txt"
+        }
+      ],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/packages/ned-telemetry-plugin-api/examples/rsyslog-receiver/plugin/rsyslog-receiver-plugin/private-jar/syslog4j-0.9.30.jar",
+      "sha256": "3df0f85c72fe1b933fe5cd002a3bccb88f49dddf5d20e181b88f4c048b78c79f",
+      "kind": "dependency",
+      "licence_statement": "LGPL-2.1; see embedded licence",
+      "distribution_evidence": [
+        "telemetry-plugin-api/LGPL_LICENSE"
+      ],
+      "embedded_evidence": [
+        {
+          "entry": "META-INF/LICENSE.txt",
+          "file": "embedded/319daefe38ebeead3df178e5937898a52d67c0c795f54f1c0bb10ac3b9cffb63.txt"
+        }
+      ],
+      "metadata_declarations": []
+    },
+    {
+      "jar": "toolbox/vendor/packages/ned-telemetry-plugin-api/examples/yang-push-collector/plugin/yang-push-collector-plugin/private-jar/nanojson-1.9.jar",
+      "sha256": "1828955daa537121ebcbd7da5465c4cbd768d166feec85e06cab47ca0775102f",
+      "kind": "dependency",
+      "licence_statement": "Apache-2.0",
+      "distribution_evidence": [
+        "nedcom/README",
+        "nedcom/APACHE_V2_LICENSE"
+      ],
+      "embedded_evidence": [],
+      "metadata_declarations": []
+    }
+  ],
+  "documents": {
+    "ant/LICENSE": {
+      "sha256": "6d62d1dd52f932865d6f1e28920d53d0a6f9730ef6b8e02c48d99f470e160a0d",
+      "sources": [
+        "toolbox/vendor/ant/LICENSE"
+      ]
+    },
+    "ant/NOTICE": {
+      "sha256": "fc3fad39345282a2188acc3fca950fbd003a372c734da40586ec942c134c5b2b",
+      "sources": [
+        "toolbox/vendor/ant/NOTICE"
+      ]
+    },
+    "embedded/0b23e26a6260c82e2608899128a81a0c82e81f15d708779d0639227f6a2f801f.txt": {
+      "sha256": "0b23e26a6260c82e2608899128a81a0c82e81f15d708779d0639227f6a2f801f",
+      "sources": [
+        "toolbox/vendor/kafka/libs/log4j-api-2.25.5.jar!/META-INF/NOTICE"
+      ]
+    },
+    "embedded/0d01b41cfc401bcf852125959d07b1a6bd578f1a7850907c329e4a70b2874db2.txt": {
+      "sha256": "0d01b41cfc401bcf852125959d07b1a6bd578f1a7850907c329e4a70b2874db2",
+      "sources": [
+        "toolbox/vendor/kafka/libs/plexus-utils-3.6.1.jar!/licenses/extreme.indiana.edu.license.TXT"
+      ]
+    },
+    "embedded/0d42e991961d25259749d1c8094fe10396f0adc685adfb7af12c828efc8d2ed7.txt": {
+      "sha256": "0d42e991961d25259749d1c8094fe10396f0adc685adfb7af12c828efc8d2ed7",
+      "sources": [
+        "toolbox/vendor/kafka/libs/log4j-slf4j-impl-2.25.5.jar!/META-INF/DEPENDENCIES"
+      ]
+    },
+    "embedded/10f3b2b1bbdbba01667bfb3bee47ec989e7c577c244ba74846d55f31d8e2093c.txt": {
+      "sha256": "10f3b2b1bbdbba01667bfb3bee47ec989e7c577c244ba74846d55f31d8e2093c",
+      "sources": [
+        "toolbox/vendor/kafka/libs/activation-1.1.1.jar!/META-INF/LICENSE.txt"
+      ]
+    },
+    "embedded/12d39a6615219d73202300715e365bec2b958f858d1e837c8f2dace57f905969.txt": {
+      "sha256": "12d39a6615219d73202300715e365bec2b958f858d1e837c8f2dace57f905969",
+      "sources": [
+        "toolbox/vendor/kafka/libs/jackson-core-2.21.7.jar!/META-INF/Schubfach-LICENSE"
+      ]
+    },
+    "embedded/12f05c92d0aa08bb1bb3521c819fa2f127300208d09757a0195e9ca75ad22961.txt": {
+      "sha256": "12f05c92d0aa08bb1bb3521c819fa2f127300208d09757a0195e9ca75ad22961",
+      "sources": [
+        "toolbox/vendor/kafka/libs/log4j-1.2-api-2.25.5.jar!/META-INF/DEPENDENCIES"
+      ]
+    },
+    "embedded/190bb88e764baa914edd55f80952d0fe63795a4986176afb6b41705e5612c458.txt": {
+      "sha256": "190bb88e764baa914edd55f80952d0fe63795a4986176afb6b41705e5612c458",
+      "sources": [
+        "toolbox/vendor/kafka/libs/jakarta.xml.bind-api-3.0.1.jar!/META-INF/NOTICE.md"
+      ]
+    },
+    "embedded/28a309fd415da6e802ecf85061a451f7ac4353f3610f2982f7af29e9d1529289.txt": {
+      "sha256": "28a309fd415da6e802ecf85061a451f7ac4353f3610f2982f7af29e9d1529289",
+      "sources": [
+        "toolbox/vendor/packages/cisco-iosxr_gnmi/private-jar/commons-compress-1.26.0.jar!/META-INF/NOTICE.txt"
+      ]
+    },
+    "embedded/319daefe38ebeead3df178e5937898a52d67c0c795f54f1c0bb10ac3b9cffb63.txt": {
+      "sha256": "319daefe38ebeead3df178e5937898a52d67c0c795f54f1c0bb10ac3b9cffb63",
+      "sources": [
+        "toolbox/vendor/packages/ned-telemetry-plugin-api/examples/rsyslog-receiver/plugin/rsyslog-receiver-plugin/private-jar/syslog4j-0.9.30.jar!/META-INF/LICENSE.txt"
+      ]
+    },
+    "embedded/31be9ee92ec5e7816b8c5f0b8324890be657810b4497b29ae35b1e1c7852d097.txt": {
+      "sha256": "31be9ee92ec5e7816b8c5f0b8324890be657810b4497b29ae35b1e1c7852d097",
+      "sources": [
+        "toolbox/vendor/kafka/libs/maven-artifact-3.9.16.jar!/META-INF/NOTICE"
+      ]
+    },
+    "embedded/382465304e6c735306d536ffdf31e42e798526f73c2c980a2f61291b2f975cc8.txt": {
+      "sha256": "382465304e6c735306d536ffdf31e42e798526f73c2c980a2f61291b2f975cc8",
+      "sources": [
+        "toolbox/vendor/kafka/libs/commons-logging-1.3.5.jar!/META-INF/NOTICE.txt"
+      ]
+    },
+    "embedded/3852834ebb4c2e04ecc18c9d099a05eab72cbd6edf35fb191390be6306019b4c.txt": {
+      "sha256": "3852834ebb4c2e04ecc18c9d099a05eab72cbd6edf35fb191390be6306019b4c",
+      "sources": [
+        "toolbox/vendor/kafka/libs/jakarta.annotation-api-2.1.1.jar!/META-INF/NOTICE.md"
+      ]
+    },
+    "embedded/3b6f2a5d22e00be63fbd8c241291cbd00daf803028451c50cf1bd039a9e54272.txt": {
+      "sha256": "3b6f2a5d22e00be63fbd8c241291cbd00daf803028451c50cf1bd039a9e54272",
+      "sources": [
+        "toolbox/vendor/kafka/libs/jersey-client-3.1.10.jar!/META-INF/LICENSE.md",
+        "toolbox/vendor/kafka/libs/jersey-common-3.1.10.jar!/META-INF/LICENSE.md",
+        "toolbox/vendor/kafka/libs/jersey-container-servlet-3.1.10.jar!/META-INF/LICENSE.md",
+        "toolbox/vendor/kafka/libs/jersey-container-servlet-core-3.1.10.jar!/META-INF/LICENSE.md",
+        "toolbox/vendor/kafka/libs/jersey-hk2-3.1.10.jar!/META-INF/LICENSE.md",
+        "toolbox/vendor/kafka/libs/jersey-server-3.1.10.jar!/META-INF/LICENSE.md"
+      ]
+    },
+    "embedded/4107216e853eee237beca89fe7d460271baf03eb70713f796bea46226b568944.txt": {
+      "sha256": "4107216e853eee237beca89fe7d460271baf03eb70713f796bea46226b568944",
+      "sources": [
+        "toolbox/vendor/kafka/libs/classgraph-4.8.179.jar!/LICENSE-ClassGraph.txt"
+      ]
+    },
+    "embedded/41c338db0adac3ea540c53845bd4cec40d437e843b22c84ae08375a4d6442543.txt": {
+      "sha256": "41c338db0adac3ea540c53845bd4cec40d437e843b22c84ae08375a4d6442543",
+      "sources": [
+        "toolbox/vendor/kafka/libs/jackson-jakarta-rs-json-provider-2.21.7.jar!/META-INF/NOTICE"
+      ]
+    },
+    "embedded/43070e2d4e532684de521b885f385d0841030efa2b1a20bafb76133a5e1379c1.txt": {
+      "sha256": "43070e2d4e532684de521b885f385d0841030efa2b1a20bafb76133a5e1379c1",
+      "sources": [
+        "toolbox/vendor/packages/cisco-iosxr_gnmi/private-jar/grpc-netty-shaded-1.82.2.jar!/META-INF/license/LICENSE.tomcat-native.txt"
+      ]
+    },
+    "embedded/4526bc80d89d6fc7141376a7771f68fc2b274a38f7ce7778c06f98a4ac59c612.txt": {
+      "sha256": "4526bc80d89d6fc7141376a7771f68fc2b274a38f7ce7778c06f98a4ac59c612",
+      "sources": [
+        "toolbox/vendor/kafka/libs/jersey-common-3.1.10.jar!/META-INF/NOTICE.markdown"
+      ]
+    },
+    "embedded/45d84f3f695ff7b50308c68727227e57b5e5be6739f9fcfe8b8a21068803da65.txt": {
+      "sha256": "45d84f3f695ff7b50308c68727227e57b5e5be6739f9fcfe8b8a21068803da65",
+      "sources": [
+        "toolbox/vendor/packages/cisco-iosxr_gnmi/private-jar/grpc-netty-shaded-1.82.2.jar!/META-INF/NOTICE.txt"
+      ]
+    },
+    "embedded/47481ebb980fb2d78204a80da2ccdb897c41aa34f43e0e5bcc06c1a32ea9ff48.txt": {
+      "sha256": "47481ebb980fb2d78204a80da2ccdb897c41aa34f43e0e5bcc06c1a32ea9ff48",
+      "sources": [
+        "toolbox/vendor/kafka/libs/log4j-core-2.25.5.jar!/META-INF/NOTICE"
+      ]
+    },
+    "embedded/489c71222effc6aff1ed5dfaab095ffd2a7aac4c5c1c44af0ee3e872f5b7d3bc.txt": {
+      "sha256": "489c71222effc6aff1ed5dfaab095ffd2a7aac4c5c1c44af0ee3e872f5b7d3bc",
+      "sources": [
+        "toolbox/vendor/kafka/libs/jackson-module-blackbird-2.21.7.jar!/META-INF/LICENSE"
+      ]
+    },
+    "embedded/50ce10d50898ba07e632c8913b34098521416d6eed480d44edca93bd92344a45.txt": {
+      "sha256": "50ce10d50898ba07e632c8913b34098521416d6eed480d44edca93bd92344a45",
+      "sources": [
+        "toolbox/vendor/kafka/libs/scala-library-2.13.18.jar!/NOTICE",
+        "toolbox/vendor/kafka/libs/scala-reflect-2.13.18.jar!/NOTICE"
+      ]
+    },
+    "embedded/5828ffe74ea0ee4bf896654026f05fed1ead1d22acd577cc1eec9be0bc0de1ed.txt": {
+      "sha256": "5828ffe74ea0ee4bf896654026f05fed1ead1d22acd577cc1eec9be0bc0de1ed",
+      "sources": [
+        "toolbox/vendor/kafka/libs/jackson-dataformat-csv-2.21.7.jar!/META-INF/NOTICE",
+        "toolbox/vendor/kafka/libs/jackson-dataformat-yaml-2.21.7.jar!/META-INF/NOTICE"
+      ]
+    },
+    "embedded/59067508e44346bf93dc9c5e4d673a67ecd77988c2020bb5e0f8667eb199f396.txt": {
+      "sha256": "59067508e44346bf93dc9c5e4d673a67ecd77988c2020bb5e0f8667eb199f396",
+      "sources": [
+        "toolbox/vendor/kafka/libs/jackson-core-2.21.7.jar!/META-INF/FastDoubleParser-LICENSE"
+      ]
+    },
+    "embedded/5c9d2d07ef2e47ae9c2af9f192c30549b148b9b57a06043ac2fd236250ef8521.txt": {
+      "sha256": "5c9d2d07ef2e47ae9c2af9f192c30549b148b9b57a06043ac2fd236250ef8521",
+      "sources": [
+        "toolbox/vendor/kafka/libs/jaxb-api-2.3.1.jar!/META-INF/LICENSE.txt"
+      ]
+    },
+    "embedded/612b14bc77c944ce229cbba0d14919162cfea8ed802cbf06a8e865e032d03201.txt": {
+      "sha256": "612b14bc77c944ce229cbba0d14919162cfea8ed802cbf06a8e865e032d03201",
+      "sources": [
+        "toolbox/vendor/kafka/libs/jackson-annotations-2.21.jar!/META-INF/NOTICE",
+        "toolbox/vendor/kafka/libs/jackson-databind-2.21.7.jar!/META-INF/NOTICE"
+      ]
+    },
+    "embedded/657a3c8185dd5ab1e9997f675ad3bcc79ca87249da08b12d4138212d2ae74262.txt": {
+      "sha256": "657a3c8185dd5ab1e9997f675ad3bcc79ca87249da08b12d4138212d2ae74262",
+      "sources": [
+        "toolbox/vendor/packages/cisco-iosxr_gnmi/private-jar/jgit-5.13.3.jar!/about.html"
+      ]
+    },
+    "embedded/66cc700c3b71e517739d5de08fc34bbcc52382add43f0f2b40abbc8bfda447e9.txt": {
+      "sha256": "66cc700c3b71e517739d5de08fc34bbcc52382add43f0f2b40abbc8bfda447e9",
+      "sources": [
+        "toolbox/vendor/kafka/libs/commons-digester-2.1.jar!/META-INF/NOTICE.txt"
+      ]
+    },
+    "embedded/6d62d1dd52f932865d6f1e28920d53d0a6f9730ef6b8e02c48d99f470e160a0d.txt": {
+      "sha256": "6d62d1dd52f932865d6f1e28920d53d0a6f9730ef6b8e02c48d99f470e160a0d",
+      "sources": [
+        "toolbox/vendor/ant/lib/ant-antlr.jar!/META-INF/LICENSE.txt",
+        "toolbox/vendor/ant/lib/ant-apache-bcel.jar!/META-INF/LICENSE.txt",
+        "toolbox/vendor/ant/lib/ant-apache-bsf.jar!/META-INF/LICENSE.txt",
+        "toolbox/vendor/ant/lib/ant-apache-log4j.jar!/META-INF/LICENSE.txt",
+        "toolbox/vendor/ant/lib/ant-apache-oro.jar!/META-INF/LICENSE.txt",
+        "toolbox/vendor/ant/lib/ant-apache-regexp.jar!/META-INF/LICENSE.txt",
+        "toolbox/vendor/ant/lib/ant-apache-resolver.jar!/META-INF/LICENSE.txt",
+        "toolbox/vendor/ant/lib/ant-apache-xalan2.jar!/META-INF/LICENSE.txt",
+        "toolbox/vendor/ant/lib/ant-commons-logging.jar!/META-INF/LICENSE.txt",
+        "toolbox/vendor/ant/lib/ant-commons-net.jar!/META-INF/LICENSE.txt",
+        "toolbox/vendor/ant/lib/ant-imageio.jar!/META-INF/LICENSE.txt",
+        "toolbox/vendor/ant/lib/ant-jai.jar!/META-INF/LICENSE.txt",
+        "toolbox/vendor/ant/lib/ant-jakartamail.jar!/META-INF/LICENSE.txt",
+        "toolbox/vendor/ant/lib/ant-javamail.jar!/META-INF/LICENSE.txt",
+        "toolbox/vendor/ant/lib/ant-jdepend.jar!/META-INF/LICENSE.txt",
+        "toolbox/vendor/ant/lib/ant-jmf.jar!/META-INF/LICENSE.txt",
+        "toolbox/vendor/ant/lib/ant-jsch.jar!/META-INF/LICENSE.txt",
+        "toolbox/vendor/ant/lib/ant-junit.jar!/META-INF/LICENSE.txt",
+        "toolbox/vendor/ant/lib/ant-junit4.jar!/META-INF/LICENSE.txt",
+        "toolbox/vendor/ant/lib/ant-junitlauncher.jar!/META-INF/LICENSE.txt",
+        "toolbox/vendor/ant/lib/ant-launcher.jar!/META-INF/LICENSE.txt",
+        "toolbox/vendor/ant/lib/ant-netrexx.jar!/META-INF/LICENSE.txt",
+        "toolbox/vendor/ant/lib/ant-swing.jar!/META-INF/LICENSE.txt",
+        "toolbox/vendor/ant/lib/ant-testutil.jar!/META-INF/LICENSE.txt",
+        "toolbox/vendor/ant/lib/ant-xz.jar!/META-INF/LICENSE.txt",
+        "toolbox/vendor/ant/lib/ant.jar!/META-INF/LICENSE.txt"
+      ]
+    },
+    "embedded/6e1f002892b81cbe0647019b150c8a056efc1add565671a4f8af629b6cd2cc7b.txt": {
+      "sha256": "6e1f002892b81cbe0647019b150c8a056efc1add565671a4f8af629b6cd2cc7b",
+      "sources": [
+        "toolbox/vendor/kafka/libs/jakarta.annotation-api-2.1.1.jar!/META-INF/LICENSE.md",
+        "toolbox/vendor/kafka/libs/jakarta.ws.rs-api-3.1.0.jar!/META-INF/LICENSE.md"
+      ]
+    },
+    "embedded/7347397a0665f6898b32894a1869a514251abef7da7620902b0e57c5026cf1ed.txt": {
+      "sha256": "7347397a0665f6898b32894a1869a514251abef7da7620902b0e57c5026cf1ed",
+      "sources": [
+        "toolbox/vendor/kafka/libs/jackson-datatype-jdk8-2.21.7.jar!/META-INF/NOTICE"
+      ]
+    },
+    "embedded/79239595de2ea5584804aabcfc85615d6c3ccc7a6c8e5495c4ed0e8db20e3893.txt": {
+      "sha256": "79239595de2ea5584804aabcfc85615d6c3ccc7a6c8e5495c4ed0e8db20e3893",
+      "sources": [
+        "toolbox/vendor/kafka/libs/jersey-client-3.1.10.jar!/META-INF/NOTICE.md",
+        "toolbox/vendor/kafka/libs/jersey-common-3.1.10.jar!/META-INF/NOTICE.md",
+        "toolbox/vendor/kafka/libs/jersey-container-servlet-3.1.10.jar!/META-INF/NOTICE.md",
+        "toolbox/vendor/kafka/libs/jersey-container-servlet-core-3.1.10.jar!/META-INF/NOTICE.md",
+        "toolbox/vendor/kafka/libs/jersey-hk2-3.1.10.jar!/META-INF/NOTICE.md",
+        "toolbox/vendor/kafka/libs/jersey-server-3.1.10.jar!/META-INF/NOTICE.md"
+      ]
+    },
+    "embedded/811ee75471ca5c1a0281bd45bec469638c261e997ec82d28d34ab1ef59749df4.txt": {
+      "sha256": "811ee75471ca5c1a0281bd45bec469638c261e997ec82d28d34ab1ef59749df4",
+      "sources": [
+        "toolbox/vendor/kafka/libs/commons-beanutils-1.11.0.jar!/META-INF/NOTICE.txt"
+      ]
+    },
+    "embedded/827c8d8fc207c2392794eef9e00fe246f9f61fdcc132556c275be3dd8c3cd97f.txt": {
+      "sha256": "827c8d8fc207c2392794eef9e00fe246f9f61fdcc132556c275be3dd8c3cd97f",
+      "sources": [
+        "toolbox/vendor/packages/cisco-iosxr_gnmi/private-jar/grpc-netty-shaded-1.82.2.jar!/META-INF/license/LICENSE.boringssl.txt"
+      ]
+    },
+    "embedded/839e793a0e3bc8353e38108b5556072283fa479da1b3a2b93f29bac500c33336.txt": {
+      "sha256": "839e793a0e3bc8353e38108b5556072283fa479da1b3a2b93f29bac500c33336",
+      "sources": [
+        "toolbox/vendor/kafka/libs/log4j-api-2.25.5.jar!/META-INF/DEPENDENCIES"
+      ]
+    },
+    "embedded/87eba02f8a415f1a25de6ca3ac6b5c77eb33f33f00ae5a5f9d6ee963147f7956.txt": {
+      "sha256": "87eba02f8a415f1a25de6ca3ac6b5c77eb33f33f00ae5a5f9d6ee963147f7956",
+      "sources": [
+        "toolbox/vendor/kafka/libs/jakarta.activation-2.0.1.jar!/META-INF/LICENSE.md",
+        "toolbox/vendor/kafka/libs/jakarta.activation-api-2.1.0.jar!/META-INF/LICENSE.md"
+      ]
+    },
+    "embedded/8f7ae33adf6bfb459833618ae0aef4b860cc4d03888952f1d72b435334ae1f8d.txt": {
+      "sha256": "8f7ae33adf6bfb459833618ae0aef4b860cc4d03888952f1d72b435334ae1f8d",
+      "sources": [
+        "toolbox/vendor/kafka/libs/aopalliance-repackaged-3.0.6.jar!/META-INF/LICENSE.md",
+        "toolbox/vendor/kafka/libs/hk2-api-3.0.6.jar!/META-INF/LICENSE.md",
+        "toolbox/vendor/kafka/libs/hk2-locator-3.0.6.jar!/META-INF/LICENSE.md",
+        "toolbox/vendor/kafka/libs/hk2-utils-3.0.6.jar!/META-INF/LICENSE.md"
+      ]
+    },
+    "embedded/908eccd700fb68db2628eba3318ebe0cdce1fe8bbf79089b21530f2aef9f6adf.txt": {
+      "sha256": "908eccd700fb68db2628eba3318ebe0cdce1fe8bbf79089b21530f2aef9f6adf",
+      "sources": [
+        "toolbox/vendor/kafka/libs/commons-collections-3.2.2.jar!/META-INF/NOTICE.txt"
+      ]
+    },
+    "embedded/92d8933dc362b0f0246fd291f721ef487144e8a7f93c9b095feca872a2e3b4c1.txt": {
+      "sha256": "92d8933dc362b0f0246fd291f721ef487144e8a7f93c9b095feca872a2e3b4c1",
+      "sources": [
+        "toolbox/vendor/kafka/libs/jakarta.ws.rs-api-3.1.0.jar!/META-INF/NOTICE.md"
+      ]
+    },
+    "embedded/96e8710cf25ad68771bea2888a5ad7ba8a9176f3d40e82859f1dd6d8b4961148.txt": {
+      "sha256": "96e8710cf25ad68771bea2888a5ad7ba8a9176f3d40e82859f1dd6d8b4961148",
+      "sources": [
+        "toolbox/vendor/kafka/libs/jackson-module-blackbird-2.21.7.jar!/META-INF/NOTICE"
+      ]
+    },
+    "embedded/992ed62dd3ee17d73ce6a4a5e02dd0fed9eb326bf386aa5304e6a512214df540.txt": {
+      "sha256": "992ed62dd3ee17d73ce6a4a5e02dd0fed9eb326bf386aa5304e6a512214df540",
+      "sources": [
+        "toolbox/vendor/kafka/libs/jakarta.inject-api-2.0.1.jar!/META-INF/NOTICE.md"
+      ]
+    },
+    "embedded/9e255394eb9f8cfdcdf599dd150d9ca3e922ab4d31cb5e83519479a91e1d3072.txt": {
+      "sha256": "9e255394eb9f8cfdcdf599dd150d9ca3e922ab4d31cb5e83519479a91e1d3072",
+      "sources": [
+        "toolbox/vendor/kafka/libs/jackson-dataformat-yaml-2.21.7.jar!/META-INF/LICENSE"
+      ]
+    },
+    "embedded/9eedd03ff6ccc7c63086dd621ede7fc970bffb0be845c28987642d9fb0e10d18.txt": {
+      "sha256": "9eedd03ff6ccc7c63086dd621ede7fc970bffb0be845c28987642d9fb0e10d18",
+      "sources": [
+        "toolbox/vendor/kafka/libs/aopalliance-repackaged-3.0.6.jar!/META-INF/NOTICE.md",
+        "toolbox/vendor/kafka/libs/hk2-api-3.0.6.jar!/META-INF/NOTICE.md",
+        "toolbox/vendor/kafka/libs/hk2-locator-3.0.6.jar!/META-INF/NOTICE.md",
+        "toolbox/vendor/kafka/libs/hk2-utils-3.0.6.jar!/META-INF/NOTICE.md"
+      ]
+    },
+    "embedded/a14851d626df4d0298a117ac41788bca73a9c24c2ecc2a12fa2a1101ee9fddc8.txt": {
+      "sha256": "a14851d626df4d0298a117ac41788bca73a9c24c2ecc2a12fa2a1101ee9fddc8",
+      "sources": [
+        "toolbox/vendor/kafka/libs/javax.activation-api-1.2.0.jar!/META-INF/LICENSE.txt"
+      ]
+    },
+    "embedded/a2f23537829a1fb07b38461edc08e5417c09c5b5d6a30c9c7bae6324d8aead51.txt": {
+      "sha256": "a2f23537829a1fb07b38461edc08e5417c09c5b5d6a30c9c7bae6324d8aead51",
+      "sources": [
+        "toolbox/vendor/kafka/libs/jackson-dataformat-csv-2.21.7.jar!/META-INF/LICENSE"
+      ]
+    },
+    "embedded/a3a06993665def716de82f3ca6c5fd05a14fc35208dd267a500b0715b445d129.txt": {
+      "sha256": "a3a06993665def716de82f3ca6c5fd05a14fc35208dd267a500b0715b445d129",
+      "sources": [
+        "toolbox/vendor/kafka/libs/log4j-core-2.25.5.jar!/META-INF/DEPENDENCIES"
+      ]
+    },
+    "embedded/a7436c952fa2dc0701860cf4187d1e8e8e6de6720dec0ae9e0b641bc50eebced.txt": {
+      "sha256": "a7436c952fa2dc0701860cf4187d1e8e8e6de6720dec0ae9e0b641bc50eebced",
+      "sources": [
+        "toolbox/vendor/kafka/libs/plexus-utils-3.6.1.jar!/licenses/javolution.license.TXT"
+      ]
+    },
+    "embedded/aa4dc81ef2c6b4c2fd8cb7a7a4245c34396acd5a5dfa1ba6c8c0cf9ee88423fb.txt": {
+      "sha256": "aa4dc81ef2c6b4c2fd8cb7a7a4245c34396acd5a5dfa1ba6c8c0cf9ee88423fb",
+      "sources": [
+        "toolbox/vendor/kafka/libs/swagger-annotations-2.2.52.jar!/META-INF/LICENSE"
+      ]
+    },
+    "embedded/aec9d66e474fa5a26f57a2a99d4ca5b38969518caa8f5ea59767d13e4ff6080e.txt": {
+      "sha256": "aec9d66e474fa5a26f57a2a99d4ca5b38969518caa8f5ea59767d13e4ff6080e",
+      "sources": [
+        "toolbox/vendor/kafka/libs/jakarta.activation-2.0.1.jar!/META-INF/NOTICE.md",
+        "toolbox/vendor/kafka/libs/jakarta.activation-api-2.1.0.jar!/META-INF/NOTICE.md"
+      ]
+    },
+    "embedded/b1d2870f1a00e4d7f56576e5f0870cba109e041f8af66866cf5b499478e654e7.txt": {
+      "sha256": "b1d2870f1a00e4d7f56576e5f0870cba109e041f8af66866cf5b499478e654e7",
+      "sources": [
+        "toolbox/vendor/kafka/libs/commons-beanutils-1.11.0.jar!/META-INF/LICENSE.txt",
+        "toolbox/vendor/kafka/libs/commons-net-3.13.0.jar!/META-INF/LICENSE.txt",
+        "toolbox/vendor/kafka/libs/commons-validator-1.10.1.jar!/META-INF/LICENSE.txt",
+        "toolbox/vendor/kafka/libs/kafka-clients-4.4.0.jar!/META-INF/LICENSE.txt",
+        "toolbox/vendor/packages/ned-telemetry-plugin-api/examples/kafka-bus-relayer/plugin/kafka-bus-relayer-plugin/private-jar/kafka-clients-4.4.0.jar!/META-INF/LICENSE.txt"
+      ]
+    },
+    "embedded/b2f730309348c7a19009dcadd92a5d55d75fd54e6df4a818eba7a388656faed9.txt": {
+      "sha256": "b2f730309348c7a19009dcadd92a5d55d75fd54e6df4a818eba7a388656faed9",
+      "sources": [
+        "toolbox/vendor/kafka/libs/plexus-utils-3.6.1.jar!/licenses/thoughtworks.TXT"
+      ]
+    },
+    "embedded/b64781f5931c13ea843656147759ac25a8f430eca5cb59d3eed6316aef8d2d43.txt": {
+      "sha256": "b64781f5931c13ea843656147759ac25a8f430eca5cb59d3eed6316aef8d2d43",
+      "sources": [
+        "toolbox/vendor/kafka/libs/jackson-jakarta-rs-base-2.21.7.jar!/META-INF/LICENSE",
+        "toolbox/vendor/kafka/libs/jackson-jakarta-rs-json-provider-2.21.7.jar!/META-INF/LICENSE"
+      ]
+    },
+    "embedded/b69aa0f6a650ac8d5826e0a9d8681a49659acfc6b19b6fe975df1c9759de6126.txt": {
+      "sha256": "b69aa0f6a650ac8d5826e0a9d8681a49659acfc6b19b6fe975df1c9759de6126",
+      "sources": [
+        "toolbox/vendor/kafka/libs/maven-artifact-3.9.16.jar!/META-INF/DEPENDENCIES"
+      ]
+    },
+    "embedded/ba550515c77c9e6f8b6a400381eacd3c47569297f8f27884801a95dff5309483.txt": {
+      "sha256": "ba550515c77c9e6f8b6a400381eacd3c47569297f8f27884801a95dff5309483",
+      "sources": [
+        "toolbox/vendor/kafka/libs/HdrHistogram-2.2.2.jar!/META-INF/LICENSE.txt"
+      ]
+    },
+    "embedded/bc3d1a9b9fe02f5b9186447ca2896a63015e5e626eccfdda6a04bd7d71be3ce0.txt": {
+      "sha256": "bc3d1a9b9fe02f5b9186447ca2896a63015e5e626eccfdda6a04bd7d71be3ce0",
+      "sources": [
+        "toolbox/vendor/kafka/libs/jackson-datatype-jdk8-2.21.7.jar!/META-INF/LICENSE"
+      ]
+    },
+    "embedded/c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4.txt": {
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "sources": [
+        "toolbox/vendor/kafka/libs/scala-library-2.13.18.jar!/LICENSE",
+        "toolbox/vendor/kafka/libs/scala-reflect-2.13.18.jar!/LICENSE",
+        "toolbox/vendor/packages/cisco-iosxr_gnmi/private-jar/commons-compress-1.26.0.jar!/META-INF/LICENSE.txt",
+        "toolbox/vendor/packages/cisco-iosxr_gnmi/private-jar/grpc-netty-shaded-1.82.2.jar!/META-INF/LICENSE.txt"
+      ]
+    },
+    "embedded/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt": {
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "sources": [
+        "toolbox/vendor/kafka/libs/caffeine-3.2.0.jar!/META-INF/LICENSE",
+        "toolbox/vendor/kafka/libs/commons-collections-3.2.2.jar!/META-INF/LICENSE.txt",
+        "toolbox/vendor/kafka/libs/commons-digester-2.1.jar!/META-INF/LICENSE.txt",
+        "toolbox/vendor/kafka/libs/commons-logging-1.3.5.jar!/META-INF/LICENSE.txt",
+        "toolbox/vendor/kafka/libs/connect-api-4.4.0.jar!/LICENSE",
+        "toolbox/vendor/kafka/libs/connect-basic-auth-extension-4.4.0.jar!/LICENSE",
+        "toolbox/vendor/kafka/libs/connect-file-4.4.0.jar!/LICENSE",
+        "toolbox/vendor/kafka/libs/connect-json-4.4.0.jar!/LICENSE",
+        "toolbox/vendor/kafka/libs/connect-mirror-4.4.0.jar!/LICENSE",
+        "toolbox/vendor/kafka/libs/connect-mirror-client-4.4.0.jar!/LICENSE",
+        "toolbox/vendor/kafka/libs/connect-runtime-4.4.0.jar!/LICENSE",
+        "toolbox/vendor/kafka/libs/connect-transforms-4.4.0.jar!/LICENSE",
+        "toolbox/vendor/kafka/libs/jackson-annotations-2.21.jar!/META-INF/LICENSE",
+        "toolbox/vendor/kafka/libs/jackson-core-2.21.7.jar!/META-INF/LICENSE",
+        "toolbox/vendor/kafka/libs/jackson-databind-2.21.7.jar!/META-INF/LICENSE",
+        "toolbox/vendor/kafka/libs/jakarta.inject-api-2.0.1.jar!/META-INF/LICENSE.txt",
+        "toolbox/vendor/kafka/libs/kafka-clients-4.4.0.jar!/LICENSE",
+        "toolbox/vendor/kafka/libs/kafka-coordinator-common-4.4.0.jar!/LICENSE",
+        "toolbox/vendor/kafka/libs/kafka-group-coordinator-4.4.0.jar!/LICENSE",
+        "toolbox/vendor/kafka/libs/kafka-group-coordinator-api-4.4.0.jar!/LICENSE",
+        "toolbox/vendor/kafka/libs/kafka-metadata-4.4.0.jar!/LICENSE",
+        "toolbox/vendor/kafka/libs/kafka-raft-4.4.0.jar!/LICENSE",
+        "toolbox/vendor/kafka/libs/kafka-server-4.4.0.jar!/LICENSE",
+        "toolbox/vendor/kafka/libs/kafka-server-common-4.4.0.jar!/LICENSE",
+        "toolbox/vendor/kafka/libs/kafka-share-coordinator-4.4.0.jar!/LICENSE",
+        "toolbox/vendor/kafka/libs/kafka-shell-4.4.0.jar!/LICENSE",
+        "toolbox/vendor/kafka/libs/kafka-storage-4.4.0.jar!/LICENSE",
+        "toolbox/vendor/kafka/libs/kafka-storage-api-4.4.0.jar!/LICENSE",
+        "toolbox/vendor/kafka/libs/kafka-streams-4.4.0.jar!/LICENSE",
+        "toolbox/vendor/kafka/libs/kafka-streams-examples-4.4.0.jar!/LICENSE",
+        "toolbox/vendor/kafka/libs/kafka-streams-scala_2.13-4.4.0.jar!/LICENSE",
+        "toolbox/vendor/kafka/libs/kafka-streams-test-utils-4.4.0.jar!/LICENSE",
+        "toolbox/vendor/kafka/libs/kafka-tools-4.4.0.jar!/LICENSE",
+        "toolbox/vendor/kafka/libs/kafka-tools-api-4.4.0.jar!/LICENSE",
+        "toolbox/vendor/kafka/libs/kafka-transaction-coordinator-4.4.0.jar!/LICENSE",
+        "toolbox/vendor/kafka/libs/kafka_2.13-4.4.0.jar!/LICENSE",
+        "toolbox/vendor/kafka/libs/log4j-1.2-api-2.25.5.jar!/META-INF/LICENSE",
+        "toolbox/vendor/kafka/libs/log4j-api-2.25.5.jar!/META-INF/LICENSE",
+        "toolbox/vendor/kafka/libs/log4j-slf4j-impl-2.25.5.jar!/META-INF/LICENSE",
+        "toolbox/vendor/kafka/libs/maven-artifact-3.9.16.jar!/META-INF/LICENSE",
+        "toolbox/vendor/kafka/libs/plexus-utils-3.6.1.jar!/META-INF/LICENSE",
+        "toolbox/vendor/kafka/libs/scala-logging_2.13-3.9.6.jar!/LICENSE-2.0.txt",
+        "toolbox/vendor/kafka/libs/trogdor-4.4.0.jar!/LICENSE",
+        "toolbox/vendor/packages/cisco-iosxr_gnmi/private-jar/failureaccess-1.0.3.jar!/META-INF/LICENSE",
+        "toolbox/vendor/packages/cisco-iosxr_gnmi/private-jar/grpc-netty-shaded-1.82.2.jar!/META-INF/license/LICENSE.mvn-wrapper.txt",
+        "toolbox/vendor/packages/cisco-iosxr_gnmi/private-jar/guava-33.7.2-jre.jar!/META-INF/LICENSE",
+        "toolbox/vendor/packages/ned-telemetry-plugin-api/examples/kafka-bus-relayer/plugin/kafka-bus-relayer-plugin/private-jar/kafka-clients-4.4.0.jar!/LICENSE"
+      ]
+    },
+    "embedded/d478d95476787007320df9dafb15c932849281e2ace56e2aacdac475d29470d7.txt": {
+      "sha256": "d478d95476787007320df9dafb15c932849281e2ace56e2aacdac475d29470d7",
+      "sources": [
+        "toolbox/vendor/kafka/libs/plexus-utils-3.6.1.jar!/META-INF/NOTICE"
+      ]
+    },
+    "embedded/db76ceb221e9b4cd5d69fb8b4fb29c90b5983e0c84f74ccd15699fd96e54174d.txt": {
+      "sha256": "db76ceb221e9b4cd5d69fb8b4fb29c90b5983e0c84f74ccd15699fd96e54174d",
+      "sources": [
+        "toolbox/vendor/kafka/libs/commons-validator-1.10.1.jar!/META-INF/NOTICE.txt"
+      ]
+    },
+    "embedded/dbc36f9422a40d58d1a214080583667cfd37d61c2fae1657d981edda2a60727f.txt": {
+      "sha256": "dbc36f9422a40d58d1a214080583667cfd37d61c2fae1657d981edda2a60727f",
+      "sources": [
+        "toolbox/vendor/kafka/libs/jackson-core-2.21.7.jar!/META-INF/FastDoubleParser-ThirdParty-LICENSE"
+      ]
+    },
+    "embedded/dcbbdbb512a272b5f1e01e82225a23eba92406ec28f7b36e490057478d8d1570.txt": {
+      "sha256": "dcbbdbb512a272b5f1e01e82225a23eba92406ec28f7b36e490057478d8d1570",
+      "sources": [
+        "toolbox/vendor/kafka/libs/jakarta.xml.bind-api-3.0.1.jar!/META-INF/LICENSE.md"
+      ]
+    },
+    "embedded/e10a1d2b5812b6eeac08ec087512bbf649739ca23cb7ee610702acb976f42936.txt": {
+      "sha256": "e10a1d2b5812b6eeac08ec087512bbf649739ca23cb7ee610702acb976f42936",
+      "sources": [
+        "toolbox/vendor/kafka/libs/connect-api-4.4.0.jar!/NOTICE",
+        "toolbox/vendor/kafka/libs/connect-basic-auth-extension-4.4.0.jar!/NOTICE",
+        "toolbox/vendor/kafka/libs/connect-file-4.4.0.jar!/NOTICE",
+        "toolbox/vendor/kafka/libs/connect-json-4.4.0.jar!/NOTICE",
+        "toolbox/vendor/kafka/libs/connect-mirror-4.4.0.jar!/NOTICE",
+        "toolbox/vendor/kafka/libs/connect-mirror-client-4.4.0.jar!/NOTICE",
+        "toolbox/vendor/kafka/libs/connect-runtime-4.4.0.jar!/NOTICE",
+        "toolbox/vendor/kafka/libs/connect-transforms-4.4.0.jar!/NOTICE",
+        "toolbox/vendor/kafka/libs/kafka-clients-4.4.0.jar!/NOTICE",
+        "toolbox/vendor/kafka/libs/kafka-coordinator-common-4.4.0.jar!/NOTICE",
+        "toolbox/vendor/kafka/libs/kafka-group-coordinator-4.4.0.jar!/NOTICE",
+        "toolbox/vendor/kafka/libs/kafka-group-coordinator-api-4.4.0.jar!/NOTICE",
+        "toolbox/vendor/kafka/libs/kafka-metadata-4.4.0.jar!/NOTICE",
+        "toolbox/vendor/kafka/libs/kafka-raft-4.4.0.jar!/NOTICE",
+        "toolbox/vendor/kafka/libs/kafka-server-4.4.0.jar!/NOTICE",
+        "toolbox/vendor/kafka/libs/kafka-server-common-4.4.0.jar!/NOTICE",
+        "toolbox/vendor/kafka/libs/kafka-share-coordinator-4.4.0.jar!/NOTICE",
+        "toolbox/vendor/kafka/libs/kafka-shell-4.4.0.jar!/NOTICE",
+        "toolbox/vendor/kafka/libs/kafka-storage-4.4.0.jar!/NOTICE",
+        "toolbox/vendor/kafka/libs/kafka-storage-api-4.4.0.jar!/NOTICE",
+        "toolbox/vendor/kafka/libs/kafka-streams-4.4.0.jar!/NOTICE",
+        "toolbox/vendor/kafka/libs/kafka-streams-examples-4.4.0.jar!/NOTICE",
+        "toolbox/vendor/kafka/libs/kafka-streams-scala_2.13-4.4.0.jar!/NOTICE",
+        "toolbox/vendor/kafka/libs/kafka-streams-test-utils-4.4.0.jar!/NOTICE",
+        "toolbox/vendor/kafka/libs/kafka-tools-4.4.0.jar!/NOTICE",
+        "toolbox/vendor/kafka/libs/kafka-tools-api-4.4.0.jar!/NOTICE",
+        "toolbox/vendor/kafka/libs/kafka-transaction-coordinator-4.4.0.jar!/NOTICE",
+        "toolbox/vendor/kafka/libs/kafka_2.13-4.4.0.jar!/NOTICE",
+        "toolbox/vendor/kafka/libs/trogdor-4.4.0.jar!/NOTICE",
+        "toolbox/vendor/packages/ned-telemetry-plugin-api/examples/kafka-bus-relayer/plugin/kafka-bus-relayer-plugin/private-jar/kafka-clients-4.4.0.jar!/NOTICE"
+      ]
+    },
+    "embedded/e118ad8e5f2d3c71f0e7d6202d5829e7580ccd9e3609a546c692788e657afbe2.txt": {
+      "sha256": "e118ad8e5f2d3c71f0e7d6202d5829e7580ccd9e3609a546c692788e657afbe2",
+      "sources": [
+        "toolbox/vendor/kafka/libs/log4j-core-2.25.5.jar!/META-INF/LICENSE"
+      ]
+    },
+    "embedded/e6aef1c0f4cf5b0f802c16b31fce309b3c3737450b93c40d6291bf6540aae3d1.txt": {
+      "sha256": "e6aef1c0f4cf5b0f802c16b31fce309b3c3737450b93c40d6291bf6540aae3d1",
+      "sources": [
+        "toolbox/vendor/kafka/libs/jackson-core-2.21.7.jar!/META-INF/NOTICE"
+      ]
+    },
+    "embedded/e7544e9c7716f1c806dd3a950656c10c85b0ef1d2ea7320d2f96b01dd5733ddc.txt": {
+      "sha256": "e7544e9c7716f1c806dd3a950656c10c85b0ef1d2ea7320d2f96b01dd5733ddc",
+      "sources": [
+        "toolbox/vendor/kafka/libs/log4j-1.2-api-2.25.5.jar!/META-INF/NOTICE"
+      ]
+    },
+    "embedded/e954a8cab0319b5534228bb1a3f6194838bb4c768e5e6119fbeaabaf76bc556b.txt": {
+      "sha256": "e954a8cab0319b5534228bb1a3f6194838bb4c768e5e6119fbeaabaf76bc556b",
+      "sources": [
+        "toolbox/vendor/kafka/libs/log4j-slf4j-impl-2.25.5.jar!/META-INF/NOTICE"
+      ]
+    },
+    "embedded/ebcc09dd99b48842dfc04466b4f308d7a0f3d1be8f024c530feb64cf05675263.txt": {
+      "sha256": "ebcc09dd99b48842dfc04466b4f308d7a0f3d1be8f024c530feb64cf05675263",
+      "sources": [
+        "toolbox/vendor/kafka/libs/jersey-server-3.1.10.jar!/META-INF/NOTICE.markdown"
+      ]
+    },
+    "embedded/edc84ec4795f0a14adc26133c0481bb50bc1ca9517252bf19afa8265da2432ba.txt": {
+      "sha256": "edc84ec4795f0a14adc26133c0481bb50bc1ca9517252bf19afa8265da2432ba",
+      "sources": [
+        "toolbox/vendor/kafka/libs/commons-net-3.13.0.jar!/META-INF/NOTICE.txt",
+        "toolbox/vendor/kafka/libs/kafka-clients-4.4.0.jar!/META-INF/NOTICE.txt",
+        "toolbox/vendor/packages/ned-telemetry-plugin-api/examples/kafka-bus-relayer/plugin/kafka-bus-relayer-plugin/private-jar/kafka-clients-4.4.0.jar!/META-INF/NOTICE.txt"
+      ]
+    },
+    "embedded/f1fc76fa8bfb48a9a794376e1be0609d8d723b530e98b1970c7369b19587caef.txt": {
+      "sha256": "f1fc76fa8bfb48a9a794376e1be0609d8d723b530e98b1970c7369b19587caef",
+      "sources": [
+        "toolbox/vendor/kafka/libs/swagger-annotations-2.2.52.jar!/META-INF/NOTICE"
+      ]
+    },
+    "embedded/fc3fad39345282a2188acc3fca950fbd003a372c734da40586ec942c134c5b2b.txt": {
+      "sha256": "fc3fad39345282a2188acc3fca950fbd003a372c734da40586ec942c134c5b2b",
+      "sources": [
+        "toolbox/vendor/ant/lib/ant-antlr.jar!/META-INF/NOTICE.txt",
+        "toolbox/vendor/ant/lib/ant-apache-bcel.jar!/META-INF/NOTICE.txt",
+        "toolbox/vendor/ant/lib/ant-apache-bsf.jar!/META-INF/NOTICE.txt",
+        "toolbox/vendor/ant/lib/ant-apache-log4j.jar!/META-INF/NOTICE.txt",
+        "toolbox/vendor/ant/lib/ant-apache-oro.jar!/META-INF/NOTICE.txt",
+        "toolbox/vendor/ant/lib/ant-apache-regexp.jar!/META-INF/NOTICE.txt",
+        "toolbox/vendor/ant/lib/ant-apache-resolver.jar!/META-INF/NOTICE.txt",
+        "toolbox/vendor/ant/lib/ant-apache-xalan2.jar!/META-INF/NOTICE.txt",
+        "toolbox/vendor/ant/lib/ant-commons-logging.jar!/META-INF/NOTICE.txt",
+        "toolbox/vendor/ant/lib/ant-commons-net.jar!/META-INF/NOTICE.txt",
+        "toolbox/vendor/ant/lib/ant-imageio.jar!/META-INF/NOTICE.txt",
+        "toolbox/vendor/ant/lib/ant-jai.jar!/META-INF/NOTICE.txt",
+        "toolbox/vendor/ant/lib/ant-jakartamail.jar!/META-INF/NOTICE.txt",
+        "toolbox/vendor/ant/lib/ant-javamail.jar!/META-INF/NOTICE.txt",
+        "toolbox/vendor/ant/lib/ant-jdepend.jar!/META-INF/NOTICE.txt",
+        "toolbox/vendor/ant/lib/ant-jmf.jar!/META-INF/NOTICE.txt",
+        "toolbox/vendor/ant/lib/ant-jsch.jar!/META-INF/NOTICE.txt",
+        "toolbox/vendor/ant/lib/ant-junit.jar!/META-INF/NOTICE.txt",
+        "toolbox/vendor/ant/lib/ant-junit4.jar!/META-INF/NOTICE.txt",
+        "toolbox/vendor/ant/lib/ant-junitlauncher.jar!/META-INF/NOTICE.txt",
+        "toolbox/vendor/ant/lib/ant-launcher.jar!/META-INF/NOTICE.txt",
+        "toolbox/vendor/ant/lib/ant-netrexx.jar!/META-INF/NOTICE.txt",
+        "toolbox/vendor/ant/lib/ant-swing.jar!/META-INF/NOTICE.txt",
+        "toolbox/vendor/ant/lib/ant-testutil.jar!/META-INF/NOTICE.txt",
+        "toolbox/vendor/ant/lib/ant-xz.jar!/META-INF/NOTICE.txt",
+        "toolbox/vendor/ant/lib/ant.jar!/META-INF/NOTICE.txt"
+      ]
+    },
+    "kafka/LICENSE": {
+      "sha256": "aaa8c150285f6e9921b2115858cd9631b52c31a18f4376750b80c6f80d605da7",
+      "sources": [
+        "toolbox/vendor/kafka/LICENSE"
+      ]
+    },
+    "kafka/NOTICE": {
+      "sha256": "685a40de2dc7aab6c5a67d16b1363a7dbe7301b40e7ad604e1495b0fde5a8b93",
+      "sources": [
+        "toolbox/vendor/kafka/NOTICE"
+      ]
+    },
+    "kafka/licenses/CDDL+GPL-1.1": {
+      "sha256": "9622cd4b5992f4de5014fba23d272ecb4dac6333923a267c5885f2f75cda5ee1",
+      "sources": [
+        "toolbox/vendor/kafka/licenses/CDDL+GPL-1.1"
+      ]
+    },
+    "kafka/licenses/argparse-MIT": {
+      "sha256": "ed5c233195f64fdf80da63bd47b5963167d908d15c98de57ef8c8066f131e1fb",
+      "sources": [
+        "toolbox/vendor/kafka/licenses/argparse-MIT"
+      ]
+    },
+    "kafka/licenses/classgraph-MIT": {
+      "sha256": "61a97f61665a630c2f9766396756c2aa88624f1ac01ac3970757d07942192c0c",
+      "sources": [
+        "toolbox/vendor/kafka/licenses/classgraph-MIT"
+      ]
+    },
+    "kafka/licenses/eclipse-distribution-license-1.0": {
+      "sha256": "ea2c49e057a647aa2805dd6f4fc50eaff41c3397828cd23d2f289b039b31fef0",
+      "sources": [
+        "toolbox/vendor/kafka/licenses/eclipse-distribution-license-1.0"
+      ]
+    },
+    "kafka/licenses/eclipse-public-license-2.0": {
+      "sha256": "e1618cb1f2ef8ecf69322a751c68ca327fac3ed5f1e4bd851dc9c31e73fb4bb7",
+      "sources": [
+        "toolbox/vendor/kafka/licenses/eclipse-public-license-2.0"
+      ]
+    },
+    "kafka/licenses/hdrHistogram-BSD-2-clause": {
+      "sha256": "ba550515c77c9e6f8b6a400381eacd3c47569297f8f27884801a95dff5309483",
+      "sources": [
+        "toolbox/vendor/kafka/licenses/hdrHistogram-BSD-2-clause"
+      ]
+    },
+    "kafka/licenses/jline-BSD-3-clause": {
+      "sha256": "7d9ca7d4eb3a2534869e7823b81b299321d49ceb3d169d11b995513fabd9fc7e",
+      "sources": [
+        "toolbox/vendor/kafka/licenses/jline-BSD-3-clause"
+      ]
+    },
+    "kafka/licenses/jopt-simple-MIT": {
+      "sha256": "53c4671b11d31a29f6542a5f0aa7d8b89a4d5197851e246c596766644d847382",
+      "sources": [
+        "toolbox/vendor/kafka/licenses/jopt-simple-MIT"
+      ]
+    },
+    "kafka/licenses/jsr305-BSD-3-clause": {
+      "sha256": "8036a9c5b09797c95afc2a86459b00448bae7b8a89bac6fd1dd0e241a56efda8",
+      "sources": [
+        "toolbox/vendor/kafka/licenses/jsr305-BSD-3-clause"
+      ]
+    },
+    "kafka/licenses/mock-oauth2-server-MIT": {
+      "sha256": "5dd0add6a34979073a0d50cfc2bbb2720aa171c2da5192c025055ac94b0a9dc2",
+      "sources": [
+        "toolbox/vendor/kafka/licenses/mock-oauth2-server-MIT"
+      ]
+    },
+    "kafka/licenses/paranamer-BSD-3-clause": {
+      "sha256": "ecbe48344d455015d93fa33eb9c310dfb1bca47d454eca84808c436c1c332aa0",
+      "sources": [
+        "toolbox/vendor/kafka/licenses/paranamer-BSD-3-clause"
+      ]
+    },
+    "kafka/licenses/pcollections-MIT": {
+      "sha256": "076ea19fc322f2a69e330ee6027a79c2741426e70b86e55cc09ce71305688213",
+      "sources": [
+        "toolbox/vendor/kafka/licenses/pcollections-MIT"
+      ]
+    },
+    "kafka/licenses/protobuf-java-BSD-3-clause": {
+      "sha256": "42e972d1d5bd3c02caa548c08ad0ea27f722bfb753802fc9effbcd723ad8a5cc",
+      "sources": [
+        "toolbox/vendor/kafka/licenses/protobuf-java-BSD-3-clause"
+      ]
+    },
+    "kafka/licenses/re2j-GO": {
+      "sha256": "26a6133577cc8e48d7c002ac4d4a554786e7c0e1732e10f2db205e5e494c411b",
+      "sources": [
+        "toolbox/vendor/kafka/licenses/re2j-GO"
+      ]
+    },
+    "kafka/licenses/slf4j-MIT": {
+      "sha256": "899cb2e2f92e74ec969e477503c6442fb50bec5d523bc87dc40bad3419113c3b",
+      "sources": [
+        "toolbox/vendor/kafka/licenses/slf4j-MIT"
+      ]
+    },
+    "kafka/licenses/zstd-jni-BSD-2-clause": {
+      "sha256": "c6a6a8926f2f1732603e4b75779a5f6ce79238eb79bc36dcc5b7feb509bc6cd9",
+      "sources": [
+        "toolbox/vendor/kafka/licenses/zstd-jni-BSD-2-clause"
+      ]
+    },
+    "nedcom/APACHE_V2_LICENSE": {
+      "sha256": "73455a90fb44c4a0cef9ead1aa0b8626c28017c53e097cfd9d85d5e58efc59ed",
+      "sources": [
+        "toolbox/vendor/packages/cisco-iosxr_gnmi/LICENSES.nedcom/APACHE_V2_LICENSE"
+      ]
+    },
+    "nedcom/EDL_LICENSE": {
+      "sha256": "07fa7e67e8b862074b88efb5f3a42f806a565c2e6a568b55b62e1467d348fd8b",
+      "sources": [
+        "toolbox/vendor/packages/cisco-iosxr_gnmi/LICENSES.nedcom/EDL_LICENSE"
+      ]
+    },
+    "nedcom/GOOGLE_BSD_LICENSE": {
+      "sha256": "c77f744b17e81edbc4918b402e96c79d4e583c2eb2e36e764ec9cf9e24d2886f",
+      "sources": [
+        "toolbox/vendor/packages/cisco-iosxr_gnmi/LICENSES.nedcom/GOOGLE_BSD_LICENSE"
+      ]
+    },
+    "nedcom/README": {
+      "sha256": "2abfd037d035b0d347d3306b7f0bec7189f6951cde39ce2178b6ab3f3adaa372",
+      "sources": [
+        "toolbox/vendor/packages/cisco-iosxr_gnmi/LICENSES.nedcom/README"
+      ]
+    },
+    "telemetry-plugin-api/APACHE_V2_LICENSE": {
+      "sha256": "73455a90fb44c4a0cef9ead1aa0b8626c28017c53e097cfd9d85d5e58efc59ed",
+      "sources": [
+        "toolbox/vendor/packages/ned-telemetry-plugin-api/LICENSES/APACHE_V2_LICENSE"
+      ]
+    },
+    "telemetry-plugin-api/LGPL_LICENSE": {
+      "sha256": "7fbcc77e417841abc1b4b286e1ce43441a6cc96641b633c590cee916c90d419b",
+      "sources": [
+        "toolbox/vendor/packages/ned-telemetry-plugin-api/LICENSES/LGPL_LICENSE"
+      ]
+    }
+  }
+}

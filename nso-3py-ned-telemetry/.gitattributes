@@ -1,0 +1,9 @@
+# Imported inputs must retain the bytes used by the integrity manifest.
+toolbox/vendor/** -text -whitespace
+toolbox/models/** -text -whitespace
+toolbox/protocols/** -text -whitespace
+LICENCES/** -text -whitespace
+
+# Committed prebuilt NED schemas and Java outputs are release inputs.
+toolbox/prebuilt/**/*.fxs binary
+toolbox/prebuilt/**/*.jar binary

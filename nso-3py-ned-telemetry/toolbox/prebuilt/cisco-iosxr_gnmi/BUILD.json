@@ -1,0 +1,554 @@
+{
+  "format_version": 1,
+  "nso_version": "6.7.4",
+  "java": "openjdk 21.0.9 2025-10-21\nOpenJDK Runtime Environment Homebrew (build 21.0.9)\nOpenJDK 64-Bit Server VM Homebrew (build 21.0.9, mixed mode, sharing)",
+  "build_platform": "Darwin arm64",
+  "build_command": "gmake -C <isolated-ned>/src clean all SKIP_NETSIM=yes",
+  "source_snapshot_commit": "4c2ef41f5fda50ae6463d385cd3f1bca509a6749",
+  "source_files": {
+    "CHANGES": "4aea95881dafe6d666d6fb3c810cb20f12bd2d8167b07d675e3aec87e96da673",
+    "LICENSES.nedcom/APACHE_V2_LICENSE": "73455a90fb44c4a0cef9ead1aa0b8626c28017c53e097cfd9d85d5e58efc59ed",
+    "LICENSES.nedcom/EDL_LICENSE": "07fa7e67e8b862074b88efb5f3a42f806a565c2e6a568b55b62e1467d348fd8b",
+    "LICENSES.nedcom/GOOGLE_BSD_LICENSE": "c77f744b17e81edbc4918b402e96c79d4e583c2eb2e36e764ec9cf9e24d2886f",
+    "LICENSES.nedcom/README": "2abfd037d035b0d347d3306b7f0bec7189f6951cde39ce2178b6ab3f3adaa372",
+    "README-ned-settings.md": "63631eb143bb5f3edbc66984e51aa5819678978e7dc3f430fec2c51366c0b2be",
+    "README-rebuild.md": "21beb7adab9ca02b62520fa12ac71f89099e646d48eaae66e8109f9a41e5f23c",
+    "README.md": "6a2a4776a685389783bdd1190f1a8cbeaa6d8c6bc3336736f3200767cc37a1cd",
+    "doc-internal/README.md": "b27e7b6d2bb059d40c3e12eefe253c6509b59aa778090225d630e82fc4df5d8a",
+    "private-jar/README": "7ff4f222f2ae2bf80006dd359d34f8332199fc2d6d20acb51475f53e3063ee6a",
+    "private-jar/commons-compress-1.26.0.jar": "051aceb8bbcc62d0f5b2b8ac72c53767f9c59bfbd050151e65bef6f51c8ed9c9",
+    "private-jar/error_prone_annotations-2.50.0.jar": "4667724877f1d37a689202da191e23efa7657c62eef93ccdac406eccfe5cdd0a",
+    "private-jar/failureaccess-1.0.3.jar": "cbfc3906b19b8f55dd7cfd6dfe0aa4532e834250d7f080bd8d211a3e246b59cb",
+    "private-jar/grpc-api-1.82.2.jar": "038b8bb47dfd61ac580e4c270ffb03f153ee8d62491a7276ef51658ed6482d56",
+    "private-jar/grpc-auth-1.82.2.jar": "0b5bda88eef6a0163ac36b1172309771cfd2518ab09ff6ee09a757db101f90b8",
+    "private-jar/grpc-context-1.82.2.jar": "88b6370ecedb73ef5f9dd0d30f7e1464a81c079ea0c957ed742109225b55ea04",
+    "private-jar/grpc-core-1.82.2.jar": "8b97d20e5da2aee834e4c9d76d46cdad41c660b47226a15d218c0ee754516c9c",
+    "private-jar/grpc-netty-shaded-1.82.2.jar": "45c06e20095f968560ec9c6ce747580de1d0919b540fa2ea134a4837799f73b2",
+    "private-jar/grpc-protobuf-1.82.2.jar": "8082c4795596d31eb9f790ccf5922685709ac1aa165554d51614d357d76c2560",
+    "private-jar/grpc-protobuf-lite-1.82.2.jar": "9a3aa427bdabe3c78ad544af730f21e140c4fb7b396bb639f7ad4307177e27a0",
+    "private-jar/grpc-stub-1.82.2.jar": "3a2de748cf8b10b7e507603b9a6513b7b85e03b0d4914f74e123b630ac3fd2b2",
+    "private-jar/gson-2.14.0.jar": "2cbd119bf1961c28788310963dc80ba65f58cdeec1dd139c8bdb1240faa2c36f",
+    "private-jar/guava-33.7.2-jre.jar": "b530942257fb935f8b2cfaa5f8eb5bd59c555fd8e8d01b8ce98912e077ea606c",
+    "private-jar/jarchivelib-1.2.0.jar": "524142e431fc739120d961457c29ac1f9d384ab03265aaef2d6aa39677c9ad93",
+    "private-jar/jgit-5.13.3.jar": "dacb74c28b089bc378f8c2a1dcda5110c20f52124f5a020aef2684d70ef7f1bb",
+    "private-jar/jsr305-3.0.2.jar": "766ad2a0783f2687962c8ad74ceecc38a28b9f72a2d085ee438b7813e928d0c7",
+    "private-jar/nanojson-1.9.jar": "1828955daa537121ebcbd7da5465c4cbd768d166feec85e06cab47ca0775102f",
+    "private-jar/nedcom-gnmi-api.jar": "cbd7647e77d1926762fcc948d01cb74b3d02585ba56f67bb5ddd9bcb459e0421",
+    "private-jar/nedcom-gnoi-api.jar": "a4506461b035398027f7f8dcd56cfe9cf96a67082978de509ca136f58a210ef4",
+    "private-jar/nedcom.jar": "6b2205aca1a0d815b4d4e0de97057961eaf0abf0757fa7536760db85d4130e9c",
+    "private-jar/perfmark-api-0.27.0.jar": "c7b478503ec524e55df19b424d46d27c8a68aeb801664fadd4f069b71f52d0f6",
+    "private-jar/protobuf-java-4.35.1.jar": "a4345ba2aa009912ff6f90467fea2d104605256b72c50840d75f13256638a472",
+    "private-jar/protobuf-java-util-4.35.1.jar": "ed75aaf651a243a943ae73413acf96cb4b02fdae14a11ae05c8e66a4489e23f3",
+    "shared-jar/README": "f7a6b41a2468fff98db42e80cfc859b8a4dbb948efc343bbbe7ecfbdeff3aa79",
+    "src/Makefile": "0e37819892b3f615020c86d7d8225d4f799dc637ee93e41291e31b6e884560ec",
+    "src/customize-schema.schypp": "3095b3a0b55f76db222407f70be21244856033eb335f348081a0192541fc4531",
+    "src/java/build.xml": "98536d734aed7254f0cee21953e5e714e7e4aa507f86a4a9c5a8e4b058649d68",
+    "src/java/src/com/tailf/packages/ned/iosxr/IOSXRGnmiNedGeneric.java": "54255112291a2c924c915fa207fa80afe8d369df1a73957e140151319c04fad6",
+    "src/metadata/download-profiles.json": "79f9b39c503dc604f0ce2953e816b16ce63edd2f44bb277bed233af9e625d063",
+    "src/metadata/ned-meta-data.properties": "a4b0a432b38b91757bfb65d14fd4cfdb8d5f87f599ebb159ccaef1fcf2203401",
+    "src/ned-custom.mk": "c39c8e4f41688eb3622f951c22d9dc1097b0d0bfa1258d38b5d3cbd608ae8112",
+    "src/ned-yang-filter.mk": "8c54a215a16822277095412e770811a634658c16f6009b27f458675bb9916dc6",
+    "src/nedcom.mk": "e6adc70f079c14569c4d5f96e060c2c44147be4f60d5d1d6de73d8e293c24a37",
+    "src/package-meta-data.xml.in": "88abe26a75ef217d1ff3d8173536565929ce309d7c51aef0b1c230fe67b89cbf",
+    "src/tools/generate-build-meta-data.sh": "c64d0abb826f59dc04df750fb248c1bdc89d957d9075e8c929c42fa49e3a7088",
+    "src/tools/jypp": "890bc97958f961deacf51d3e142f619d27fab4b8caec00e116b0b21964d79f00",
+    "src/tools/ned-id-tool.py": "79d9a8cc6bab12def0f699ef3037c13f4a351609a9d47b485dbfe3f5f563a45a",
+    "src/tools/turboy": "df570d995829d20efbd9ff1ab372cb4784e9256ce18b9c8263879913036b35cb",
+    "src/tools/ypp": "2b953e39ff6c4d19bae232a2b91583e2dae9e2f0ecf3576f3de3817e88b1a652",
+    "src/tools/ypp.py": "5383ff5e553af659593b8f8615ad7556254edb5a65973510cdc285d393446478",
+    "src/yang/ietf-inet-types.yang": "417a7b14944f6236ad0e2b1ef956158c050cff9b74e3561ca80af32d11be240b",
+    "src/yang/ietf-yang-patch.yang": "0d8db123d2e3436a9575bf74d9527f3d3befe88dabdd301f18a86594e904b661",
+    "src/yang/ietf-yang-push.yang": "b9e53081121c95a4582a28ea916b7525f2f8c78ea6784354034caf5adb5f47e3",
+    "src/yang/ietf-yang-types.yang": "a04cdcc875764a76e89b7a0200c6b9d800b10713978093acda7840c7c2907c3f",
+    "src/yang/tailf-internal-rpcs-custom.yang": "20eb694c1d7295dd74ff65c3ef6ca46db414805ef7d8de315449342b59f04226",
+    "src/yang/tailf-internal-rpcs.yang": "ea315e4c0d2f90550ce0bd204c8fbb5318b36265b4f94c211b912662d1852a07",
+    "src/yang/tailf-ned-cisco-iosxr_gnmi-dev-meta.yang": "81bb9c0c6cf5cfc24f1b5ac3521454316fdb46f36724d15d712aed7596b4e158",
+    "src/yang/tailf-ned-cisco-iosxr_gnmi-meta-custom.yang": "09d06abf0dd97f6ed132223f3e7ffcbee6bd78b8040856e5a9d422d78baa8543",
+    "src/yang/tailf-ned-cisco-iosxr_gnmi-meta.yang": "4a7c08185d58c1c608a011570f3f5c6be5444019f11fb9ea0505cd9504e4b7ad",
+    "src/yang/tailf-ned-cisco-iosxr_gnmi-notif.yang": "9f676c1d55f601c90d08101701fc2bbd75826d26e08e3f9c2d190d2469ea50fe",
+    "src/yang/tailf-ned-cisco-iosxr_gnmi-oper.yang": "8c75b7519c413005964b1fca7b64842bde9899bb65e0db71eee7ac3408bc6dc8",
+    "src/yang/tailf-ned-cisco-iosxr_gnmi-stats.yang": "5f270da6e6a2d4fc23d9e7f055caf480fff3510299d039d180bc15a3a5001f9c",
+    "src/yang-recipe.mk": "5b4a5e51cc3c02015a38dc1bc30860f7e9a93a48a439bd12d55313511391467e"
+  },
+  "model_files": {
+    "Cisco-IOS-XR-config-cfgmgr-exec-augmented-oper.yang": "25e65df5e1269e36447ee820fa34357aec73b61b08e46ef9843a1badc61c90d9",
+    "Cisco-IOS-XR-config-cfgmgr-exec-oper-sub1.yang": "bc3c780eee5f3036eeb3259d31ac60d702fef992f664dde7cebd5378c56b7a2b",
+    "Cisco-IOS-XR-config-cfgmgr-exec-oper.yang": "3d03bf18d045354b5ed622bc346253ea7565fbdd7f4b04db161b9b593bb32071",
+    "Cisco-IOS-XR-install-oper-sub1.yang": "54aceb3a39c614405e21cd5ab940ebaa880842d6a3c4cf00508da410b5298edf",
+    "Cisco-IOS-XR-install-oper.yang": "efcf2ee137ed3651aa8f769d6173291d8c9dd8f2ae97c1ddb4f932209ee17d14",
+    "Cisco-IOS-XR-types.yang": "8b55e08bd923c56f6f1e2c809e6c8b018f719237cdb1591447927b96626f5c23",
+    "cisco-semver.yang": "616ade63ce862078f1f7836df8feebb8f86b6656c9e7c64b527cff8f0dd6e083",
+    "iana-if-type.yang": "079af0ebd8da2b5c05e7c88e83e751b88f1f60f157da47ac2eece9732866bafa",
+    "ietf-inet-types.yang": "417a7b14944f6236ad0e2b1ef956158c050cff9b74e3561ca80af32d11be240b",
+    "ietf-interfaces.yang": "9a7aee5b007de501cbdbc6fc0139dd04b795695208f9d8c6e0fc0ffbad5184db",
+    "ietf-yang-types.yang": "a04cdcc875764a76e89b7a0200c6b9d800b10713978093acda7840c7c2907c3f",
+    "openconfig-acl.yang": "7d82044e3511e77f011c5ce0feb4fc71f6db3cf630171743981b532cdb47d24b",
+    "openconfig-aft-common.yang": "a92b56dec49ca36ec211bde23051479fb2d1ec62f27d3e7e715421b73c764001",
+    "openconfig-aft-ethernet.yang": "e5ad6788b43be0d48a8d7d8d53fee526fc168c54c865c15e3b479171fab7e01a",
+    "openconfig-aft-ipv4.yang": "b9ec0d2747371ed6798e724625f869a34f24eeebdc0fc86419e7685dd02d132f",
+    "openconfig-aft-ipv6.yang": "dad65a48b66c7587318df6adeb6df17bb1741692060bb2290c1cf800d2edb3c2",
+    "openconfig-aft-mpls.yang": "0aa35585e7d5a0af3502a6092e31f004497aa786629e98fecb5d05674e104b7f",
+    "openconfig-aft-pf.yang": "8d00c5656a716ba782643fe0ccfe4942daa5aa403b48340b0ca0570a3c76ce5b",
+    "openconfig-aft-state-synced.yang": "9ee088e8100bdd89a04cb2c40908dd2643a12e72b47fa0c4db29929fafecafa4",
+    "openconfig-aft-types.yang": "c04fe4d883d04d4f43d09bc0dfdfa14d49c3e3b9c3b2c947a8206ff2a392b222",
+    "openconfig-aft.yang": "2b5a3b4e9f68310913205284df91a96cb5d61af976e177e1bad3ffa8ea2a2043",
+    "openconfig-alarm-types.yang": "dbdce8a83e67ddac058ec3e406f5cf3d75a15ea7f2076c9e82755daf83a3eb64",
+    "openconfig-bfd.yang": "135d59593c7cba73e04ff3b16ef00c303e69d8c6cbcd5ae502153892c319ea1c",
+    "openconfig-bgp-common-multiprotocol.yang": "1eb91036b0056f530b3a15ad74eb728d871f0bc61a4a125265f00579961335a3",
+    "openconfig-bgp-common-structure.yang": "bc15922836e8859346cbd56cbd29207a2f5b7a38fce21c075e21f5487dee8418",
+    "openconfig-bgp-common.yang": "f3c4ea089159defb076ecc38e1f5ae75e36d6a8226755e24230c007ef21fc80a",
+    "openconfig-bgp-errors.yang": "6f2cf7e48d759245783e902459cd93d4b03354de140086f9f564bacd79269e1b",
+    "openconfig-bgp-global.yang": "1fc2c7daece5b0021449b8a02cd9109071aeace58ca372a1ba87f6135a176e23",
+    "openconfig-bgp-neighbor.yang": "5135ff4bb16840a78ce124eb4b773ac64b6c2cb5b931e334acbcd7a31290f8cb",
+    "openconfig-bgp-peer-group.yang": "01e1abd75085aab125a45f2ee0f48610ab67e91c7c1a6a5e440e87ea101108ce",
+    "openconfig-bgp-types.yang": "7d8b6b2ecab422f438988f4e7145de279905ed86ea4308ca3494ca4f3808e1ba",
+    "openconfig-bgp.yang": "8a60033eb76c518d7a357045b304a980ebfda12e88f88ec41c34dbdab91f08d2",
+    "openconfig-defined-sets.yang": "a9a22446a995f93b43c5289a557c86d2dcc1625debdee2a7289dace7709c5a30",
+    "openconfig-evpn-types.yang": "f16d5456d3b02163be99cf5520c5bdcffe8c2352ee24ca9dabf9720b23570bb2",
+    "openconfig-evpn.yang": "9a81c516e8632204b0622e4c310473fc08c0c310266c103c97c530e74bb94e10",
+    "openconfig-extensions.yang": "16501bc9f67f17bc8c5300c21c16d3d659815678a26b3c0fda7ce40cc05b502e",
+    "openconfig-if-aggregate.yang": "b269ffd2e1956bd1d676ca8846a66e00e79ea7d3f37560530d1aefd66471bf89",
+    "openconfig-if-ethernet.yang": "1ed3d912a4c5e0bac5cb89373f4b7817b716d7ac31b628a85050ea9994dbc24d",
+    "openconfig-if-ip.yang": "823cfaeeb03965d1ca681c058f51a67fe539c8f9b98d7235f2c1fab62e02b827",
+    "openconfig-if-types.yang": "7030339170dacbbbc70b512ceb0c60f96c1ae00a98a217df0730887cc35a0c2b",
+    "openconfig-igmp-types.yang": "9d881ff4b8bf1886be5d660145f7d0267b7970ce422ee60e322891c06f401d9c",
+    "openconfig-igmp.yang": "480ad4a883604c4a5c83ce5ebdad00232de07c07dd78d042d18ea6102a1e4949",
+    "openconfig-inet-types.yang": "e9cd208b7f9f23df217329e9d41f5483dc060f1d9ae998e5d14cc68360b3d21f",
+    "openconfig-interfaces.yang": "25764156e8071ac3555d1507af15a26f2787561efa2f2dad17e90c4de4b6dae9",
+    "openconfig-isis-lsdb-types.yang": "7fed6762ee400271a3fa26090f3140d7f436931704b05188ded2b04dfbcbef0c",
+    "openconfig-isis-lsp.yang": "522626d85416b9643098929fef9c2c5962185f0c12eed7d91c32c70c678214c6",
+    "openconfig-isis-routing.yang": "744b4924b7035676e31293449b2599b445b65591efcd554be083265879851dd2",
+    "openconfig-isis-types.yang": "8e6a5b13f88933c36ca9c7e7a1eecd5b61f9a27ab215a3f9c02cd8d5ad068b33",
+    "openconfig-isis.yang": "84de5a368d3b658d7fa838d128ef6daf0e2a20299b38bd42039854f18a3c3081",
+    "openconfig-keychain-types.yang": "4323e88f45a05e534127f584d35703b0401ce1f1a96d951636672de34d550562",
+    "openconfig-keychain.yang": "180ea85b0aac1887d86957bcf62655dd011edf32ceb308b18c21f0696a557f5c",
+    "openconfig-local-routing.yang": "8d7e8759cb420c5d82d9a1e35abd29d043904efc0fb769f0457756aeb565ac97",
+    "openconfig-mpls-igp.yang": "0e0aed9eb409f8ef81946716ededb68bb98514c5664049d39b87cb6b96a1626f",
+    "openconfig-mpls-ldp.yang": "63b72326efcfd556eb378bc992ccc23a6067ff279b9aa28f1fdc57432c9bbdc3",
+    "openconfig-mpls-rsvp.yang": "997348a0f584e19d6461b7ea6fa7c9fca36814b428a07f1fc6b2c1f76b944da6",
+    "openconfig-mpls-sr.yang": "fd4d8d2001637319f17a51d2a2b54ce7653c469613188117723c97cb9f9e7aca",
+    "openconfig-mpls-static.yang": "a381f254242b643bd270a25c6c2c659b9c41297b590b33791f12f5167178fa0c",
+    "openconfig-mpls-te.yang": "13729435fccfe8b5225783dad8767b57551b07200b62626088af361c8f4a5626",
+    "openconfig-mpls-types.yang": "4e7fa17376925bb7f26f814636079fb1b4b4b40a6964f77b8e8eb5cb0f510176",
+    "openconfig-mpls.yang": "ae0763dc287f3ffa74f5c94c3f1930a3f04991a1576d356175877e8fded184cf",
+    "openconfig-network-instance-l2.yang": "4650916f380f9252ce07d98ee9c35fa94b802394051aec6fbee73b891f87f78b",
+    "openconfig-network-instance-l3.yang": "5fa2ea21120916e4c2392efe0d86442c543129561b60b9a5e8b1fb66c038290a",
+    "openconfig-network-instance-types.yang": "c8c82458bf20924f1477d5ac3f264ff9a327e8464062f2509f31904dbe613b4a",
+    "openconfig-network-instance.yang": "3342890981aebdde914fa1050cdb9d76de7d07720e1be71120ea111896d1c388",
+    "openconfig-ospf-types.yang": "fa3231c57ae7b17a2cdb9ce5b461c5b79eb6c15d827a1d8139cf6fc50190e3de",
+    "openconfig-ospfv2-area-interface.yang": "8ddb3a243f722d50089b9e0be47f5978ad8c14be38743751352aa6e8638878f0",
+    "openconfig-ospfv2-area.yang": "58382091c235497026b9ca4d57ad29de1906e8bcf149d1745a62243ce71f71d5",
+    "openconfig-ospfv2-common.yang": "6c92723e2b2aeb5a2720b66c2536f45e4ef83e2a77591419d044473d72048fc4",
+    "openconfig-ospfv2-global.yang": "549710bfc066cd1b2cb0b6cdb45c7ac2f187ea8c4a0b7ff180b74bcc17bf914e",
+    "openconfig-ospfv2-lsdb.yang": "3d042af015ca311684840ea101cac1be50e358ae6db1d1ad095d6714b9cd377f",
+    "openconfig-ospfv2.yang": "7ecaa032729e309ebe467a1876fc3e59b19d485e0c33f262828b3772dea8cf9e",
+    "openconfig-packet-match-types.yang": "511c205ffc43838f5141e10e2fe5d437ced059e138fbe5a2747298fd528182b0",
+    "openconfig-packet-match.yang": "ce66bc6d68d8789eced5733d91bd9559c86e90a47556af59401c8f344057e844",
+    "openconfig-pcep.yang": "13df18ffff3dee84424538f7252d9d6300167d0267f84065c725d71f29daf708",
+    "openconfig-pf-forwarding-policies.yang": "2683b98062dbf6e77ef63458823751dc495a25f9dac6225b43ed23274ef3b2d3",
+    "openconfig-pf-interfaces.yang": "738e31a3f8c56c6625a1a133532552673503d820daa84feeaa89d53cc000dd7c",
+    "openconfig-pf-path-groups.yang": "aed6f0d373ad5c66f835113991eefe1b617bd5e93ef88bb5eec1d3763dbd614e",
+    "openconfig-pim-types.yang": "c85599005ed7de29b3eab8a3f88723622e7a29b557b202f819ed406066d7ef77",
+    "openconfig-pim.yang": "966727846fa45a4b6da1abbc27ad0ee315d416e64b66b1681d8e64b839a5d503",
+    "openconfig-platform-common.yang": "ea9598ffc11b5896b9f4dbd643d6d4e1646f2ae6dad717ba6023e5ce661a08f7",
+    "openconfig-platform-types.yang": "fdb0aafe2a09029eed464ddb4d4301f75049317c4f7180f3c349116d85fc4d9e",
+    "openconfig-platform.yang": "2af55b3fabad80a8d971b194e5122d5cbb0c9d29cfe521d5874840cccc233d24",
+    "openconfig-policy-forwarding.yang": "0daec428c3043adc0e216dd26502d301b2b27e68c7296a64417146b0116a0449",
+    "openconfig-policy-types.yang": "7ca8fbd36459e7b477268cc73d2ae28d25486e015ece9528fbd469bc60d4f692",
+    "openconfig-rib-bgp-attributes.yang": "b974a8f1b980393685b524761e6f78a0e01ee28f43e33cf519ff8a4ce9a203a2",
+    "openconfig-rib-bgp-shared-attributes.yang": "37195ae63ef1185a98a65b28f626d3706beee81376de27e09be957b348f5bcb0",
+    "openconfig-rib-bgp-table-attributes.yang": "fac1f09548933afabc8bc1aa098008bd6f1ebb7e45513a2c5d6f9c67861e13e8",
+    "openconfig-rib-bgp-tables.yang": "e6a56454b9ae87a08243a0a4c158985a43586d1973907c485cebe86d188a5216",
+    "openconfig-rib-bgp-types.yang": "d29061aec85002639b58677ab97a4e697b62d491e42761add8ccb7d3d39c61c5",
+    "openconfig-rib-bgp.yang": "2b8e90f94302262ad1120823d0006c47a958d37d51aa378025c2678aae8d10ab",
+    "openconfig-routing-policy.yang": "d1a878b98f0d2439d7839f5602e45ac946528d59a645eb79429ead850d836924",
+    "openconfig-segment-routing-types.yang": "0d6b860a720846eae4f3d34e9841c07d39b57f6b2a5354dd2f457598eb20073c",
+    "openconfig-segment-routing.yang": "87feeffb81dd051440645d2606993f1cfc132cfe2d265e96c73dc8f8cf52ed91",
+    "openconfig-srte-policy.yang": "8305aea17cd58e8ee506e1c81abaef654b2f57318349fce7a55f713bebab2268",
+    "openconfig-transport-types.yang": "53f16014b445df49026e706a7e6373fedc62e192756ea53d2532f9c027f00e07",
+    "openconfig-types.yang": "85341594d67fee625f5835204646befcaebe216756f0bf31ad9565dbbc821390",
+    "openconfig-vlan-types.yang": "9f1b6d5220056dc62f8939107a7eb2d8a7a05a20de3abce300d99fc2317f8f88",
+    "openconfig-vlan.yang": "856392276224931b072e6db873aaf45b14ddb3ba70d7190fc6a7a489f7217e56",
+    "openconfig-yang-types.yang": "08fa3cdc4715e845e2de91e24f89466c8b169dedd37d8bc694f7f42800f452b8"
+  },
+  "copied_models": [
+    "cisco-semver.yang",
+    "iana-if-type.yang",
+    "ietf-interfaces.yang",
+    "openconfig-acl.yang",
+    "openconfig-aft-common.yang",
+    "openconfig-aft-ethernet.yang",
+    "openconfig-aft-ipv4.yang",
+    "openconfig-aft-ipv6.yang",
+    "openconfig-aft-mpls.yang",
+    "openconfig-aft-pf.yang",
+    "openconfig-aft-state-synced.yang",
+    "openconfig-aft-types.yang",
+    "openconfig-aft.yang",
+    "openconfig-alarm-types.yang",
+    "openconfig-bfd.yang",
+    "openconfig-bgp-common-multiprotocol.yang",
+    "openconfig-bgp-common-structure.yang",
+    "openconfig-bgp-common.yang",
+    "openconfig-bgp-errors.yang",
+    "openconfig-bgp-global.yang",
+    "openconfig-bgp-neighbor.yang",
+    "openconfig-bgp-peer-group.yang",
+    "openconfig-bgp-types.yang",
+    "openconfig-bgp.yang",
+    "openconfig-defined-sets.yang",
+    "openconfig-evpn-types.yang",
+    "openconfig-evpn.yang",
+    "openconfig-extensions.yang",
+    "openconfig-if-aggregate.yang",
+    "openconfig-if-ethernet.yang",
+    "openconfig-if-ip.yang",
+    "openconfig-if-types.yang",
+    "openconfig-igmp-types.yang",
+    "openconfig-igmp.yang",
+    "openconfig-inet-types.yang",
+    "openconfig-interfaces.yang",
+    "openconfig-isis-lsdb-types.yang",
+    "openconfig-isis-lsp.yang",
+    "openconfig-isis-routing.yang",
+    "openconfig-isis-types.yang",
+    "openconfig-isis.yang",
+    "openconfig-keychain-types.yang",
+    "openconfig-keychain.yang",
+    "openconfig-local-routing.yang",
+    "openconfig-mpls-igp.yang",
+    "openconfig-mpls-ldp.yang",
+    "openconfig-mpls-rsvp.yang",
+    "openconfig-mpls-sr.yang",
+    "openconfig-mpls-static.yang",
+    "openconfig-mpls-te.yang",
+    "openconfig-mpls-types.yang",
+    "openconfig-mpls.yang",
+    "openconfig-network-instance-l2.yang",
+    "openconfig-network-instance-l3.yang",
+    "openconfig-network-instance-types.yang",
+    "openconfig-network-instance.yang",
+    "openconfig-ospf-types.yang",
+    "openconfig-ospfv2-area-interface.yang",
+    "openconfig-ospfv2-area.yang",
+    "openconfig-ospfv2-common.yang",
+    "openconfig-ospfv2-global.yang",
+    "openconfig-ospfv2-lsdb.yang",
+    "openconfig-ospfv2.yang",
+    "openconfig-packet-match-types.yang",
+    "openconfig-packet-match.yang",
+    "openconfig-pcep.yang",
+    "openconfig-pf-forwarding-policies.yang",
+    "openconfig-pf-interfaces.yang",
+    "openconfig-pf-path-groups.yang",
+    "openconfig-pim-types.yang",
+    "openconfig-pim.yang",
+    "openconfig-platform-common.yang",
+    "openconfig-platform-types.yang",
+    "openconfig-platform.yang",
+    "openconfig-policy-forwarding.yang",
+    "openconfig-policy-types.yang",
+    "openconfig-rib-bgp-attributes.yang",
+    "openconfig-rib-bgp-shared-attributes.yang",
+    "openconfig-rib-bgp-table-attributes.yang",
+    "openconfig-rib-bgp-tables.yang",
+    "openconfig-rib-bgp-types.yang",
+    "openconfig-rib-bgp.yang",
+    "openconfig-routing-policy.yang",
+    "openconfig-segment-routing-types.yang",
+    "openconfig-segment-routing.yang",
+    "openconfig-srte-policy.yang",
+    "openconfig-transport-types.yang",
+    "openconfig-types.yang",
+    "openconfig-vlan-types.yang",
+    "openconfig-vlan.yang",
+    "openconfig-yang-types.yang"
+  ],
+  "artifacts": {
+    "build-meta-data.xml": {
+      "sha256": "b7aba9bbb1339935157306c811bb28b9b67d593b3c51ae57894a7c2287d7b2fb",
+      "size": 432
+    },
+    "load-dir/cisco-semver.fxs": {
+      "sha256": "d63cfd98a448590e9ba4c17270ca3fe90fc07f3cac74a85f895c9de8973a13cd",
+      "size": 1292
+    },
+    "load-dir/iana-if-type.fxs": {
+      "sha256": "357872179d0bdde25870928995991e8ed950f1753d7becab85fff7454d267b62",
+      "size": 12727
+    },
+    "load-dir/ietf-interfaces.fxs": {
+      "sha256": "0b98469fe79bc3054bf93e28f2dcef5c89ca353b5be86c0a446339a7cfab9d9d",
+      "size": 10730
+    },
+    "load-dir/ietf-yang-patch.fxs": {
+      "sha256": "13a01985654bbfb13d0b90a6e7f74b8125ace8165afc4bc2a62727c994eddc12",
+      "size": 2991
+    },
+    "load-dir/ietf-yang-push.fxs": {
+      "sha256": "0f25a0bb5e581d20c495d9ba8e081563a94387a4afa5def8e34f70ad31cf26e8",
+      "size": 8171
+    },
+    "load-dir/openconfig-acl.fxs": {
+      "sha256": "e08b4330eaf7c7ac0ac03a0bb8b29c26d28831493e1cb8cbd0d03eb0ab4c8136",
+      "size": 27777
+    },
+    "load-dir/openconfig-aft-types.fxs": {
+      "sha256": "85b8b0966888d51aba71d0953730b5523d9ad157eaab1bf6d1c6b85ddc5ed1c0",
+      "size": 2357
+    },
+    "load-dir/openconfig-aft.fxs": {
+      "sha256": "f568b90725f7b1aea8d118fff30d2d6bb22bbd343c0c2b103168875a67d8ac8f",
+      "size": 3112
+    },
+    "load-dir/openconfig-alarm-types.fxs": {
+      "sha256": "1d122b6b67beb43efa0194c867fa80521d3ef1162d4958ed625213524965d440",
+      "size": 2938
+    },
+    "load-dir/openconfig-bfd.fxs": {
+      "sha256": "07d77f408b6d0f1f7a209c6d1f2fa6863405091fcfea0a267d62dcd9152f65f5",
+      "size": 13319
+    },
+    "load-dir/openconfig-bgp-types.fxs": {
+      "sha256": "b5fd7fa91f918f403d18fcc25c796661e39a8d5748fe790a383f259208dae2d8",
+      "size": 13051
+    },
+    "load-dir/openconfig-bgp.fxs": {
+      "sha256": "3d477d41b247ea07201a67bd1f5cb91be7a5adea9e2c43c7581fdbbe3d1d1b5b",
+      "size": 4572
+    },
+    "load-dir/openconfig-defined-sets.fxs": {
+      "sha256": "5c09b853b0bcb65193a61dd7a79f3b1320da023d299692fcd7ebea2ebbcb146f",
+      "size": 7238
+    },
+    "load-dir/openconfig-evpn-types.fxs": {
+      "sha256": "52ed2a9c266c5630cb36b643ac0ead0a2d89bac3649eaa8923759bcf0bb4fdd3",
+      "size": 5655
+    },
+    "load-dir/openconfig-evpn.fxs": {
+      "sha256": "e07dda77cf489bd4d5f59fb3a257241143eff3015cfeb4b47d547f93e2e4a60f",
+      "size": 4670
+    },
+    "load-dir/openconfig-extensions.fxs": {
+      "sha256": "78a26c8c328cb6b205ce0b6ca0851a089d593d2a5774f40f1bf6711599d85b3a",
+      "size": 1310
+    },
+    "load-dir/openconfig-if-aggregate.fxs": {
+      "sha256": "40c5265758a90acf0f4c08121ba95fb96ace5473afb459193451f95b31011d64",
+      "size": 7212
+    },
+    "load-dir/openconfig-if-ethernet.fxs": {
+      "sha256": "29a3961d6578df4ab4a90809714d7fdd4fad5687b1ad2a697cbbfd3a3638b144",
+      "size": 10050
+    },
+    "load-dir/openconfig-if-ip.fxs": {
+      "sha256": "8435c5e5111d112cc1eca2cb11046ed62bf5d57517df037a340ae55bc2ebefa4",
+      "size": 81480
+    },
+    "load-dir/openconfig-if-types.fxs": {
+      "sha256": "2a609bfe14afda716da765ab23839bda67d0fb6c399a0f09da98a280f393bc77",
+      "size": 2292
+    },
+    "load-dir/openconfig-igmp-types.fxs": {
+      "sha256": "34c430c7b1989d3a316f1f8b8843c9103af34229fe196542052382d71d6950ae",
+      "size": 2008
+    },
+    "load-dir/openconfig-igmp.fxs": {
+      "sha256": "35bc7a5ebb74851afd53bfe4041348d0870f5ffa6713a9866de382d7b48de4da",
+      "size": 2543
+    },
+    "load-dir/openconfig-inet-types.fxs": {
+      "sha256": "3fc4bbb350e3783b093124e49ad6574cc2b821dbef89a732cbfcef9f8c4bf331",
+      "size": 6441
+    },
+    "load-dir/openconfig-interfaces.fxs": {
+      "sha256": "613582b45b2b0df2e49bf88b87115b20cf96fa4fa310f289295d1eede8bafaa9",
+      "size": 15561
+    },
+    "load-dir/openconfig-isis-lsdb-types.fxs": {
+      "sha256": "2457c239a4cee3a8ba427e7eb465a43b6a8ccc30fa2f8a047f9b4b7f9fc26f7c",
+      "size": 6919
+    },
+    "load-dir/openconfig-isis-types.fxs": {
+      "sha256": "e00df1aba004adf94cd7cccb1b5351217f43450aab3b9af92f5e3bccaea820bc",
+      "size": 5541
+    },
+    "load-dir/openconfig-isis.fxs": {
+      "sha256": "d316c12dba9c0f66cb3191eb2f461c41f9112e9ea8846fc296a354f769316547",
+      "size": 29680
+    },
+    "load-dir/openconfig-keychain-types.fxs": {
+      "sha256": "ca9431d79558bbd656d80f8d31c3a0603674f8b2f61fc88071272d4ed373da90",
+      "size": 2426
+    },
+    "load-dir/openconfig-keychain.fxs": {
+      "sha256": "c4b3806432d207053f51965b820e68bfc7c4a517ece531374825966dbcd4ff99",
+      "size": 8897
+    },
+    "load-dir/openconfig-local-routing.fxs": {
+      "sha256": "c28249996c83b27bc9a710781ffa81b3c47d6575d1f60ba63e14b3d2759cb7b6",
+      "size": 3876
+    },
+    "load-dir/openconfig-mpls-ldp.fxs": {
+      "sha256": "45a7cd6d8fcdbeead77551dba3bf40601e9d159015f390f2949451fa3f25656e",
+      "size": 3791
+    },
+    "load-dir/openconfig-mpls-rsvp.fxs": {
+      "sha256": "e2caee3277b6cefec947e5857d9e1c1dcd0aed32c59910161709ee5e5729bb14",
+      "size": 3297
+    },
+    "load-dir/openconfig-mpls-sr.fxs": {
+      "sha256": "f29b231015a2141caabfcc78a2d1c280b84d0e1d1146526537d892cbb4bfae62",
+      "size": 1761
+    },
+    "load-dir/openconfig-mpls-types.fxs": {
+      "sha256": "6bc014147aaab22d67f2e061b6123058a88df4b0a9046dfc013cc18761be0b72",
+      "size": 6097
+    },
+    "load-dir/openconfig-mpls.fxs": {
+      "sha256": "b2ccb5ee3265cb0a470c1534ed339b4ccd29d22cac149f8ec014041be6a743b2",
+      "size": 7396
+    },
+    "load-dir/openconfig-network-instance-l3.fxs": {
+      "sha256": "771e337a27d314249ad538b28436d13edf49e90b8b8b59de3b24ce644e2b77cc",
+      "size": 1743
+    },
+    "load-dir/openconfig-network-instance-types.fxs": {
+      "sha256": "aa05ffddea50a4df93dd93bbde6a76048a5fdef9c5e4f67dfc2e1d21c6884178",
+      "size": 3926
+    },
+    "load-dir/openconfig-network-instance.fxs": {
+      "sha256": "b7ba668841583b331ce43df35602213e658716be4475e8e9ca33a4eb0a9b9cdf",
+      "size": 700245
+    },
+    "load-dir/openconfig-ospf-types.fxs": {
+      "sha256": "a612556009aabb5a35beef2b875b457c849735a6614530104a35e611783a77e0",
+      "size": 9980
+    },
+    "load-dir/openconfig-ospfv2.fxs": {
+      "sha256": "70e236ba1d723b5029650ac8d71ba35ecea48d96cbc5542889f957f47251ee1f",
+      "size": 6778
+    },
+    "load-dir/openconfig-packet-match-types.fxs": {
+      "sha256": "fe23f19764198adf3c76270d8ef6732751b1b837d993d577b53112e57565629d",
+      "size": 4872
+    },
+    "load-dir/openconfig-packet-match.fxs": {
+      "sha256": "98c4032451be5f546eab2af07d8c795d213d6b2893ba43088423df25f52eedc8",
+      "size": 2876
+    },
+    "load-dir/openconfig-pcep.fxs": {
+      "sha256": "ee8f47bdbb6682e8e33df5774582584e7fcdddba17c7de36e662aa6bace14ac8",
+      "size": 4371
+    },
+    "load-dir/openconfig-pim-types.fxs": {
+      "sha256": "1bdec860714e412538dfa59057de6ae68d0012161f2b1442fff26815e67ffa74",
+      "size": 2365
+    },
+    "load-dir/openconfig-pim.fxs": {
+      "sha256": "da20ebaad41717bfca19e84948a0866a724812f89da929034aabb3c9be7a150d",
+      "size": 2752
+    },
+    "load-dir/openconfig-platform-types.fxs": {
+      "sha256": "96c0b531c53afc89c48d6655f61c221c7fbf0e5f92a776b860dbf63ef4f44299",
+      "size": 6129
+    },
+    "load-dir/openconfig-platform.fxs": {
+      "sha256": "d4b0f82e5ebbe02fe6d7ddc9a4c62f86d3dbf58e52a91819798f8bc604c5640a",
+      "size": 22164
+    },
+    "load-dir/openconfig-policy-forwarding.fxs": {
+      "sha256": "3855ecab1b15f47a14b05764aab72e2e992e8a18fd62eed4ac1a1da26064d4eb",
+      "size": 3307
+    },
+    "load-dir/openconfig-policy-types.fxs": {
+      "sha256": "2f8c64cc5fdd7adc2c952eceaf4856aee4e568cd421f523a552d33459dcc46da",
+      "size": 3799
+    },
+    "load-dir/openconfig-rib-bgp-types.fxs": {
+      "sha256": "7753da7bb780ed7d58b06a6f674925a839e6a3311ac7286081ab184a92a00587",
+      "size": 3488
+    },
+    "load-dir/openconfig-rib-bgp.fxs": {
+      "sha256": "c99e9df5fcddc5f208b3639b1d86525e00387c20fc3a0e2f29e6cc2a434347c9",
+      "size": 4241
+    },
+    "load-dir/openconfig-routing-policy.fxs": {
+      "sha256": "ff2531aa40b9ac1558554ea79bd5484f546391a386f00ee18c4ba694f7d08696",
+      "size": 24159
+    },
+    "load-dir/openconfig-segment-routing-types.fxs": {
+      "sha256": "a091ac1b93682f6b2569c38c3da8da0d84d9e2166a89d38b1064aa08498154f0",
+      "size": 4491
+    },
+    "load-dir/openconfig-segment-routing.fxs": {
+      "sha256": "a782908a51a0442c7c809daf835ad9b50683f9ef9bcebc7aa26202150c21b396",
+      "size": 3304
+    },
+    "load-dir/openconfig-srte-policy.fxs": {
+      "sha256": "60974221f990f05064858d9a5858d158400723a78c4aaff980bb61f13af0a6f9",
+      "size": 3372
+    },
+    "load-dir/openconfig-transport-types.fxs": {
+      "sha256": "ed5cc7b65f9b50e3961207a05b365eeb73e1ba1cfc7289a84890446ffb8984b0",
+      "size": 10501
+    },
+    "load-dir/openconfig-types.fxs": {
+      "sha256": "259894ba69ba17cc93dd6e17636e2e6b659fbebaab24ad32f8aa8c86ec5161f1",
+      "size": 3659
+    },
+    "load-dir/openconfig-vlan-types.fxs": {
+      "sha256": "67b728b278861943a5fda051f8d8212c0a1729784eb05bc24d4afe8a0dd0c01b",
+      "size": 4293
+    },
+    "load-dir/openconfig-vlan.fxs": {
+      "sha256": "f558a216c8c5c2818e8bcd21946474ffaaeb5c8a1b1e41ae6a8b9010b75eb7ae",
+      "size": 19591
+    },
+    "load-dir/openconfig-yang-types.fxs": {
+      "sha256": "d1a1cbb2a4a4c917db2fa49fe4fad7a744a2c194e7ff90f2671d3f73908a9aff",
+      "size": 4223
+    },
+    "load-dir/tailf-internal-rpcs.fxs": {
+      "sha256": "f5de97266a2185659ac5be7fdc1b52105867056321d68034cb21af67a140b7dd",
+      "size": 17577
+    },
+    "load-dir/tailf-ned-cisco-iosxr_gnmi-meta.fxs": {
+      "sha256": "465818908d44e9b8febf66f3d2c1ef8fb1a959e13552c41fbce3cd26e848bab7",
+      "size": 35375
+    },
+    "load-dir/tailf-ned-cisco-iosxr_gnmi-notif.fxs": {
+      "sha256": "e9ac01e429edee162a48b1a5430db8b18bd86ee4b04c805b3c60af81063e7d74",
+      "size": 2372
+    },
+    "load-dir/tailf-ned-cisco-iosxr_gnmi-oper.fxs": {
+      "sha256": "d5bf987b1d257dfe42d93f1a7b811a17b13651ab0bcf1cab737b9d00cfaec0de",
+      "size": 2847
+    },
+    "load-dir/tailf-ned-cisco-iosxr_gnmi-stats.fxs": {
+      "sha256": "b85b2b2e0358b1b634bc09b786c8775314e5133b2adedcabf9b1f4b2529672e3",
+      "size": 10239
+    },
+    "load-dir/tailf-ned-id-cisco-iosxr_gnmi-gen-1.1.fxs": {
+      "sha256": "7a2671d770cfd6d8efcc1dc7da7c2f8957b90a62ded12128dab601da1b3ff527",
+      "size": 1437
+    },
+    "load-dir/tailf-ned-id-cisco-iosxr_gnmi-gen.fxs": {
+      "sha256": "a1b2aea1a0ca9f96193a1f7df30ab5381d1a205a58e080232fae932ed801f22a",
+      "size": 1471
+    },
+    "package-meta-data.xml": {
+      "sha256": "26605d212a31649b07e6a1203bcd00567b8867612a10301d5daa276f0232f075",
+      "size": 1182
+    },
+    "private-jar/iosxr.jar": {
+      "sha256": "857bd15bbda8982499f316c14cce529f9a45bd82f1f5eae95320a2667a2ed41e",
+      "size": 417512
+    },
+    "shared-jar/iosxr-ns.jar": {
+      "sha256": "717c358f6d75ee332911f725b7421d2bfc647690586cea5f40e27c9522796b89",
+      "size": 318
+    }
+  },
+  "note": "Generated runtime artifacts overlay the bundled source/dependency snapshot. Learner setup never compiles the NED. Linux execution requires separate acceptance."
+}

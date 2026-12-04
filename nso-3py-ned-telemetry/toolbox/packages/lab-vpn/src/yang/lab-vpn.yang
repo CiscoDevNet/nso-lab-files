@@ -1,0 +1,87 @@
+module lab-vpn {
+  yang-version 1.1;
+  namespace "urn:nso-telemetry-lab:vpn";
+  prefix lv;
+  import tailf-common { prefix tailf; }
+  import tailf-ncs { prefix ncs; }
+  import tailf-ncs-kicker-extension { prefix nk; }
+  import ietf-yang-types { prefix yang; }
+
+  typedef lab-device {
+    type leafref { path "/ncs:devices/ncs:device/ncs:name"; }
+  }
+  typedef service-state {
+    type enumeration { enum PROVISIONING; enum ACTIVE; enum FAILED; }
+  }
+  container lab-vpn {
+    list vpn {
+      key name;
+      max-elements 1;
+      uses ncs:service-data;
+      ncs:servicepoint lab-vpn-servicepoint;
+      leaf name { type string { pattern '[a-zA-Z0-9][a-zA-Z0-9_-]{0,31}'; } }
+      leaf left-device {
+        type lab-device;
+        mandatory true;
+        must ". = 'xr-1' or . = 'xr-2' or . = 'xr-3' or . = 'xr-4'";
+      }
+      leaf right-device {
+        type lab-device;
+        mandatory true;
+        must ". != ../left-device";
+        must ". = 'xr-1' or . = 'xr-2' or . = 'xr-3' or . = 'xr-4'";
+      }
+      leaf delivery-mode { type enumeration { enum model; enum raw; } default model; }
+      leaf activation-timeout {
+        type uint16 { range "1..300"; }
+        units seconds;
+        default 30;
+      }
+      leaf generation {
+        type yang:uuid;
+        description "Assigned by pre-modification on deployment, change or retry.";
+      }
+      leaf retry-sequence {
+        type uint32;
+        default 0;
+        tailf:hidden full;
+      }
+      list deployment {
+        config false;
+        tailf:cdb-oper { tailf:persistent true; }
+        key generation;
+        leaf generation { type yang:uuid; }
+        leaf operational-state { type service-state; }
+        leaf delivery-mode { type string; }
+        leaf started-at-ms { type uint64; units "Unix epoch milliseconds"; }
+        leaf deadline-ms { type uint64; units "Unix epoch milliseconds"; }
+        leaf stream-epoch { type string; }
+        leaf failure-reason { type string; }
+        list participant {
+          key device;
+          leaf device { type string; }
+          leaf role { type enumeration { enum left; enum right; } }
+          leaf ready { type boolean; default false; }
+          leaf last-session-state { type string; }
+          leaf notifications { type uint32; default 0; }
+          leaf subscription { type string; }
+        }
+      }
+      action retry {
+        tailf:actionpoint lab-vpn-retry;
+        output { leaf generation { type yang:uuid; } }
+      }
+    }
+    action activation {
+      tailf:hidden full;
+      tailf:actionpoint lab-vpn-activation;
+      input { uses nk:telemetry-action-input-params; }
+    }
+    container worker {
+      config false;
+      tailf:cdb-oper { tailf:persistent true; }
+      leaf state { type enumeration { enum STARTING; enum READY; enum ERROR; } }
+      leaf last-error { type string; }
+    }
+  }
+}

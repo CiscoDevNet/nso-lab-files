@@ -1,0 +1,9 @@
+<ncs-package xmlns="http://tail-f.com/ns/ncs-packages">
+  <name>lab-temperature</name>
+  <package-version>1.0</package-version>
+  <description>Owned four-device periodic temperature subscriptions</description>
+  <ncs-min-version>6.7</ncs-min-version>
+  <component><name>main</name><application>
+    <python-class-name>lab_temperature.main.Main</python-class-name>
+  </application></component>
+</ncs-package>
