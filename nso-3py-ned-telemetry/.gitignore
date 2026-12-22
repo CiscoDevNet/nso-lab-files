@@ -1,0 +1,7 @@
+/.runtime/
+__pycache__/
+*.py[cod]
+/release/artifacts/
+.nso-telemetry-*.lock
+.nso-telemetry-*.setup.log
+.nso-telemetry-*.helper.json

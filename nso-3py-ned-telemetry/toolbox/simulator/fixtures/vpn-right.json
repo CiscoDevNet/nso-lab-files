@@ -1,0 +1,146 @@
+{
+  "openconfig-interfaces:interfaces": {
+    "interface": [
+      {
+        "name": "GigabitEthernet0/0/0/0",
+        "config": {
+          "name": "GigabitEthernet0/0/0/0",
+          "type": "iana-if-type:ethernetCsmacd",
+          "enabled": true
+        },
+        "subinterfaces": {
+          "subinterface": [
+            {
+              "index": 0,
+              "config": {
+                "index": 0
+              },
+              "openconfig-if-ip:ipv4": {
+                "addresses": {
+                  "address": [
+                    {
+                      "ip": "10.0.0.2",
+                      "config": {
+                        "ip": "10.0.0.2",
+                        "prefix-length": 30
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "openconfig-routing-policy:routing-policy": {
+    "policy-definitions": {
+      "policy-definition": [
+        {
+          "name": "LAB-ACCEPT",
+          "config": {
+            "name": "LAB-ACCEPT"
+          },
+          "statements": {
+            "statement": [
+              {
+                "name": "accept",
+                "config": {
+                  "name": "accept"
+                },
+                "actions": {
+                  "config": {
+                    "policy-result": "ACCEPT_ROUTE"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "openconfig-network-instance:network-instances": {
+    "network-instance": [
+      {
+        "name": "VPN-LAB",
+        "config": {
+          "name": "VPN-LAB",
+          "type": "openconfig-network-instance-types:L3VRF",
+          "enabled": true,
+          "route-distinguisher": "65000:100",
+          "enabled-address-families": [
+            "openconfig-types:IPV4"
+          ]
+        },
+        "interfaces": {
+          "interface": [
+            {
+              "id": "GigabitEthernet0/0/0/0.0",
+              "config": {
+                "id": "GigabitEthernet0/0/0/0.0",
+                "interface": "GigabitEthernet0/0/0/0",
+                "subinterface": 0
+              }
+            }
+          ]
+        },
+        "protocols": {
+          "protocol": [
+            {
+              "identifier": "openconfig-policy-types:BGP",
+              "name": "bgp",
+              "config": {
+                "identifier": "openconfig-policy-types:BGP",
+                "name": "bgp",
+                "enabled": true
+              },
+              "bgp": {
+                "global": {
+                  "config": {
+                    "as": 65000,
+                    "router-id": "192.0.2.2"
+                  }
+                },
+                "neighbors": {
+                  "neighbor": [
+                    {
+                      "neighbor-address": "10.0.0.1",
+                      "config": {
+                        "neighbor-address": "10.0.0.1",
+                        "peer-as": 65000,
+                        "enabled": true
+                      },
+                      "afi-safis": {
+                        "afi-safi": [
+                          {
+                            "afi-safi-name": "openconfig-bgp-types:IPV4_UNICAST",
+                            "config": {
+                              "afi-safi-name": "openconfig-bgp-types:IPV4_UNICAST",
+                              "enabled": true
+                            }
+                          }
+                        ]
+                      },
+                      "apply-policy": {
+                        "config": {
+                          "import-policy": [
+                            "LAB-ACCEPT"
+                          ],
+                          "export-policy": [
+                            "LAB-ACCEPT"
+                          ]
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

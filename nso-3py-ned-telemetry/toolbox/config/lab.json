@@ -1,0 +1,24 @@
+{
+  "nso_version": "6.7.4",
+  "java_major": 21,
+  "python_minimum": [
+    3,
+    12
+  ],
+  "ports": {
+    "nso_ipc": 4569,
+    "nso_http": 8080,
+    "kafka": 9092,
+    "kafka_controller": 9093,
+    "oss": 8088,
+    "simulator_control": 50050,
+    "xr_1": 50051,
+    "xr_2": 50052,
+    "xr_3": 50053,
+    "xr_4": 50054
+  },
+  "minimum_free_disk_gib": 2,
+  "recommended_memory_gib": 4,
+  "resource_note": "Development baseline: 2 GiB disk check and 4 GiB RAM recommendation. See release/ACCEPTANCE.md for Mac measurements; Linux sizing is unverified.",
+  "webui_note": "Local OSS: http://localhost:8088. Learning Lab DEVENV_APP_URL/proxy verification is deferred until an environment is available (user requested Mac localhost for Phase 5)."
+}

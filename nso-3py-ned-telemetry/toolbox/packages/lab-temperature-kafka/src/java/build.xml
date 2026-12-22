@@ -1,0 +1,17 @@
+<project name="LabTemperatureKafka" default="package" basedir=".">
+  <property environment="env"/>
+  <target name="compile">
+    <mkdir dir="build"/>
+    <mkdir dir="../../shared-jar"/>
+    <copy todir="build"><fileset dir="src" includes="META-INF/**"/></copy>
+    <javac srcdir="src" destdir="build" release="21" includeantruntime="false" debug="true">
+      <classpath>
+        <fileset dir="${env.NED_TELEMETRY_PLUGIN_API_DIR}/shared-jar" includes="*.jar"/>
+        <fileset dir="../../private-jar" includes="*.jar"/>
+      </classpath>
+    </javac>
+  </target>
+  <target name="package" depends="compile">
+    <jar destfile="../../shared-jar/lab-temperature-kafka.jar" basedir="build"/>
+  </target>
+</project>

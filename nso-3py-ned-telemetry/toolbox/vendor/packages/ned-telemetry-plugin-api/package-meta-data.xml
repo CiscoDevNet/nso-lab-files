@@ -1,0 +1,5 @@
+<ncs-package xmlns="http://tail-f.com/ns/ncs-packages">
+  <name>ned-telemetry-plugin-api</name>
+  <package-version>1.0</package-version>
+  <description>Package exposing the NED Telemetry Plugin API</description>
+</ncs-package>

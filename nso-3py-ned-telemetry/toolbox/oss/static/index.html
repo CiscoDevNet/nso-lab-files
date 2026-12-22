@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>NSO Telemetry Lab</title><link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+<header><div class="brand"><span class="mark">◉</span><div>NSO <strong>Telemetry Lab</strong><small>Observe · configure · respond</small></div></div>
+  <div class="connections"><span id="browser-link" class="pill">Browser connecting</span><span id="nso-link" class="pill">NSO connecting</span><span id="kafka-link" class="pill">Kafka connecting</span></div>
+</header>
+<main>
+  <div class="intro"><div><p class="eyebrow">NETWORK OPERATIONS</p><h1>A small network. A complete telemetry loop.</h1><p>Provision a VPN, watch it activate, then move it when a device gets too hot.</p></div><button id="refresh" class="quiet">Check readiness</button></div>
+  <div id="readiness" class="notice" role="status">Checking NSO and NED setup…</div>
+  <section class="panel service-panel" aria-labelledby="service-title">
+    <div class="section-heading"><div><p class="eyebrow">01 / SERVICE ACTIVATION</p><h2 id="service-title">BGP VPN</h2></div><span id="service-state" class="state">No service</span></div>
+    <div class="service-grid"><form id="provision-form"><div class="fields">
+      <label>Left device<select id="left" name="left"><option>xr-1</option><option>xr-2</option><option>xr-3</option><option>xr-4</option></select></label>
+      <span class="pair-link" aria-hidden="true">↔</span>
+      <label>Right device<select id="right" name="right"><option>xr-2</option><option>xr-1</option><option>xr-3</option><option>xr-4</option></select></label>
+      <label>Activation delivery<select id="mode"><option value="model">Model driven</option><option value="raw">Raw JSON</option></select></label>
+    </div><div class="buttons"><button id="provision" type="submit">Provision VPN</button><button id="undeploy" type="button" class="quiet">Undeploy</button><button id="retry" type="button" class="quiet">Retry activation</button></div></form>
+    <div class="service-detail"><strong id="service-pair">Choose two active participants</strong><p id="service-detail">Both devices must report activation before the service becomes ACTIVE.</p><small id="service-source">Service state arrives through NSO YANG-PUSH.</small></div></div>
+  </section>
+  <div class="monitor-heading"><div><p class="eyebrow">02 / TEMPERATURE MONITORING</p><h2>Four devices, one live view</h2><p>Graphs and alarms change only when a fresh Kafka sample arrives.</p></div>
+    <form id="monitor-form"><label>Sample interval <span class="unit">seconds</span><input id="interval" type="number" min="0.10" max="3600" step="0.01" value="3" required></label><button id="monitor-start" type="submit">Start monitoring</button><button id="monitor-stop" type="button" class="quiet">Stop</button></form>
+  </div>
+  <div class="monitor-status"><span id="monitor-state" class="pill">Stopped</span><span id="freshness">Freshness: awaiting monitoring</span></div>
+  <div id="devices" class="device-grid"></div>
+  <section class="panel response-panel" aria-labelledby="response-title"><div class="section-heading"><div><p class="eyebrow">03 / OPERATOR RESPONSE</p><h2 id="response-title">Alarms &amp; migration</h2></div><span class="thresholds">Raise ≥ 80 °C · Clear ≤ 75 °C</span></div>
+    <div id="alarms" role="status">No active temperature alarms.</div><p class="help">Acknowledging an alarm keeps it visible until the device cools. A migration removes the current VPN before provisioning its replacement.</p>
+  </section>
+  <div id="operation" class="notice" role="status" aria-live="polite">Ready for your next action.</div>
+  <footer><span>NSO 6.7 telemetry · IOS XR gNMI · Apache Kafka</span><span id="sample-count">Waiting for samples</span></footer>
+</main>
+</body>
+</html>

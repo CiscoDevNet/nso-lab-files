@@ -1,0 +1,14 @@
+<ncs-pkg-build xmlns='http://tail-f.com/ns/ncs-pkg-build'>
+    <date>2026-11-26 16:30:36</date>
+    <file>local-prebuilt-lab</file>
+    <arch>darwin.arm64</arch>
+    <type>customized ned</type>
+    <java>compiled Java class data, version 65.0 (21)</java>
+    <package>
+       <name>cisco-iosxr_gnmi-gen-1.1</name>
+       <version>1.1.16</version>
+    </package>
+    <ncs>
+       <version>6.7.4</version>
+    </ncs>
+</ncs-pkg-build>

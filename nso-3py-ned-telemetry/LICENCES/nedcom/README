@@ -1,0 +1,59 @@
+This software package contains code subject to the below license(s)
+
+The nedcom feature 'nanojson' depends on the following 3rd party module(s):
+		nanojson-1.9.jar
+
+	These modules are subject to the following license(s)
+		APACHE_V2_LICENSE
+
+The nedcom feature 'grpc' depends on the following 3rd party module(s):
+		protobuf-java-util-4.35.1.jar
+		error_prone_annotations-2.50.0.jar
+		guava-33.7.2-jre.jar
+		perfmark-api-0.27.0.jar
+		grpc-context-1.82.2.jar
+		grpc-stub-1.82.2.jar
+		grpc-api-1.82.2.jar
+		gson-2.14.0.jar
+		protobuf-java-4.35.1.jar
+		failureaccess-1.0.3.jar
+		grpc-netty-shaded-1.82.2.jar
+		grpc-auth-1.82.2.jar
+		grpc-core-1.82.2.jar
+		jsr305-3.0.2.jar
+		grpc-protobuf-lite-1.82.2.jar
+		grpc-protobuf-1.82.2.jar
+
+	These modules are subject to the following license(s)
+		APACHE_V2_LICENSE
+		GOOGLE_BSD_LICENSE
+
+The nedcom feature 'jgit' depends on the following 3rd party module(s):
+		jgit-5.13.3.jar
+
+	These modules are subject to the following license(s)
+		EDL_LICENSE
+
+The nedcom feature 'jarchiver' depends on the following 3rd party module(s):
+		jarchivelib-1.2.0.jar
+
+	These modules are subject to the following license(s)
+		APACHE_V2_LICENSE
+
+The nedcom feature 'gnmi' depends on the following 3rd party module(s):
+		nedcom-gnmi-api.jar
+
+	These modules are subject to the following license(s)
+		APACHE_V2_LICENSE
+
+The nedcom feature 'gnoi' depends on the following 3rd party module(s):
+		nedcom-gnoi-api.jar
+
+	These modules are subject to the following license(s)
+		APACHE_V2_LICENSE
+
+The nedcom feature 'apache-commons-compress' depends on the following 3rd party module(s):
+		commons-compress-1.26.0.jar
+
+	These modules are subject to the following license(s)
+		APACHE_V2_LICENSE

@@ -1,0 +1,6 @@
+<ncs-package xmlns="http://tail-f.com/ns/ncs-packages">
+  <name>lab-temperature-kafka</name>
+  <package-version>1.0</package-version>
+  <description>Normalizes Chassis temperature and strictly offloads it to Kafka</description>
+  <ncs-min-version>6.7</ncs-min-version>
+</ncs-package>
